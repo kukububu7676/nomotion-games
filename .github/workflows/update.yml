@@ -30,7 +30,8 @@ jobs:
       - name: Collect data and build static site
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-          SITE_URL: "https://nomotion-games.pages.dev"
+          SITE_URL: "https://nomotion-games.kukububu7676.workers.dev"
+
         run: python scripts/build.py
 
       - name: Commit generated site
