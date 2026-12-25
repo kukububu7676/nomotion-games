@@ -1,10 +1,55 @@
-1145360
-413150
-367520
-646570
-1794680
-1091500
-264710
-620
-239140
-489830
+# 기존 10종 (캐시 유지)
+1145360 # Hades
+413150 # Stardew Valley
+367520 # Hollow Knight
+646570 # Slay the Spire
+1794680 # Vampire Survivors
+1091500 # Cyberpunk 2077
+264710 # Subnautica
+620 # Portal 2
+239140 # Dying Light
+489830 # Skyrim Special Edition
+
+# 신규 추가: 멀미 검색량 높은 인기 3D 게임 20종
+1245620 # Elden Ring
+1174180 # Red Dead Redemption 2
+292030 # The Witcher 3
+1623730 # Palworld
+553850 # Helldivers 2
+1966720 # Lethal Company
+739630 # Phasmophobia
+275850 # No Man's Sky
+526870 # Satisfactory
+892970 # Valheim
+242760 # The Forest
+1326470 # Sons of the Forest
+252490 # Rust
+381210 # Dead by Daylight
+1172470 # Apex Legends
+730 # Counter-Strike 2
+377160 # Fallout 4
+1716740 # Starfield
+2358720 # Black Myth: Wukong
+582010 # Monster Hunter: World
+
+# 신규 추가: 멀미 안전(2D·쿼터뷰·턴제) 인기 게임 20종
+1086940 # Baldur's Gate 3
+1868140 # Dave the Diver
+2379780 # Balatro
+105600 # Terraria
+504230 # Celeste
+588650 # Dead Cells
+1145350 # Hades II
+294100 # RimWorld
+427520 # Factorio
+289070 # Civilization VI
+108600 # Project Zomboid
+322330 # Don't Starve Together
+1313140 # Cult of the Lamb
+1562430 # DREDGE
+268910 # Cuphead
+250900 # The Binding of Isaac: Rebirth
+262060 # Darkest Dungeon
+590380 # Into the Breach
+1942280 # Brotato
+1092790 # Inscryption
