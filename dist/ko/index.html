@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>3D 멀미 없는 게임 검색 DB | NoMotionGames</title>
+<meta name="description" content="스팀 유저 리뷰와 카메라 시점 분석 기반 멀미 안전 등급 (A~D)">
+<link rel="alternate" hreflang="en" href="https://nomotion-games.pages.dev/en/">
+<link rel="alternate" hreflang="ko" href="https://nomotion-games.pages.dev/ko/">
+<link rel="alternate" hreflang="x-default" href="https://nomotion-games.pages.dev/en/">
+<style>
+:root{--bg:#0f172a;--card:#1e293b;--border:#334155;--text:#f8fafc;--muted:#94a3b8;--accent:#38bdf8;--A:#10b981;--B:#3b82f6;--C:#f59e0b;--D:#ef4444}
+*{box-sizing:border-box}body{margin:0;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;background:var(--bg);color:var(--text);line-height:1.55}
+a{color:inherit;text-decoration:none}.wrap{max-width:960px;margin:0 auto;padding:16px}
+header{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 0;border-bottom:1px solid var(--border);margin-bottom:16px}
+.logo{font-weight:800;font-size:1.1rem;color:var(--accent)}.lang-btn{background:var(--card);border:1px solid var(--border);padding:6px 12px;border-radius:999px;font-size:.85rem}
+.hero h1{font-size:1.45rem;margin:0 0 6px}.hero p{margin:0 0 14px;color:var(--muted);font-size:.95rem}
+.search{width:100%;padding:12px 14px;border-radius:12px;border:1px solid var(--border);background:var(--card);color:var(--text);font-size:1rem;margin-bottom:12px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}
+.chip{background:var(--card);border:1px solid var(--border);color:var(--text);padding:8px 12px;border-radius:999px;font-size:.85rem;cursor:pointer}
+.chip.active{background:var(--accent);color:#0f172a;border-color:var(--accent);font-weight:700}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:14px}
+.card{background:var(--card);border:1px solid var(--border);border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
+.card img{width:100%;aspect-ratio:460/215;object-fit:cover;display:block}
+.card-body{padding:12px;display:flex;flex-direction:column;gap:8px;flex:1}
+.row{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.title{font-weight:700;font-size:1rem}.badge{padding:3px 9px;border-radius:8px;font-weight:800;font-size:.8rem;color:#fff;white-space:nowrap}
+.gA{background:var(--A)}.gB{background:var(--B)}.gC{background:var(--C)}.gD{background:var(--D)}
+.tags{display:flex;flex-wrap:wrap;gap:6px}.tag{background:#0f172a;border:1px solid var(--border);color:var(--muted);padding:2px 8px;border-radius:6px;font-size:.75rem}
+.desc{font-size:.86rem;color:#cbd5e1;margin:0}
+.box{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:16px;margin-bottom:14px}
+.cta{display:inline-block;background:var(--accent);color:#0f172a;font-weight:800;padding:11px 16px;border-radius:10px;margin-top:8px}
+footer{margin-top:28px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:.78rem}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <a class="logo" href="/ko/">NoMotionGames</a>
+  <a class="lang-btn" href="/en/">English</a>
+</header>
+<section class="hero">
+  <h1>3D 멀미 없는 게임 필터 DB</h1>
+  <p>스팀 유저 리뷰와 카메라 시점 분석 기반 멀미 안전 등급 (A~D)</p>
+  <input id="q" class="search" type="search" placeholder="게임 이름 검색 (예: 하데스, Cyberpunk)...">
+  <div class="chips" id="filters">
+    <button class="chip active" data-k="grade" data-v="all">전체</button>
+    <button class="chip" data-k="grade" data-v="A">A등급 (완전 안전)</button>
+    <button class="chip" data-k="grade" data-v="AB">A~B등급</button>
+    <button class="chip" data-k="no3d" data-v="1">3D 회전 없음</button>
+    <button class="chip" data-k="single" data-v="1">싱글플레이</button>
+    <button class="chip" data-k="turn" data-v="1">턴제</button>
+  </div>
+</section>
+<div id="count" style="color:#94a3b8;font-size:.85rem;margin-bottom:10px"></div>
+<main id="grid" class="grid"></main>
+<footer>※ 본 사이트의 멀미 안전 등급은 공개된 Steam 유저 리뷰와 카메라 시점 정보를 바탕으로 AI가 정리한 참고 지표이며 의학적 보장이 아닙니다. 일부 링크는 제휴 수수료를 받을 수 있습니다.</footer>
+</div>
+<script>
+const LANG="ko";
+const GAMES=[{"appid": 1145360, "slug": "hades", "title_en": "Hades", "title_ko": "Hades", "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1145360/header.jpg?t=1758127023", "genres_en": ["Action", "Indie", "RPG"], "genres_ko": ["액션", "인디", "RPG"], "offline_single": true, "safety_grade": "A", "camera_type": "topdown", "free_3d_camera": false, "fov_option": false, "turn_based": false, "motion_triggers_en": ["Fast action", "Visual effects"], "motion_triggers_ko": ["빠른 액션", "시각 효과"], "summary_en": "Hades features a fixed isometric top-down perspective with no 3D camera rotation, resulting in virtually no motion sickness risk.", "summary_ko": "하데스는 3D 카메라 회전이 없는 고정된 뷰를 사용하여 멀미 위험이 거의 없습니다.", "tips_en": "Reduce screen shake and flashing effects in the game settings if fast combat visuals cause eye strain.", "tips_ko": "빠른 전투 시각 효과로 눈의 피로가 느껴진다면 게임 설정에서 화면 흔들림과 번쩍이는 효과를 줄이세요.", "review_sample_count": 0, "motion_hit_count": 0, "updated_at": "2026-12-25"}, {"appid": 413150, "slug": "stardew-valley", "title_en": "Stardew Valley", "title_ko": "Stardew Valley", "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/413150/header.jpg?t=1786554168", "genres_en": ["Indie", "RPG", "Simulation"], "genres_ko": ["인디", "RPG", "시뮬레이션"], "offline_single": true, "safety_grade": "A", "camera_type": "topdown", "free_3d_camera": false, "fov_option": false, "turn_based": false, "motion_triggers_en": ["None"], "motion_triggers_ko": ["없음"], "summary_en": "Stardew Valley uses a fixed 2D top-down perspective with no 3D camera rotation, resulting in zero motion sickness risk.", "summary_ko": "스타듀 밸리는 고정된 2D 탑다운 시점을 사용하며 3D 카메라 회전이 없어 멀미 위험이 전혀 없습니다.", "tips_en": "No special settings are needed as the game is inherently safe from motion sickness.", "tips_ko": "멀미를 유발하지 않는 게임이므로 별도의 설정이 필요 없습니다.", "review_sample_count": 0, "motion_hit_count": 0, "updated_at": "2026-12-25"}, {"appid": 367520, "slug": "hollow-knight", "title_en": "Hollow Knight", "title_ko": "Hollow Knight", "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/367520/3c3489495136b26b34f8a9543c7f5645b99d388c/header.jpg?t=1776125684", "genres_en": ["Action", "Adventure", "Indie"], "genres_ko": ["액션", "어드벤처", "인디"], "offline_single": true, "safety_grade": "A", "camera_type": "2d", "free_3d_camera": false, "fov_option": false, "turn_based": false, "motion_triggers_en": ["Side-scrolling movement", "Fast platforming"], "motion_triggers_ko": ["횡스크롤 이동", "빠른 플랫폼 액션"], "summary_en": "Hollow Knight is a 2D side-scrolling action platformer with a fixed perspective, presenting virtually no motion sickness risk.", "summary_ko": "할로나이트는 고정된 시점의 2D 횡스크롤 액션 플랫포머 게임으로, 멀미 위험이 거의 없습니다.", "tips_en": "Take regular breaks during intense platforming sections and play in a well-lit room.", "tips_ko": "강도 높은 플랫폼 구간에서는 정기적으로 휴식을 취하고 밝은 방에서 플레이하세요.", "review_sample_count": 0, "motion_hit_count": 0, "updated_at": "2026-12-25"}, {"appid": 646570, "slug": "slay-the-spire", "title_en": "Slay the Spire", "title_ko": "Slay the Spire", "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/646570/header.jpg?t=1774015376", "genres_en": ["Indie", "Strategy"], "genres_ko": ["인디", "전략"], "offline_single": true, "safety_grade": "A", "camera_type": "2d", "free_3d_camera": false, "fov_option": false, "turn_based": true, "motion_triggers_en": ["None"], "motion_triggers_ko": ["없음"], "summary_en": "Slay the Spire is a 2D turn-based deckbuilder with static screens and no camera movement, posing zero risk for motion sickness.", "summary_ko": "슬레이 더 스파이어는 고정된 화면과 카메라 이동이 없는 2D 턴제 덱빌딩 게임으로, 멀미 위험이 전혀 없습니다.", "tips_en": "No special settings are needed as the game uses a static 2D interface.", "tips_ko": "정적 2D 인터페이스를 사용하므로 별도의 설정이 필요하지 않습니다.", "review_sample_count": 0, "motion_hit_count": 0, "updated_at": "2026-12-25"}, {"appid": 1794680, "slug": "vampire-survivors", "title_en": "Vampire Survivors", "title_ko": "Vampire Survivors", "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1794680/2ca07b690dde645771125ed9d9206c4c5fde4dd4/header.jpg?t=1797451797", "genres_en": ["Action", "Casual", "Indie", "RPG"], "genres_ko": ["액션", "캐주얼", "인디", "RPG"], "offline_single": true, "safety_grade": "A", "camera_type": "topdown", "free_3d_camera": false, "fov_option": false, "turn_based": false, "motion_triggers_en": ["screen flash", "fast movement"], "motion_triggers_ko": ["화면 번쩍임", "빠른 움직임"], "summary_en": "Vampire Survivors is a 2D top-down game with fixed perspective and no 3D camera rotation, resulting in virtually zero motion sickness risk.", "summary_ko": "뱀파이어 서바이벌은 고정된 시점의 2D 탑다운 게임으로 3D 카메라 회전이 없어 멀미 위험이 거의 없습니다.", "tips_en": "Disable damage numbers or flashing screen effects in the options if visual clutter causes discomfort.", "tips_ko": "시각적 혼란으로 불편함이 느껴진다면 옵션에서 데미지 숫자 표시나 화면 깜빡임 효과를 끄세요.", "review_sample_count": 0, "motion_hit_count": 0, "updated_at": "2026-12-25"}, {"appid": 1091500, "slug": "cyberpunk-2077", "title_en": "Cyberpunk 2077", "title_ko": "Cyberpunk 2077", "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/e9047d8ec47ae3d94bb8b464fb0fc9e9972b4ac7/header.jpg?t=1794474878", "genres_en": ["RPG"], "genres_ko": ["RPG"], "offline_single": true, "safety_grade": "D", "camera_type": "free3d", "free_3d_camera": true, "fov_option": true, "turn_based": false, "motion_triggers_en": ["First-person perspective", "Fast camera movement", "Narrow default FOV"], "motion_triggers_ko": ["1인칭 시점", "빠른 카메라 움직임", "좁은 기본 시야각(FOV)"], "summary_en": "Cyberpunk 2077 is a fast-paced first-person RPG with intense action and dynamic camera movement, carrying a high risk of motion sickness for sensitive players.", "summary_ko": "사이버펑크 2077은 격렬한 액션과 역동적인 카메라 움직임이 특징인 빠른 템포의 1인칭 RPG로, 멀미에 민감한 플레이어에게 높은 멀미 위험이 있습니다.", "tips_en": "Increase the field of view (FOV) in settings, disable motion blur, film grain, and camera bob, and play in a well-lit room.", "tips_ko": "설정에서 시야각(FOV)을 넓히고, 모션 블러, 필름 그레인, 카메라 흔들림 옵션을 끄며, 밝은 방에서 플레이하세요.", "review_sample_count": 0, "motion_hit_count": 0, "updated_at": "2026-12-25"}, {"appid": 264710, "slug": "subnautica", "title_en": "Subnautica", "title_ko": "서브노티카", "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/264710/header.jpg?t=1797241335", "genres_en": ["Adventure", "Indie"], "genres_ko": ["어드벤처", "인디"], "offline_single": true, "safety_grade": "D", "camera_type": "free3d", "free_3d_camera": true, "fov_option": false, "turn_based": false, "motion_triggers_en": ["First-person perspective", "Underwater floating motion", "Fast submarine movement"], "motion_triggers_ko": ["1인칭 시점", "수중 부유 운동", "빠른 잠수함 이동"], "summary_en": "Subnautica is a first-person underwater exploration game with continuous 3D camera movement and floating physics, presenting a high risk of motion sickness.", "summary_ko": "서브노티카는 지속적인 3D 카메라 이동과 부유하는 물리 엔진을 사용하는 1인칭 수중 탐험 게임으로, 멀미 위험이 매우 높습니다.", "tips_en": "Take frequent breaks, limit play sessions, and avoid fast erratic turns while piloting vehicles.", "tips_ko": "자주 휴식을 취하고 플레이 시간을 제한하며, 탈것을 조종할 때 급격한 회전을 피하세요.", "review_sample_count": 0, "motion_hit_count": 0, "updated_at": "2026-12-25"}, {"appid": 620, "slug": "portal-2", "title_en": "Portal 2", "title_ko": "Portal 2", "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/620/faffc0f560786e2f05104a8d2fac837c6969bf13/header.jpg?t=1790187113", "genres_en": ["Action", "Adventure"], "genres_ko": ["액션", "어드벤처"], "offline_single": true, "safety_grade": "D", "camera_type": "free3d", "free_3d_camera": true, "fov_option": false, "turn_based": false, "motion_triggers_en": ["First-person perspective", "Fast movement and portals", "Spatial disorientation"], "motion_triggers_ko": ["1인칭 시점", "빠른 이동과 포탈", "공간 지각 혼란"], "summary_en": "Portal 2 is a first-person puzzle game that features rapid spatial orientation changes, momentum-based swinging, and portal transitions, resulting in a high risk of motion sickness.", "summary_ko": "포탈 2는 1인칭 시점의 퍼즐 게임으로, 급격한 공간 방향 전환, 가속도 기반의 이동, 포탈 통과 등으로 인해 멀미 유발 위험이 매우 높습니다.", "tips_en": "Take frequent breaks, sit further from the screen, and if available, adjust mouse sensitivity to make camera movements smoother.", "tips_ko": "자주 휴식을 취하고 화면에서 멀리 떨어져 앉으며, 가능하면 마우스 감도를 조절하여 시점 이동을 부드럽게 만드세요.", "review_sample_count": 0, "motion_hit_count": 0, "updated_at": "2026-12-25"}, {"appid": 239140, "slug": "dying-light", "title_en": "Dying Light", "title_ko": "Dying Light", "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/239140/9d1b810b85ae46a0acbdfddf583ccbb81271183e/header.jpg?t=1793627304", "genres_en": ["Action", "Adventure", "RPG"], "genres_ko": ["액션", "어드벤처", "RPG"], "offline_single": true, "safety_grade": "D", "camera_type": "free3d", "free_3d_camera": true, "fov_option": false, "turn_based": false, "motion_triggers_en": ["First-person perspective", "Parkour movement", "Camera shake"], "motion_triggers_ko": ["1인칭 시점", "파쿠르 움직임", "카메라 흔들림"], "summary_en": "Dying Light is a first-person open-world game featuring fast-paced parkour and intense camera movements, posing a high risk of motion sickness.", "summary_ko": "다잉 라이트는 빠른 파쿠르와 격렬한 카메라 움직임이 포함된 1인칭 오픈월드 게임으로, 멀미 유발 위험이 높습니다.", "tips_en": "Disable camera shake in the settings and take frequent breaks during intense parkour sequences.", "tips_ko": "설정에서 카메라 흔들림(Motion Blur 및 Camera Shake)을 끄고, 격렬한 파쿠르 도중 자주 휴식을 취하세요.", "review_sample_count": 0, "motion_hit_count": 0, "updated_at": "2026-12-25"}, {"appid": 489830, "slug": "the-elder-scrolls-v-skyrim-special-edition", "title_en": "The Elder Scrolls V: Skyrim Special Edition", "title_ko": "The Elder Scrolls V: Skyrim Special Edition", "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/489830/header.jpg?t=1786648247", "genres_en": ["RPG"], "genres_ko": ["RPG"], "offline_single": true, "safety_grade": "D", "camera_type": "free3d", "free_3d_camera": true, "fov_option": false, "turn_based": false, "motion_triggers_en": ["First-person perspective", "Head bobbing", "Narrow default FOV"], "motion_triggers_ko": ["1인칭 시점", "화면 흔들림", "좁은 기본 시야각"], "summary_en": "Skyrim is a high-risk game for motion sickness due to its default first-person perspective, head bobbing effects, and a narrow field of view.", "summary_ko": "스카이림은 기본 1인칭 시점과 화면 흔들림 효과, 좁은 시야각으로 인해 멀미 위험이 매우 높은 게임입니다.", "tips_en": "Switch to third-person view if possible, increase the field of view via console commands or mods, and disable head bobbing.", "tips_ko": "가능하다면 3인칭 시점으로 전환하고, 콘솔 명령어난 모드를 통해 시야각을 넓히며, 화면 흔들림 효과를 끄세요.", "review_sample_count": 0, "motion_hit_count": 0, "updated_at": "2026-12-25"}];
+const state={grade:"all",no3d:false,single:false,turn:false,q:""};
+const camLabels=LANG==="ko"?{ "2d":"2D","topdown":"탑다운/쿼터뷰","fixed3d":"고정 3D","free3d":"자유 3D" }:{ "2d":"2D","topdown":"Top-Down/Iso","fixed3d":"Fixed 3D","free3d":"Free 3D" };
+function esc(s){return String(s||"").replace(/[&<>"']/g,m=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[m]));}
+function render(){
+  const list=GAMES.filter(g=>{
+    if(state.grade==="A" && g.safety_grade!=="A") return false;
+    if(state.grade==="AB" && !["A","B"].includes(g.safety_grade)) return false;
+    if(state.no3d && g.free_3d_camera) return false;
+    if(state.single && !g.offline_single) return false;
+    if(state.turn && !g.turn_based) return false;
+    if(state.q){
+      const hay=(g.title_en+" "+g.title_ko).toLowerCase();
+      if(!hay.includes(state.q)) return false;
+    }
+    return true;
+  });
+  document.getElementById("count").textContent=LANG==="ko"?`표시된 게임: ${list.length}개`:`Showing ${list.length} games`;
+  document.getElementById("grid").innerHTML=list.map(g=>{
+    const title=LANG==="ko"?g.title_ko:g.title_en;
+    const sum=LANG==="ko"?g.summary_ko:g.summary_en;
+    const cam=camLabels[g.camera_type]||g.camera_type;
+    return `<a class="card" href="/${LANG}/game/${esc(g.slug)}/">
+      <img src="${esc(g.header_image)}" alt="${esc(title)}" loading="lazy">
+      <div class="card-body">
+        <div class="row"><div class="title">${esc(title)}</div><span class="badge g${esc(g.safety_grade)}">Grade ${esc(g.safety_grade)}</span></div>
+        <div class="tags"><span class="tag">${esc(cam)}</span>${g.free_3d_camera?"":`<span class="tag">${LANG==="ko"?"카메라 회전 없음":"No 3D Rotation"}</span>`}${g.turn_based?`<span class="tag">${LANG==="ko"?"턴제":"Turn-Based"}</span>`:""}</div>
+        <p class="desc">${esc(sum)}</p>
+      </div></a>`;
+  }).join("");
+}
+document.getElementById("q").addEventListener("input",e=>{state.q=e.target.value.trim().toLowerCase();render();});
+document.querySelectorAll("#filters .chip").forEach(btn=>{
+  btn.addEventListener("click",()=>{
+    const k=btn.dataset.k,v=btn.dataset.v;
+    if(k==="grade"){
+      state.grade=v;
+      document.querySelectorAll('#filters .chip[data-k="grade"]').forEach(b=>b.classList.toggle("active",b.dataset.v===v));
+    }else{
+      state[k]=!state[k];
+      btn.classList.toggle("active",state[k]);
+    }
+    render();
+  });
+});
+render();
+</script>
+</body></html>
