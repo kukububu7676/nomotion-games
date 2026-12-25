@@ -14,8 +14,13 @@ ROOT = Path(__file__).resolve().parent.parent
 APPIDS_FILE = ROOT / "appids.txt"
 DIST_DIR = ROOT / "dist"
 DATA_FILE = DIST_DIR / "data" / "games.json"
-SITE_URL = os.environ.get("SITE_URL", "https://nomotion-games.pages.dev").rstrip("/")
+SITE_URL = os.environ.get("SITE_URL", "https://nomotion-games.kukububu7676.workers.dev").rstrip("/")
 MODELS = ["gemini-3.5-flash-lite", "gemini-3.8-flash", "gemini-3.1-flash-lite"]
+
+COUPANG_ITEMS = [
+    ("씨밴드 지압 멀미밴드 보기", "https://link.coupang.com/a/jLUnzlNvHw"),
+    ("모노리움 지압 멀미밴드 보기", "https://link.coupang.com/a/jLUiWmAOf6"),
+]
 
 KEYWORDS = [
     "motion sickness", "nausea", "nauseous", "dizzy", "dizziness", "headache",
@@ -255,6 +260,9 @@ header{display:flex;justify-content:space-between;align-items:center;gap:12px;pa
 .desc{font-size:.86rem;color:#cbd5e1;margin:0}
 .box{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:16px;margin-bottom:14px}
 .cta{display:inline-block;background:var(--accent);color:#0f172a;font-weight:800;padding:11px 16px;border-radius:10px;margin-top:8px}
+.aff-grid{display:flex;flex-wrap:wrap;gap:10px;margin:10px 0 8px}
+.aff-btn{display:inline-block;background:#0f172a;border:1px solid var(--accent);color:var(--accent);font-weight:700;padding:10px 14px;border-radius:10px;font-size:.9rem}
+.aff-note{font-size:.75rem;color:var(--muted);margin:6px 0 0}
 footer{margin-top:28px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:.78rem}
 """
 
@@ -389,6 +397,21 @@ def render_detail_page(g: dict, safe_alts: list[dict], lang: str) -> str:
     seo_title = f"{title} 3D 멀미 등급({grade}) 및 완화 설정 | NoMotionGames" if is_ko else f"Does {title} Cause Motion Sickness? Grade {grade} | NoMotionGames"
     trig_html = "".join(f'<span class="tag">{esc(t)}</span>' for t in triggers)
 
+    coupang_html = ""
+    if is_ko and grade in ("C", "D"):
+        btns = "".join(
+            f'<a class="aff-btn" href="{esc(url)}" target="_blank" rel="noopener noreferrer sponsored">{esc(label)} →</a>'
+            for label, url in COUPANG_ITEMS
+        )
+        coupang_html = (
+            '<div class="box">'
+            '<h2 style="margin-top:0;font-size:1.05rem">3D 멀미 완화 추천 아이템</h2>'
+            '<p style="margin:0 0 8px;color:#cbd5e1;font-size:.9rem">장시간 3D 게임 플레이 시 울렁거림이 심하다면 손목 지압 멀미밴드가 도움이 될 수 있습니다.</p>'
+            f'<div class="aff-grid">{btns}</div>'
+            '<p class="aff-note">※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</p>'
+            '</div>'
+        )
+
     alt_html = ""
     if grade in ("C", "D") and safe_alts:
         cards = "".join(
@@ -434,6 +457,7 @@ def render_detail_page(g: dict, safe_alts: list[dict], lang: str) -> str:
   <p style="font-size:.82rem;color:#94a3b8">{'분석 리뷰 표본' if is_ko else 'Review sample'}: {g.get('review_sample_count', 0)} ({'멀미 키워드 언급' if is_ko else 'motion keywords'}: {g.get('motion_hit_count', 0)}) · {esc(g.get('updated_at'))}</p>
   <a class="cta" href="{steam_url}" target="_blank" rel="noopener noreferrer">{'Steam 스토어 보기' if is_ko else 'View on Steam'}</a>
 </div>
+{coupang_html}
 {alt_html}
 <footer>{esc(disclaimer)}</footer>
 </div></body></html>"""
