@@ -24,8 +24,31 @@ KEYWORDS = [
 ]
 
 
+def to_str(val) -> str:
+    if val is None:
+        return ""
+    if isinstance(val, list):
+        return " ".join(to_str(x) for x in val if x is not None).strip()
+    if isinstance(val, dict):
+        return json.dumps(val, ensure_ascii=False)
+    return str(val).strip()
+
+
+def to_list(val) -> list[str]:
+    if val is None:
+        return []
+    if isinstance(val, list):
+        return [to_str(x) for x in val if to_str(x)]
+    s = to_str(val)
+    return [s] if s else []
+
+
+def esc(val) -> str:
+    return html.escape(to_str(val))
+
+
 def slugify(text: str, appid: int) -> str:
-    s = re.sub(r"[^a-z0-9]+", "-", text.lower()).strip("-")
+    s = re.sub(r"[^a-z0-9]+", "-", to_str(text).lower()).strip("-")
     return s or f"app-{appid}"
 
 
@@ -87,12 +110,12 @@ Return ONLY valid JSON with these exact keys:
 - "free_3d_camera": boolean
 - "fov_option": boolean (true if known to have FOV or comfort settings)
 - "turn_based": boolean
-- "motion_triggers_en": array of 1-3 short English tags (e.g. ["None (Fixed 2D)"] or ["First-Person Camera", "Head Bob"])
+- "motion_triggers_en": array of 1-3 short English tags
 - "motion_triggers_ko": array of 1-3 short Korean tags matching the English ones
-- "summary_en": 1-2 clear sentences explaining motion sickness risk based on camera type and reviews
-- "summary_ko": natural Korean translation/explanation of summary_en
-- "tips_en": 1-2 practical in-game settings tips to prevent dizziness
-- "tips_ko": natural Korean version of tips_en
+- "summary_en": single string (1-2 clear sentences explaining motion sickness risk)
+- "summary_ko": single string (natural Korean explanation of summary_en)
+- "tips_en": single string (1-2 practical in-game settings tips to prevent dizziness)
+- "tips_ko": single string (natural Korean version of tips_en)
 
 Game: {game_meta['title_en']} ({game_meta['title_ko']})
 Genres: {', '.join(game_meta['genres_en'])}
@@ -154,8 +177,8 @@ def build_data() -> list[dict]:
             print(f"[SKIP] Could not fetch Steam data for {appid}")
             continue
 
-        title_en = en.get("name", f"App {appid}")
-        title_ko = ko.get("name", title_en)
+        title_en = to_str(en.get("name", f"App {appid}"))
+        title_ko = to_str(ko.get("name", title_en))
         base_slug = slugify(title_en, appid)
         slug = base_slug if base_slug not in used_slugs else f"{base_slug}-{appid}"
         used_slugs.add(slug)
@@ -181,21 +204,21 @@ def build_data() -> list[dict]:
             "slug": slug,
             "title_en": title_en,
             "title_ko": title_ko,
-            "header_image": meta["header_image"],
-            "genres_en": meta["genres_en"],
-            "genres_ko": meta["genres_ko"],
-            "offline_single": meta["offline_single"],
-            "safety_grade": ai.get("safety_grade", "C"),
-            "camera_type": ai.get("camera_type", "free3d"),
+            "header_image": to_str(meta["header_image"]),
+            "genres_en": to_list(meta["genres_en"]),
+            "genres_ko": to_list(meta["genres_ko"]),
+            "offline_single": bool(meta["offline_single"]),
+            "safety_grade": to_str(ai.get("safety_grade", "C")) or "C",
+            "camera_type": to_str(ai.get("camera_type", "free3d")) or "free3d",
             "free_3d_camera": bool(ai.get("free_3d_camera", True)),
             "fov_option": bool(ai.get("fov_option", False)),
             "turn_based": bool(ai.get("turn_based", False)),
-            "motion_triggers_en": ai.get("motion_triggers_en", []),
-            "motion_triggers_ko": ai.get("motion_triggers_ko", []),
-            "summary_en": ai.get("summary_en", ""),
-            "summary_ko": ai.get("summary_ko", ""),
-            "tips_en": ai.get("tips_en", ""),
-            "tips_ko": ai.get("tips_ko", ""),
+            "motion_triggers_en": to_list(ai.get("motion_triggers_en")),
+            "motion_triggers_ko": to_list(ai.get("motion_triggers_ko")),
+            "summary_en": to_str(ai.get("summary_en")),
+            "summary_ko": to_str(ai.get("summary_ko")),
+            "tips_en": to_str(ai.get("tips_en")),
+            "tips_ko": to_str(ai.get("tips_ko")),
             "review_sample_count": total_rev,
             "motion_hit_count": hit_rev,
             "updated_at": datetime.now(timezone.utc).strftime("%Y-%m-%d"),
@@ -338,14 +361,14 @@ render();
         tpl.replace("__LANG__", lang)
         .replace("__OTHER__", other)
         .replace("__OTHER_LABEL__", "English" if is_ko else "한국어")
-        .replace("__TITLE__", html.escape(page_title))
-        .replace("__SUB__", html.escape(sub))
-        .replace("__H1__", html.escape(h1))
-        .replace("__PH__", html.escape(search_ph))
+        .replace("__TITLE__", esc(page_title))
+        .replace("__SUB__", esc(sub))
+        .replace("__H1__", esc(h1))
+        .replace("__PH__", esc(search_ph))
         .replace("__SITE__", SITE_URL)
         .replace("__CSS__", COMMON_CSS)
         .replace("__JSON__", safe_json)
-        .replace("__DISC__", html.escape(disclaimer))
+        .replace("__DISC__", esc(disclaimer))
         .replace("__F_ALL__", "전체" if is_ko else "All")
         .replace("__F_A__", "A등급 (완전 안전)" if is_ko else "Grade A (Safe)")
         .replace("__F_AB__", "A~B등급" if is_ko else "Grade A-B")
@@ -358,19 +381,20 @@ render();
 def render_detail_page(g: dict, safe_alts: list[dict], lang: str) -> str:
     is_ko = lang == "ko"
     other = "en" if is_ko else "ko"
-    title = g["title_ko"] if is_ko else g["title_en"]
-    summary = g["summary_ko"] if is_ko else g["summary_en"]
-    tips = g["tips_ko"] if is_ko else g["tips_en"]
-    triggers = g["motion_triggers_ko"] if is_ko else g["motion_triggers_en"]
-    seo_title = f"{title} 3D 멀미 등급({g['safety_grade']}) 및 완화 설정 | NoMotionGames" if is_ko else f"Does {title} Cause Motion Sickness? Grade {g['safety_grade']} | NoMotionGames"
-    trig_html = "".join(f'<span class="tag">{html.escape(t)}</span>' for t in triggers)
+    title = to_str(g.get("title_ko") if is_ko else g.get("title_en"))
+    summary = to_str(g.get("summary_ko") if is_ko else g.get("summary_en"))
+    tips = to_str(g.get("tips_ko") if is_ko else g.get("tips_en"))
+    triggers = to_list(g.get("motion_triggers_ko") if is_ko else g.get("motion_triggers_en"))
+    grade = to_str(g.get("safety_grade", "C"))
+    seo_title = f"{title} 3D 멀미 등급({grade}) 및 완화 설정 | NoMotionGames" if is_ko else f"Does {title} Cause Motion Sickness? Grade {grade} | NoMotionGames"
+    trig_html = "".join(f'<span class="tag">{esc(t)}</span>' for t in triggers)
 
     alt_html = ""
-    if g["safety_grade"] in ("C", "D") and safe_alts:
+    if grade in ("C", "D") and safe_alts:
         cards = "".join(
-            f'<a class="card" href="/{lang}/game/{html.escape(a["slug"])}/">'
-            f'<img src="{html.escape(a["header_image"])}" alt="{html.escape(a["title_ko"] if is_ko else a["title_en"])}" loading="lazy">'
-            f'<div class="card-body"><div class="row"><div class="title">{html.escape(a["title_ko"] if is_ko else a["title_en"])}</div>'
+            f'<a class="card" href="/{lang}/game/{esc(a.get("slug"))}/">'
+            f'<img src="{esc(a.get("header_image"))}" alt="{esc(a.get("title_ko") if is_ko else a.get("title_en"))}" loading="lazy">'
+            f'<div class="card-body"><div class="row"><div class="title">{esc(a.get("title_ko") if is_ko else a.get("title_en"))}</div>'
             f'<span class="badge gA">Grade A</span></div></div></a>'
             for a in safe_alts[:3]
         )
@@ -387,36 +411,36 @@ def render_detail_page(g: dict, safe_alts: list[dict], lang: str) -> str:
 <html lang="{lang}">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{html.escape(seo_title)}</title>
-<meta name="description" content="{html.escape(summary)}">
-<link rel="alternate" hreflang="en" href="{SITE_URL}/en/game/{html.escape(g['slug'])}/">
-<link rel="alternate" hreflang="ko" href="{SITE_URL}/ko/game/{html.escape(g['slug'])}/">
-<link rel="alternate" hreflang="x-default" href="{SITE_URL}/en/game/{html.escape(g['slug'])}/">
+<title>{esc(seo_title)}</title>
+<meta name="description" content="{esc(summary)}">
+<link rel="alternate" hreflang="en" href="{SITE_URL}/en/game/{esc(g.get('slug'))}/">
+<link rel="alternate" hreflang="ko" href="{SITE_URL}/ko/game/{esc(g.get('slug'))}/">
+<link rel="alternate" hreflang="x-default" href="{SITE_URL}/en/game/{esc(g.get('slug'))}/">
 <style>{COMMON_CSS}</style>
 </head>
 <body>
 <div class="wrap">
 <header>
   <a class="logo" href="/{lang}/">← NoMotionGames</a>
-  <a class="lang-btn" href="/{other}/game/{html.escape(g['slug'])}/">{'English' if is_ko else '한국어'}</a>
+  <a class="lang-btn" href="/{other}/game/{esc(g.get('slug'))}/">{'English' if is_ko else '한국어'}</a>
 </header>
 <div class="box">
-  <img src="{html.escape(g['header_image'])}" alt="{html.escape(title)}" style="width:100%;border-radius:10px;margin-bottom:12px">
-  <div class="row"><h1 style="margin:0;font-size:1.4rem">{html.escape(title)}</h1><span class="badge g{html.escape(g['safety_grade'])}">Grade {html.escape(g['safety_grade'])}</span></div>
-  <p style="margin:12px 0">{html.escape(summary)}</p>
+  <img src="{esc(g.get('header_image'))}" alt="{esc(title)}" style="width:100%;border-radius:10px;margin-bottom:12px">
+  <div class="row"><h1 style="margin:0;font-size:1.4rem">{esc(title)}</h1><span class="badge g{esc(grade)}">Grade {esc(grade)}</span></div>
+  <p style="margin:12px 0">{esc(summary)}</p>
   <div class="tags" style="margin-bottom:12px">{trig_html}</div>
   <h2 style="font-size:1.05rem;margin:14px 0 6px">{'멀미 완화 세팅 팁' if is_ko else 'Comfort Settings Tips'}</h2>
-  <p style="margin:0 0 12px;color:#cbd5e1">{html.escape(tips)}</p>
-  <p style="font-size:.82rem;color:#94a3b8">{'분석 리뷰 표본' if is_ko else 'Review sample'}: {g['review_sample_count']} ({'멀미 키워드 언급' if is_ko else 'motion keywords'}: {g['motion_hit_count']}) · {g['updated_at']}</p>
+  <p style="margin:0 0 12px;color:#cbd5e1">{esc(tips)}</p>
+  <p style="font-size:.82rem;color:#94a3b8">{'분석 리뷰 표본' if is_ko else 'Review sample'}: {g.get('review_sample_count', 0)} ({'멀미 키워드 언급' if is_ko else 'motion keywords'}: {g.get('motion_hit_count', 0)}) · {esc(g.get('updated_at'))}</p>
   <a class="cta" href="{steam_url}" target="_blank" rel="noopener noreferrer">{'Steam 스토어 보기' if is_ko else 'View on Steam'}</a>
 </div>
 {alt_html}
-<footer>{html.escape(disclaimer)}</footer>
+<footer>{esc(disclaimer)}</footer>
 </div></body></html>"""
 
 
 def write_site(games: list[dict]) -> None:
-    safe_alts = [g for g in games if g["safety_grade"] == "A"]
+    safe_alts = [g for g in games if g.get("safety_grade") == "A"]
     urls = [f"{SITE_URL}/en/", f"{SITE_URL}/ko/"]
 
     root_redirect = """<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
@@ -431,15 +455,15 @@ def write_site(games: list[dict]) -> None:
         lang_dir.mkdir(parents=True, exist_ok=True)
         (lang_dir / "index.html").write_text(render_list_page(games, lang), encoding="utf-8")
         for g in games:
-            gdir = lang_dir / "game" / g["slug"]
+            gdir = lang_dir / "game" / to_str(g.get("slug"))
             gdir.mkdir(parents=True, exist_ok=True)
             (gdir / "index.html").write_text(render_detail_page(g, safe_alts, lang), encoding="utf-8")
-            urls.append(f"{SITE_URL}/{lang}/game/{g['slug']}/")
+            urls.append(f"{SITE_URL}/{lang}/game/{to_str(g.get('slug'))}/")
 
     today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
     sm = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
     for u in urls:
-        sm.append(f"<url><loc>{html.escape(u)}</loc><lastmod>{today}</lastmod></url>")
+        sm.append(f"<url><loc>{esc(u)}</loc><lastmod>{today}</lastmod></url>")
     sm.append("</urlset>")
     (DIST_DIR / "sitemap.xml").write_text("\n".join(sm), encoding="utf-8")
     (DIST_DIR / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {SITE_URL}/sitemap.xml\n", encoding="utf-8")
