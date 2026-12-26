@@ -217,4 +217,28 @@
 218620 # PAYDAY 2
 552500 # Warhammer: Vermintide 2
 236390 # War Thunder
-
+323190 # Frostpunk
+457140 # Oxygen Not Included
+281990 # Stellaris
+529340 # Victoria 3
+233860 # Kenshi
+602960 # Barotrauma
+368340 # CrossCode
+200510 # XCOM: Enemy Unknown
+250760 # Shovel Knight: Treasure Trove
+211820 # Starbound
+8930 # Sid Meier's Civilization V
+34330 # Total War: SHOGUN 2
+594570 # Total War: WARHAMMER II
+1142710 # Total War: WARHAMMER III
+291650 # Pillars of Eternity
+560130 # Pillars of Eternity II: Deadfire
+1184370 # Pathfinder: Wrath of the Righteous
+640820 # Pathfinder: Kingmaker
+683320 # GRIS
+553420 # TUNIC
+881100 # Noita
+247080 # Crypt of the NecroDancer
+1102190 # Monster Train
+787480 # Phoenix Wright: Ace Attorney Trilogy
+1971650 # OCTOPATH TRAVELER II
