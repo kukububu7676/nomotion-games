@@ -5612,5 +5612,767 @@
     "review_sample_count": 0,
     "motion_hit_count": 0,
     "updated_at": "2026-12-26"
+  },
+  {
+    "appid": 323190,
+    "slug": "frostpunk",
+    "title_en": "Frostpunk",
+    "title_ko": "프로스트펑크",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/323190/abcd2bf3c275092d637d7dd98e0061dbdd2fd2da/header.jpg?t=1796730944",
+    "genres_en": [
+      "Simulation",
+      "Strategy"
+    ],
+    "genres_ko": [
+      "시뮬레이션",
+      "전략"
+    ],
+    "offline_single": true,
+    "safety_grade": "A",
+    "camera_type": "topdown",
+    "free_3d_camera": false,
+    "fov_option": false,
+    "turn_based": false,
+    "motion_triggers_en": [
+      "None"
+    ],
+    "motion_triggers_ko": [
+      "없음"
+    ],
+    "summary_en": "Frostpunk features a top-down isometric view with minimal camera movement, resulting in virtually no motion sickness risk.",
+    "summary_ko": "프로스트펑크는 탑다운 아이소메트릭 시점과 최소한의 카메라 움직임을 제공하여 멀미 위험이 거의 없습니다.",
+    "tips_en": "No special settings are needed as the fixed perspective is inherently comfortable.",
+    "tips_ko": "고정된 시점으로 인해 멀미를 유발하지 않으므로 별도의 설정 변경이 필요 없습니다.",
+    "review_sample_count": 0,
+    "motion_hit_count": 0,
+    "updated_at": "2026-12-26"
+  },
+  {
+    "appid": 457140,
+    "slug": "oxygen-not-included",
+    "title_en": "Oxygen Not Included",
+    "title_ko": "Oxygen Not Included",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/457140/header.jpg?t=1795119151",
+    "genres_en": [
+      "Indie",
+      "Simulation"
+    ],
+    "genres_ko": [
+      "인디",
+      "시뮬레이션"
+    ],
+    "offline_single": true,
+    "safety_grade": "A",
+    "camera_type": "topdown",
+    "free_3d_camera": false,
+    "fov_option": false,
+    "turn_based": false,
+    "motion_triggers_en": [
+      "none"
+    ],
+    "motion_triggers_ko": [
+      "없음"
+    ],
+    "summary_en": "Oxygen Not Included is a 2D space-colony simulation game with a fixed top-down perspective, presenting zero risk for 3D motion sickness.",
+    "summary_ko": "산소 미포함(Oxygen Not Included)은 고정된 탑뷰 시점의 2D 우주 콜로니 시뮬레이션 게임으로, 3D 멀미 위험이 전혀 없습니다.",
+    "tips_en": "평면적인 2D 시점을 사용하므로 별도의 멀미 방지 설정이 필요하지 않습니다.",
+    "tips_ko": "",
+    "review_sample_count": 0,
+    "motion_hit_count": 0,
+    "updated_at": "2026-12-26"
+  },
+  {
+    "appid": 529340,
+    "slug": "victoria-3",
+    "title_en": "Victoria 3",
+    "title_ko": "Victoria 3",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/529340/header.jpg?t=1797529814",
+    "genres_en": [
+      "Simulation",
+      "Strategy"
+    ],
+    "genres_ko": [
+      "시뮬레이션",
+      "전략"
+    ],
+    "offline_single": true,
+    "safety_grade": "A",
+    "camera_type": "topdown",
+    "free_3d_camera": false,
+    "fov_option": false,
+    "turn_based": false,
+    "motion_triggers_en": [
+      "Map panning"
+    ],
+    "motion_triggers_ko": [
+      "지도 패닝"
+    ],
+    "summary_en": "Victoria 3 is a grand strategy game played from a fixed top-down map perspective with minimal camera movement, presenting virtually no motion sickness risk.",
+    "summary_ko": "빅토리아 3는 고정된 탑다운 맵 시점에서 진행되는 대전략 게임으로, 카메라 움직임이 적어 멀미 위험이 거의 없습니다.",
+    "tips_en": "No specific settings are needed as the game utilizes a stable, top-down perspective.",
+    "tips_ko": "안정적인 탑다운 시점을 사용하므로 별도의 멀미 방지 설정이 필요하지 않습니다.",
+    "review_sample_count": 0,
+    "motion_hit_count": 0,
+    "updated_at": "2026-12-26"
+  },
+  {
+    "appid": 233860,
+    "slug": "kenshi",
+    "title_en": "Kenshi",
+    "title_ko": "Kenshi",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/233860/fa72ac8a032fd876780cd5b554e4c03b4976ef74/header.jpg?t=1779293333",
+    "genres_en": [
+      "Action",
+      "Indie",
+      "RPG",
+      "Simulation",
+      "Strategy"
+    ],
+    "genres_ko": [
+      "액션",
+      "인디",
+      "RPG",
+      "시뮬레이션",
+      "전략"
+    ],
+    "offline_single": true,
+    "safety_grade": "C",
+    "camera_type": "free3d",
+    "free_3d_camera": true,
+    "fov_option": false,
+    "turn_based": false,
+    "motion_triggers_en": [
+      "Free 3D camera rotation",
+      "Open-world exploration",
+      "Third-person perspective"
+    ],
+    "motion_triggers_ko": [
+      "자유로운 3D 카메라 회전",
+      "오픈월드 탐색",
+      "3인칭 시점"
+    ],
+    "summary_en": "Kenshi features a free-roaming third-person 3D camera with sandbox gameplay. While not fast-paced, navigating large open environments and manually adjusting angles can cause mild motion sickness for sensitive players.",
+    "summary_ko": "켄시는 자유로운 3인칭 3D 카메라와 샌드박스 게임플레이를 제공합니다. 속도감이 빠르지는 않지만, 광활한 오픈월드를 탐색하고 시점을 수동으로 조절하는 과정에서 민감한 플레이어는 가벼운 멀미를 느낄 수 있습니다.",
+    "tips_en": "Slow down camera rotation speed in the settings if available, and take regular breaks during long exploration sessions.",
+    "tips_ko": "설정에서 카메라 회전 속도를 낮추고, 장시간 탐험 시 정기적으로 휴식을 취하세요.",
+    "review_sample_count": 0,
+    "motion_hit_count": 0,
+    "updated_at": "2026-12-26"
+  },
+  {
+    "appid": 602960,
+    "slug": "barotrauma",
+    "title_en": "Barotrauma",
+    "title_ko": "Barotrauma",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/602960/c0d46191eb25aea4e146feb6d6b509f36a7de1cd/header.jpg?t=1796221614",
+    "genres_en": [
+      "Action",
+      "Indie",
+      "Simulation",
+      "Strategy"
+    ],
+    "genres_ko": [
+      "액션",
+      "인디",
+      "시뮬레이션",
+      "전략"
+    ],
+    "offline_single": true,
+    "safety_grade": "A",
+    "camera_type": "2d",
+    "free_3d_camera": false,
+    "fov_option": false,
+    "turn_based": false,
+    "motion_triggers_en": [
+      "Submarine sway",
+      "Flashing lights"
+    ],
+    "motion_triggers_ko": [
+      "잠수함 흔들림",
+      "깜빡이는 조명"
+    ],
+    "summary_en": "Barotrauma is a 2D side-scrolling game with a fixed perspective, resulting in a very low risk of motion sickness. Mild dizziness may occasionally occur from sudden submarine movements or flashing alarm lights.",
+    "summary_ko": "바로나토룸은 고정된 시점의 2D 사이드스크롤 게임으로 멀미 위험이 매우 낮습니다. 갑작스러운 잠수함의 흔들림이나 깜빡이는 경고등으로 인해 간헐적으로 가벼운 현기증이 발생할 수 있습니다.",
+    "tips_en": "Lower screen shake in the settings if available and take regular breaks during intense underwater chaos.",
+    "tips_ko": "설정에서 화면 흔들림 효과를 줄이고, 물속에서 혼란스러운 상황이 지속될 때 주기적으로 휴식을 취하세요.",
+    "review_sample_count": 0,
+    "motion_hit_count": 0,
+    "updated_at": "2026-12-26"
+  },
+  {
+    "appid": 368340,
+    "slug": "crosscode",
+    "title_en": "CrossCode",
+    "title_ko": "CrossCode",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/368340/header.jpg?t=1788522282",
+    "genres_en": [
+      "Action",
+      "Adventure",
+      "Indie",
+      "RPG"
+    ],
+    "genres_ko": [
+      "액션",
+      "어드벤처",
+      "인디",
+      "RPG"
+    ],
+    "offline_single": true,
+    "safety_grade": "A",
+    "camera_type": "topdown",
+    "free_3d_camera": false,
+    "fov_option": false,
+    "turn_based": false,
+    "motion_triggers_en": [
+      "Fast movement",
+      "Screen flashing"
+    ],
+    "motion_triggers_ko": [
+      "빠른 이동",
+      "화면 번쩍임"
+    ],
+    "summary_en": "CrossCode is a retro-inspired 2D action RPG with a fixed top-down perspective, presenting virtually no 3D motion sickness risk.",
+    "summary_ko": "크로스코드(CrossCode)는 고정된 탑뷰 시점의 레트로풍 2D 액션 RPG로, 3D 멀미 위험이 거의 없습니다.",
+    "tips_en": "Since the game uses 2D pixel graphics, standard display settings are sufficient. Take short breaks if fast-paced combat causes eye strain.",
+    "tips_ko": "2D 도트 그래픽 기반이므로 일반적인 디스플레이 설정으로 충분합니다. 빠른 전투로 눈의 피로가 느껴지면 잠시 휴식을 취하세요.",
+    "review_sample_count": 0,
+    "motion_hit_count": 0,
+    "updated_at": "2026-12-26"
+  },
+  {
+    "appid": 200510,
+    "slug": "xcom-enemy-unknown",
+    "title_en": "XCOM: Enemy Unknown",
+    "title_ko": "XCOM: Enemy Unknown",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/200510/header.jpg?t=1797630045",
+    "genres_en": [
+      "Strategy"
+    ],
+    "genres_ko": [
+      "전략"
+    ],
+    "offline_single": true,
+    "safety_grade": "B",
+    "camera_type": "topdown",
+    "free_3d_camera": false,
+    "fov_option": false,
+    "turn_based": true,
+    "motion_triggers_en": [
+      "Dynamic camera movement",
+      "Action cam angles"
+    ],
+    "motion_triggers_ko": [
+      "동적 카메라 이동",
+      "액션 카메라 시점"
+    ],
+    "summary_en": "XCOM: Enemy Unknown is a turn-based strategy game featuring occasional cinematic camera pans during action sequences. The risk of motion sickness is generally low due to the fixed, controlled perspective.",
+    "summary_ko": "엑스컴: 에너미 언 connues는 턴제 전략 게임으로, 행동 시퀀스 중에 가끔 시네마틱 카메라 패닝이 발생합니다. 고정되고 통제된 시점 덕분에 멀미 위험은 대체로 낮습니다.",
+    "tips_en": "If cinematic action camera cuts cause discomfort, you can disable them in the game settings to maintain a steady view.",
+    "tips_ko": "시네마틱 액션 카메라 전환으로 인해 불편함을 느낀다면, 게임 설정에서 이를 비활성화하여 안정된 시점을 유지할 수 있습니다.",
+    "review_sample_count": 0,
+    "motion_hit_count": 0,
+    "updated_at": "2026-12-26"
+  },
+  {
+    "appid": 250760,
+    "slug": "shovel-knight-treasure-trove",
+    "title_en": "Shovel Knight: Treasure Trove",
+    "title_ko": "Shovel Knight: Treasure Trove",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/250760/header.jpg?t=1797527213",
+    "genres_en": [
+      "Action",
+      "Adventure",
+      "Indie"
+    ],
+    "genres_ko": [
+      "액션",
+      "어드벤처",
+      "인디"
+    ],
+    "offline_single": true,
+    "safety_grade": "A",
+    "camera_type": "2d",
+    "free_3d_camera": false,
+    "fov_option": false,
+    "turn_based": false,
+    "motion_triggers_en": [
+      "Side-scrolling movement"
+    ],
+    "motion_triggers_ko": [
+      "측면 스크롤 이동"
+    ],
+    "summary_en": "Shovel Knight: Treasure Trove is a classic 2D side-scrolling platformer with zero 3D camera movement, making it extremely safe from motion sickness.",
+    "summary_ko": "셔벨 나이트: 트레저 트로브는 3D 카메라 움직임이 전혀 없는 고전적인 2D 횡스크롤 플랫포머 게임으로, 멀미 위험이 매우 낮습니다.",
+    "tips_en": "No special settings are needed as the game uses a fixed 2D perspective.",
+    "tips_ko": "고정된 2D 시점을 사용하므로 별도의 멀미 방지 설정이 필요 없습니다.",
+    "review_sample_count": 0,
+    "motion_hit_count": 0,
+    "updated_at": "2026-12-26"
+  },
+  {
+    "appid": 211820,
+    "slug": "starbound",
+    "title_en": "Starbound",
+    "title_ko": "Starbound",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/211820/3ec8855d056d8695de0256594f893a9e3cb826e3/header.jpg?t=1782391980",
+    "genres_en": [
+      "Action",
+      "Adventure",
+      "Casual",
+      "Indie",
+      "RPG"
+    ],
+    "genres_ko": [
+      "액션",
+      "어드벤처",
+      "캐주얼",
+      "인디",
+      "RPG"
+    ],
+    "offline_single": true,
+    "safety_grade": "A",
+    "camera_type": "2d",
+    "free_3d_camera": false,
+    "fov_option": false,
+    "turn_based": false,
+    "motion_triggers_en": [
+      "None"
+    ],
+    "motion_triggers_ko": [
+      "없음"
+    ],
+    "summary_en": "Starbound is a 2D side-scrolling game with a fixed perspective and no 3D camera rotation, resulting in zero motion sickness risk.",
+    "summary_ko": "스타바운드는 고정된 시점의 2D 사이드스크롤링 게임으로 3D 카메라 회전이 없어 멀미 위험이 전혀 없습니다.",
+    "tips_en": "No special settings are needed as the game does not feature 3D motion.",
+    "tips_ko": "3D 멀미를 유발 요소가 없으므로 별도의 설정이 필요하지 않습니다.",
+    "review_sample_count": 0,
+    "motion_hit_count": 0,
+    "updated_at": "2026-12-26"
+  },
+  {
+    "appid": 34330,
+    "slug": "total-war-shogun-2",
+    "title_en": "Total War: SHOGUN 2",
+    "title_ko": "토탈 워: 쇼군 2",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/34330/header.jpg?t=1787768538",
+    "genres_en": [],
+    "genres_ko": [],
+    "offline_single": false,
+    "safety_grade": "C",
+    "camera_type": "topdown",
+    "free_3d_camera": true,
+    "fov_option": false,
+    "turn_based": false,
+    "motion_triggers_en": [
+      "rapid camera panning",
+      "zooming in on battles"
+    ],
+    "motion_triggers_ko": [
+      "빠른 카메라 이동",
+      "전투 화면 확대/축소"
+    ],
+    "summary_en": "Total War: SHOGUN 2 features a free-moving strategic campaign map and real-time battle camera that can cause dizziness when panning or zooming rapidly across landscapes.",
+    "summary_ko": "'토탈 워: 쇼군 2'는 자유롭게 이동하는 전략 캠페인 맵과 실시간 전투 카메라를 제공하며, 화면을 빠르게 이동하거나 확대할 때 어지러움을 유발할 수 있습니다.",
+    "tips_en": "Lower the camera scroll speed in the game settings and avoid zooming in too closely during large-scale real-time battles.",
+    "tips_ko": "게임 설정에서 카메라 스크롤 속도를 낮추고, 대규모 실시간 전투 중에는 카메라를 너무 가깝게 확대하지 않도록 하세요.",
+    "review_sample_count": 0,
+    "motion_hit_count": 0,
+    "updated_at": "2026-12-26"
+  },
+  {
+    "appid": 291650,
+    "slug": "pillars-of-eternity",
+    "title_en": "Pillars of Eternity",
+    "title_ko": "Pillars of Eternity",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/291650/header.jpg?t=1796380243",
+    "genres_en": [
+      "RPG"
+    ],
+    "genres_ko": [
+      "RPG"
+    ],
+    "offline_single": true,
+    "safety_grade": "A",
+    "camera_type": "topdown",
+    "free_3d_camera": false,
+    "fov_option": false,
+    "turn_based": false,
+    "motion_triggers_en": [
+      "Isometric perspective",
+      "Pre-rendered backgrounds"
+    ],
+    "motion_triggers_ko": [
+      "쿼터뷰 시점",
+      "사전 렌더링 배경"
+    ],
+    "summary_en": "Pillars of Eternity uses a fixed isometric perspective with no 3D camera rotation, resulting in virtually zero motion sickness risk.",
+    "summary_ko": "필러 오브 이터니티는 3D 카메라 회전이 없는 고정된 쿼터뷰 시점을 사용하여 멀미 위험이 거의 없습니다.",
+    "tips_en": "No specific settings are needed as the fixed top-down camera is inherently comfortable for sensitive players.",
+    "tips_ko": "고정된 탑다운 카메라는 멀미를 유발하지 않으므로 별도의 설정 조정이 필요하지 않습니다.",
+    "review_sample_count": 0,
+    "motion_hit_count": 0,
+    "updated_at": "2026-12-26"
+  },
+  {
+    "appid": 560130,
+    "slug": "pillars-of-eternity-ii-deadfire",
+    "title_en": "Pillars of Eternity II: Deadfire",
+    "title_ko": "Pillars of Eternity II: Deadfire",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/560130/header.jpg?t=1796380254",
+    "genres_en": [
+      "RPG"
+    ],
+    "genres_ko": [
+      "RPG"
+    ],
+    "offline_single": true,
+    "safety_grade": "A",
+    "camera_type": "topdown",
+    "free_3d_camera": false,
+    "fov_option": false,
+    "turn_based": true,
+    "motion_triggers_en": [
+      "Isometric perspective",
+      "No camera rotation"
+    ],
+    "motion_triggers_ko": [
+      "등축 투영 시점",
+      "카메라 회전 없음"
+    ],
+    "summary_en": "Pillars of Eternity II: Deadfire is an isometric, top-down RPG with an optional turn-based mode, posing virtually no risk of 3D motion sickness.",
+    "summary_ko": "필 오브 이터니티 2: 데드파이어는 탑다운 시점의 2D 등축 투영 RPG이며 턴제 모드를 지원하여 3D 멀미 위험이 거의 없습니다.",
+    "tips_en": "No specific settings are needed as the fixed top-down perspective is inherently motion-sickness friendly.",
+    "tips_ko": "고정된 탑다운 시점이므로 멀미 예방을 위한 별도의 설정이 필요 없습니다.",
+    "review_sample_count": 0,
+    "motion_hit_count": 0,
+    "updated_at": "2026-12-26"
+  },
+  {
+    "appid": 1184370,
+    "slug": "pathfinder-wrath-of-the-righteous-enhanced-edition",
+    "title_en": "Pathfinder: Wrath of the Righteous - Enhanced Edition",
+    "title_ko": "Pathfinder: Wrath of the Righteous - Enhanced Edition",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1184370/header.jpg?t=1793719076",
+    "genres_en": [
+      "Action",
+      "Adventure",
+      "Indie",
+      "RPG",
+      "Strategy"
+    ],
+    "genres_ko": [
+      "액션",
+      "어드벤처",
+      "인디",
+      "RPG",
+      "전략"
+    ],
+    "offline_single": true,
+    "safety_grade": "A",
+    "camera_type": "topdown",
+    "free_3d_camera": false,
+    "fov_option": false,
+    "turn_based": false,
+    "motion_triggers_en": [
+      "Isometric View",
+      "Static Camera"
+    ],
+    "motion_triggers_ko": [
+      "쿼터뷰 시점",
+      "고정 카메라"
+    ],
+    "summary_en": "The game uses a fixed isometric top-down perspective with no 3D camera rotation, presenting virtually no motion sickness risk.",
+    "summary_ko": "이 게임은 3D 카메라 회전이 없는 고정된 쿼터뷰 탑다운 시점을 사용하여 멀미 위험이 거의 없습니다.",
+    "tips_en": "No specific settings are needed as the fixed perspective is inherently comfortable for sensitive players.",
+    "tips_ko": "고정된 시점을 사용하여 멀미를 유발하는 요소가 적으므로 별도의 설정 변경은 필요 없습니다.",
+    "review_sample_count": 0,
+    "motion_hit_count": 0,
+    "updated_at": "2026-12-26"
+  },
+  {
+    "appid": 640820,
+    "slug": "pathfinder-kingmaker-enhanced-plus-edition",
+    "title_en": "Pathfinder: Kingmaker — Enhanced Plus Edition",
+    "title_ko": "Pathfinder: Kingmaker — Enhanced Plus Edition",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/640820/header.jpg?t=1782382964",
+    "genres_en": [
+      "Adventure",
+      "RPG"
+    ],
+    "genres_ko": [
+      "어드벤처",
+      "RPG"
+    ],
+    "offline_single": true,
+    "safety_grade": "A",
+    "camera_type": "topdown",
+    "free_3d_camera": false,
+    "fov_option": false,
+    "turn_based": false,
+    "motion_triggers_en": [
+      "Isometric View"
+    ],
+    "motion_triggers_ko": [
+      "등고선 시점"
+    ],
+    "summary_en": "Pathfinder: Kingmaker features an isometric, fixed top-down perspective with no 3D camera rotation, making it extremely safe from motion sickness.",
+    "summary_ko": "패스파인더: Kingmaker는 3D 카메라 회전이 없는 고정된 탑다운 등각 시점을 사용하여 멀미 위험이 거의 없습니다.",
+    "tips_en": "No special settings are needed as the fixed isometric camera rarely causes any dizziness.",
+    "tips_ko": "고정된 등각 시점 뷰이므로 멀미를 유발할 가능성이 낮아 별도의 설정이 필요하지 않습니다.",
+    "review_sample_count": 0,
+    "motion_hit_count": 0,
+    "updated_at": "2026-12-26"
+  },
+  {
+    "appid": 683320,
+    "slug": "gris",
+    "title_en": "GRIS",
+    "title_ko": "GRIS",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/683320/header.jpg?t=1759429603",
+    "genres_en": [
+      "Adventure",
+      "Indie"
+    ],
+    "genres_ko": [
+      "어드벤처",
+      "인디"
+    ],
+    "offline_single": true,
+    "safety_grade": "A",
+    "camera_type": "topdown",
+    "free_3d_camera": false,
+    "fov_option": false,
+    "turn_based": false,
+    "motion_triggers_en": [
+      "side-scrolling movement"
+    ],
+    "motion_triggers_ko": [
+      "횡스크롤 움직임"
+    ],
+    "summary_en": "GRIS is a 2D side-scrolling platformer with fixed perspectives, posing virtually no risk of 3D motion sickness.",
+    "summary_ko": "그리스(GRIS)는 고정된 시점의 2D 횡스크롤 플랫포머 게임으로, 3D 멀미 위험이 거의 없습니다.",
+    "tips_en": "No special settings are needed as the game uses a gentle 2D art style and fixed camera.",
+    "tips_ko": "부드러운 2D 아트 스타일과 고정 카메라를 사용하여 별도의 멀미 방지 설정이 필요하지 않습니다.",
+    "review_sample_count": 0,
+    "motion_hit_count": 0,
+    "updated_at": "2026-12-26"
+  },
+  {
+    "appid": 553420,
+    "slug": "tunic",
+    "title_en": "TUNIC",
+    "title_ko": "TUNIC",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/553420/header.jpg?t=1783359656",
+    "genres_en": [
+      "Action",
+      "Adventure",
+      "RPG"
+    ],
+    "genres_ko": [
+      "액션",
+      "어드벤처",
+      "RPG"
+    ],
+    "offline_single": true,
+    "safety_grade": "A",
+    "camera_type": "topdown",
+    "free_3d_camera": false,
+    "fov_option": false,
+    "turn_based": false,
+    "motion_triggers_en": [
+      "Fixed isometric perspective",
+      "No free camera rotation"
+    ],
+    "motion_triggers_ko": [
+      "고정된 아이소메트릭 시점",
+      "자유 시점 회전 없음"
+    ],
+    "summary_en": "TUNIC features a fixed isometric perspective with no free 3D camera rotation, resulting in virtually zero motion sickness risk.",
+    "summary_ko": "TUNIC은 자유 3D 카메라 회전이 없는 고정된 아이소메트릭 시점을 사용하여 멀미 위험이 거의 없습니다.",
+    "tips_en": "No special settings are needed as the fixed camera naturally prevents motion sickness.",
+    "tips_ko": "고정된 카메라 덕분에 멀미를 유발하지 않아 별도의 설정이 필요 없습니다.",
+    "review_sample_count": 0,
+    "motion_hit_count": 0,
+    "updated_at": "2026-12-26"
+  },
+  {
+    "appid": 881100,
+    "slug": "noita",
+    "title_en": "Noita",
+    "title_ko": "Noita",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/881100/header.jpg?t=1675987871",
+    "genres_en": [
+      "Action",
+      "Adventure",
+      "Indie",
+      "RPG",
+      "Simulation"
+    ],
+    "genres_ko": [
+      "액션",
+      "어드벤처",
+      "인디",
+      "RPG",
+      "시뮬레이션"
+    ],
+    "offline_single": true,
+    "safety_grade": "A",
+    "camera_type": "topdown",
+    "free_3d_camera": false,
+    "fov_option": false,
+    "turn_based": false,
+    "motion_triggers_en": [
+      "Pixel particle effects",
+      "Screen shake"
+    ],
+    "motion_triggers_ko": [
+      "픽셀 파티클 효과",
+      "화면 흔들림"
+    ],
+    "summary_en": "Noita is a 2D pixel-art roguelite with a fixed top-down perspective, resulting in virtually no risk of 3D motion sickness.",
+    "summary_ko": "노이타는 고정된 탑뷰 시점의 2D 픽셀 아트로 제작되어 3D 멀미 위험이 거의 없습니다.",
+    "tips_en": "You can disable screen shake in the video settings if fast visual disturbances cause discomfort.",
+    "tips_ko": "빠른 시각적 자극이 불편하다면 비디오 설정에서 화면 흔들림(Screen Shake)을 비활성화하세요.",
+    "review_sample_count": 0,
+    "motion_hit_count": 0,
+    "updated_at": "2026-12-26"
+  },
+  {
+    "appid": 247080,
+    "slug": "crypt-of-the-necrodancer",
+    "title_en": "Crypt of the NecroDancer",
+    "title_ko": "Crypt of the NecroDancer",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/247080/d82a7663aad7a678370462212071264cbee7fb47/header.jpg?t=1796342161",
+    "genres_en": [
+      "Action",
+      "Indie",
+      "RPG"
+    ],
+    "genres_ko": [
+      "액션",
+      "인디",
+      "RPG"
+    ],
+    "offline_single": true,
+    "safety_grade": "A",
+    "camera_type": "topdown",
+    "free_3d_camera": false,
+    "fov_option": false,
+    "turn_based": false,
+    "motion_triggers_en": [
+      "Grid-based movement",
+      "Flashing visuals"
+    ],
+    "motion_triggers_ko": [
+      "격자 기반 이동",
+      "화면 깜박임"
+    ],
+    "summary_en": "Crypt of the NecroDancer features a fixed top-down 2D perspective with grid-based movement, resulting in zero 3D motion sickness risk.",
+    "summary_ko": "크립트 오브 더 네크로댄서는 고정된 탑다운 2D 시점과 격자 기반 이동 방식을 사용하여 3D 멀미 위험이 전혀 없습니다.",
+    "tips_en": "If photosensitive effects cause eye strain, you can disable screen shake or flashing lights in the game options.",
+    "tips_ko": "빛 민감성 효과로 인해 눈이 피로하다면 게임 옵션에서 화면 흔들림이나 번쩍이는 효과를 끌 수 있습니다.",
+    "review_sample_count": 0,
+    "motion_hit_count": 0,
+    "updated_at": "2026-12-26"
+  },
+  {
+    "appid": 1102190,
+    "slug": "monster-train",
+    "title_en": "Monster Train",
+    "title_ko": "Monster Train",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1102190/header.jpg?t=1779381275",
+    "genres_en": [
+      "Strategy"
+    ],
+    "genres_ko": [
+      "전략"
+    ],
+    "offline_single": true,
+    "safety_grade": "A",
+    "camera_type": "topdown",
+    "free_3d_camera": false,
+    "fov_option": false,
+    "turn_based": true,
+    "motion_triggers_en": [
+      "None"
+    ],
+    "motion_triggers_ko": [
+      "없음"
+    ],
+    "summary_en": "Monster Train is a turn-based deckbuilding strategy game with a fixed top-down perspective, posing zero risk for 3D motion sickness.",
+    "summary_ko": "몬스터 트레인은 고정된 탑뷰 시점의 턴제 덱빌딩 전략 게임으로, 3D 멀미 위험이 전혀 없습니다.",
+    "tips_en": "No special settings are needed as the game does not feature 3D camera movement.",
+    "tips_ko": "3D 카메라 이동이 없으므로 별도의 설정이 필요하지 않습니다.",
+    "review_sample_count": 0,
+    "motion_hit_count": 0,
+    "updated_at": "2026-12-26"
+  },
+  {
+    "appid": 787480,
+    "slug": "phoenix-wright-ace-attorney-trilogy",
+    "title_en": "Phoenix Wright: Ace Attorney Trilogy",
+    "title_ko": "Phoenix Wright: Ace Attorney Trilogy",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/787480/header.jpg?t=1768866317",
+    "genres_en": [
+      "Adventure"
+    ],
+    "genres_ko": [
+      "어드벤처"
+    ],
+    "offline_single": true,
+    "safety_grade": "A",
+    "camera_type": "2d",
+    "free_3d_camera": false,
+    "fov_option": false,
+    "turn_based": true,
+    "motion_triggers_en": [
+      "Static screen",
+      "Text-based gameplay"
+    ],
+    "motion_triggers_ko": [
+      "정적 화면",
+      "텍스트 위주 플레이"
+    ],
+    "summary_en": "This is a 2D visual novel and adventure game with static screens and text-based gameplay, posing virtually zero risk for 3D motion sickness.",
+    "summary_ko": "정적 화면과 텍스트 위주로 진행되는 2D 비주얼 노벨 및 어드벤처 게임으로, 3D 멀미 위험이 거의 없습니다.",
+    "tips_en": "No motion sickness settings are needed as the game features fixed 2D visuals and text-driven progression.",
+    "tips_ko": "고정된 2D 그래픽과 텍스트 중심의 진행이므로 별도의 멀미 방지 설정이 필요하지 않습니다.",
+    "review_sample_count": 0,
+    "motion_hit_count": 0,
+    "updated_at": "2026-12-26"
+  },
+  {
+    "appid": 1971650,
+    "slug": "octopath-traveler-ii",
+    "title_en": "OCTOPATH TRAVELER II",
+    "title_ko": "옥토패스 트래블러 II",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1971650/header.jpg?t=1788247720",
+    "genres_en": [
+      "RPG"
+    ],
+    "genres_ko": [
+      "RPG"
+    ],
+    "offline_single": true,
+    "safety_grade": "A",
+    "camera_type": "topdown",
+    "free_3d_camera": false,
+    "fov_option": false,
+    "turn_based": true,
+    "motion_triggers_en": [
+      "Pixel art style",
+      "Turn-based combat"
+    ],
+    "motion_triggers_ko": [
+      "도트 그래픽 스타일",
+      "턴제 전투"
+    ],
+    "summary_en": "OCTOPATH TRAVELER II features a 2.5D HD-2D aesthetic with fixed camera angles and turn-based combat, resulting in a zero motion sickness risk.",
+    "summary_ko": "OCTOPATH TRAVELER II는 고정된 카메라 시점과 턴제 전투를 사용하는 2.5D HD-2D 그래픽을 채택하여 멀미 위험이 전혀 없습니다.",
+    "tips_en": "No specific settings are needed as the game utilizes a stable fixed perspective and turn-based mechanics.",
+    "tips_ko": "안정적인 고정 시점과 턴제 시스템을 사용하므로 별도의 멀미 방지 설정이 필요하지 않습니다.",
+    "review_sample_count": 0,
+    "motion_hit_count": 0,
+    "updated_at": "2026-12-26"
   }
 ]
