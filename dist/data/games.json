@@ -4626,5 +4626,295 @@
     "review_sample_count": 0,
     "motion_hit_count": 0,
     "updated_at": "2026-12-26"
+  },
+  {
+    "appid": 1281930,
+    "slug": "tmodloader",
+    "title_en": "tModLoader",
+    "title_ko": "tModLoader",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1281930/header.jpg?t=1793819597",
+    "genres_en": [
+      "Action",
+      "Adventure",
+      "Indie",
+      "RPG",
+      "Free To Play"
+    ],
+    "genres_ko": [
+      "액션",
+      "어드벤처",
+      "인디",
+      "RPG",
+      "무료 플레이"
+    ],
+    "offline_single": true,
+    "safety_grade": "A",
+    "camera_type": "topdown",
+    "free_3d_camera": false,
+    "fov_option": false,
+    "turn_based": false,
+    "motion_triggers_en": [
+      "2D side-scrolling",
+      "Fast scrolling"
+    ],
+    "motion_triggers_ko": [
+      "2D 횡스크롤",
+      "빠른 화면 스크롤"
+    ],
+    "summary_en": "tModLoader is a 2D side-scrolling sandbox game with a fixed camera perspective, posing virtually no motion sickness risk.",
+    "summary_ko": "tModLoader는 고정된 시점의 2D 횡스크롤 샌드박스 게임으로, 멀미 위험이 거의 없습니다.",
+    "tips_en": "Disable screen shake in the video settings if fast action causes any visual discomfort.",
+    "tips_ko": "빠른 액션으로 인해 시각적 불편함이 느껴진다면 비디오 설정에서 화면 흔들림(Screen Shake)을 끄세요.",
+    "review_sample_count": 0,
+    "motion_hit_count": 0,
+    "updated_at": "2026-12-26"
+  },
+  {
+    "appid": 500,
+    "slug": "left-4-dead",
+    "title_en": "Left 4 Dead",
+    "title_ko": "Left 4 Dead",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/500/header.jpg?t=1745368560",
+    "genres_en": [
+      "Action"
+    ],
+    "genres_ko": [
+      "액션"
+    ],
+    "offline_single": true,
+    "safety_grade": "D",
+    "camera_type": "free3d",
+    "free_3d_camera": true,
+    "fov_option": false,
+    "turn_based": false,
+    "motion_triggers_en": [
+      "First-person perspective",
+      "Fast-paced movement",
+      "Camera shaking"
+    ],
+    "motion_triggers_ko": [
+      "1인칭 시점",
+      "빠른 이동",
+      "카메라 흔들림"
+    ],
+    "summary_en": "Left 4 Dead is a fast-paced first-person shooter featuring frantic movement and intense action, posing a high risk of motion sickness for sensitive players.",
+    "summary_ko": "레프트 4 데드는 빠른 이동과 강렬한 액션이 포함된 속도감 있는 1인칭 슈팅 게임으로, 멀미에 민감한 플레이어에게 높은 멀미 위험을 유발합니다.",
+    "tips_en": "Lower the mouse sensitivity, disable view bobbing if possible, and take frequent breaks to reduce dizziness.",
+    "tips_ko": "마우스 감도를 낮추고, 가능한 경우 시야 흔들림(view bobbing)을 끄며, 자주 휴식을 취해 어지러움을 줄이세요.",
+    "review_sample_count": 0,
+    "motion_hit_count": 0,
+    "updated_at": "2026-12-26"
+  },
+  {
+    "appid": 550,
+    "slug": "left-4-dead-2",
+    "title_en": "Left 4 Dead 2",
+    "title_ko": "Left 4 Dead 2",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/550/header.jpg?t=1772742214",
+    "genres_en": [
+      "Action"
+    ],
+    "genres_ko": [
+      "액션"
+    ],
+    "offline_single": true,
+    "safety_grade": "D",
+    "camera_type": "free3d",
+    "free_3d_camera": true,
+    "fov_option": true,
+    "turn_based": false,
+    "motion_triggers_en": [
+      "first-person perspective",
+      "fast-paced combat",
+      "camera bobbing"
+    ],
+    "motion_triggers_ko": [
+      "1인칭 시점",
+      "빠른 속도의 전투",
+      "카메라 흔들림"
+    ],
+    "summary_en": "Left 4 Dead 2 is a fast-paced first-person shooter with intense camera movements, making it a high risk for motion sickness.",
+    "summary_ko": "레프트 4 데드 2는 격렬한 카메라 움직임이 동반되는 빠른 페이스의 1인칭 슈팅 게임으로, 멀미 유발 위험이 높습니다.",
+    "tips_en": "Increase the field of view (FOV) in settings and lower mouse sensitivity to reduce camera sway.",
+    "tips_ko": "설정에서 시야각(FOV)을 넓히고 마우스 감도를 낮추어 카메라 흔들림을 줄이세요.",
+    "review_sample_count": 0,
+    "motion_hit_count": 0,
+    "updated_at": "2026-12-26"
+  },
+  {
+    "appid": 240,
+    "slug": "counter-strike-source",
+    "title_en": "Counter-Strike: Source",
+    "title_ko": "Counter-Strike: Source",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/240/header.jpg?t=1745368575",
+    "genres_en": [
+      "Action"
+    ],
+    "genres_ko": [
+      "액션"
+    ],
+    "offline_single": false,
+    "safety_grade": "D",
+    "camera_type": "free3d",
+    "free_3d_camera": true,
+    "fov_option": true,
+    "turn_based": false,
+    "motion_triggers_en": [
+      "First-person perspective",
+      "Fast mouse movement",
+      "Narrow field of view"
+    ],
+    "motion_triggers_ko": [
+      "1인칭 시점",
+      "빠른 화면 전환",
+      "좁은 시야각"
+    ],
+    "summary_en": "Counter-Strike: Source is a fast-paced first-person shooter with free 3D camera movement, which carries a high risk of motion sickness for sensitive players.",
+    "summary_ko": "카운터 스트라이크: 소스는 자유로운 3D 카메라 움직임이 있는 빠른 페이스의 1인칭 슈팅 게임으로, 민감한 플레이어에게 멀미 위험이 높습니다.",
+    "tips_en": "Increase the field of view (FOV) if available through console commands and take frequent breaks to reduce dizziness.",
+    "tips_ko": "콘솔 명령어를 통해 시야각(FOV)을 넓히고, 어지러움이 느껴질 때 자주 휴식을 취하세요.",
+    "review_sample_count": 0,
+    "motion_hit_count": 0,
+    "updated_at": "2026-12-26"
+  },
+  {
+    "appid": 320,
+    "slug": "half-life-2-deathmatch",
+    "title_en": "Half-Life 2: Deathmatch",
+    "title_ko": "Half-Life 2: Deathmatch",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/320/header.jpg?t=1749481506",
+    "genres_en": [
+      "Action"
+    ],
+    "genres_ko": [
+      "액션"
+    ],
+    "offline_single": false,
+    "safety_grade": "D",
+    "camera_type": "free3d",
+    "free_3d_camera": true,
+    "fov_option": false,
+    "turn_based": false,
+    "motion_triggers_en": [
+      "first-person view",
+      "fast movement speed",
+      "physics-based chaos"
+    ],
+    "motion_triggers_ko": [
+      "1인칭 시점",
+      "빠른 이동 속도",
+      "물리 엔진 기반 혼란"
+    ],
+    "summary_en": "Half-Life 2: Deathmatch is a fast-paced first-person shooter with intense movement and physics-based interactions, posing a high risk of motion sickness.",
+    "summary_ko": "하프 라이프 2: 데스매치는 격렬한 움직임과 물리 기반 상호작용이 포함된 빠른 페이스의 1인칭 슈팅 게임으로, 멀미 유발 위험이 높습니다.",
+    "tips_en": "Try to limit play sessions, increase the field of view (FOV) via console commands if available, and take frequent breaks.",
+    "tips_ko": "플레이 시간을 제한하고, 가능하면 콘솔 명령어를 통해 시야각(FOV)을 넓히며, 자주 휴식을 취하세요.",
+    "review_sample_count": 0,
+    "motion_hit_count": 0,
+    "updated_at": "2026-12-26"
+  },
+  {
+    "appid": 360,
+    "slug": "half-life-deathmatch-source",
+    "title_en": "Half-Life Deathmatch: Source",
+    "title_ko": "Half-Life Deathmatch: Source",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/360/header.jpg?t=1745368549",
+    "genres_en": [
+      "Action"
+    ],
+    "genres_ko": [
+      "액션"
+    ],
+    "offline_single": false,
+    "safety_grade": "D",
+    "camera_type": "free3d",
+    "free_3d_camera": true,
+    "fov_option": false,
+    "turn_based": false,
+    "motion_triggers_en": [
+      "Fast-paced movement",
+      "First-person perspective",
+      "Rapid camera rotation"
+    ],
+    "motion_triggers_ko": [
+      "빠른 이동 속도",
+      "1인칭 시점",
+      "격렬한 시점 회전"
+    ],
+    "summary_en": "As a classic first-person shooter running on the Source engine, it features fast-paced movement and rapid camera rotation which present a high risk of motion sickness.",
+    "summary_ko": "소스 엔진 기반의 고전 1인칭 슈팅 게임으로, 빠른 이동 속도와 격렬한 시점 회전 때문에 멀미 위험이 매우 높습니다.",
+    "tips_en": "Try to increase the field of view (FOV) via console commands if possible, and take frequent breaks during play sessions.",
+    "tips_ko": "가능하다면 콘솔 명령어를 통해 시야각(FOV)을 넓히고, 플레이 도중 자주 휴식을 취하세요.",
+    "review_sample_count": 0,
+    "motion_hit_count": 0,
+    "updated_at": "2026-12-26"
+  },
+  {
+    "appid": 420,
+    "slug": "half-life-2-episode-two",
+    "title_en": "Half-Life 2: Episode Two",
+    "title_ko": "Half-Life 2: Episode Two",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/420/header.jpg?t=1745368556",
+    "genres_en": [
+      "Action"
+    ],
+    "genres_ko": [
+      "액션"
+    ],
+    "offline_single": true,
+    "safety_grade": "D",
+    "camera_type": "free3d",
+    "free_3d_camera": true,
+    "fov_option": false,
+    "turn_based": false,
+    "motion_triggers_en": [
+      "First-person perspective",
+      "Fast camera movement",
+      "Narrow field of view"
+    ],
+    "motion_triggers_ko": [
+      "1인칭 시점",
+      "빠른 카메라 움직임",
+      "좁은 시야각"
+    ],
+    "summary_en": "Half-Life 2: Episode Two is a classic first-person shooter featuring fast-paced movement and a fixed field of view, creating a high risk of motion sickness.",
+    "summary_ko": "하프 라이프 2: 에피소드 투는 빠른 이동 속도와 고정된 시야각을 가진 전형적인 1인칭 슈팅 게임으로, 멀미를 유발할 위험이 높습니다.",
+    "tips_en": "Take frequent breaks, sit further away from the monitor, and if possible, use console commands to increase the field of view (FOV).",
+    "tips_ko": "주기적으로 휴식을 취하고 모니터에서 멀리 떨어져 앉으며, 가능하다면 콘솔 명령어를 통해 시야각(FOV)을 넓혀보세요.",
+    "review_sample_count": 0,
+    "motion_hit_count": 0,
+    "updated_at": "2026-12-26"
+  },
+  {
+    "appid": 22130,
+    "slug": "hearts-of-iron-2-complete",
+    "title_en": "Hearts of Iron 2 Complete",
+    "title_ko": "Hearts of Iron 2 Complete",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/22130/header.jpg?t=1669909739",
+    "genres_en": [
+      "Strategy"
+    ],
+    "genres_ko": [
+      "전략"
+    ],
+    "offline_single": true,
+    "safety_grade": "A",
+    "camera_type": "topdown",
+    "free_3d_camera": false,
+    "fov_option": false,
+    "turn_based": false,
+    "motion_triggers_en": [
+      "none"
+    ],
+    "motion_triggers_ko": [
+      "없음"
+    ],
+    "summary_en": "Hearts of Iron 2 Complete is a traditional top-down grand strategy game with static map views and no 3D camera movement, posing zero risk for motion sickness.",
+    "summary_ko": "하츠 오브 아이언 2 컴플리트는 고정된 2차원 지도 화면을 사용하는 전통적인 대전략 게임으로, 3D 카메라 움직임이 없어 멀미 위험이 전혀 없습니다.",
+    "tips_en": "No special settings are needed as the game utilizes a completely flat 2D map interface.",
+    "tips_ko": "완전한 평면 2D 지도 인터페이스를 사용하므로 별도의 멀미 방지 설정이 필요 없습니다.",
+    "review_sample_count": 0,
+    "motion_hit_count": 0,
+    "updated_at": "2026-12-26"
   }
 ]
