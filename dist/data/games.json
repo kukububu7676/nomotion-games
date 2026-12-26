@@ -6374,5 +6374,1087 @@
     "review_sample_count": 0,
     "motion_hit_count": 0,
     "updated_at": "2026-12-26"
+  },
+  {
+    "appid": 1455840,
+    "slug": "dorfromantik",
+    "title_en": "Dorfromantik",
+    "title_ko": "Dorfromantik",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1455840/header.jpg?t=1786951108",
+    "genres_en": [
+      "Casual",
+      "Indie",
+      "Simulation",
+      "Strategy"
+    ],
+    "genres_ko": [
+      "캐주얼",
+      "인디",
+      "시뮬레이션",
+      "전략"
+    ],
+    "offline_single": true,
+    "safety_grade": "A",
+    "camera_type": "topdown",
+    "free_3d_camera": false,
+    "fov_option": false,
+    "turn_based": true,
+    "motion_triggers_en": [
+      "None"
+    ],
+    "motion_triggers_ko": [
+      "없음"
+    ],
+    "summary_en": "Dorfromantik is a peaceful tile-placement puzzle game with a static top-down perspective, posing virtually zero risk of motion sickness.",
+    "summary_ko": "도르프로만틱은 고정된 탑다운 시점의 평화로운 타일 배치 퍼즐 게임으로, 멀미를 유발할 위험이 거의 없습니다.",
+    "tips_en": "No special settings are needed as the camera movement is extremely gentle and controlled by the player.",
+    "tips_ko": "카메라 움직임이 매우 부드럽고 플레이어에 의해 통제되므로 별도의 설정이 필요하지 않습니다.",
+    "review_sample_count": 0,
+    "motion_hit_count": 0,
+    "updated_at": "2026-12-26"
+  },
+  {
+    "appid": 1135690,
+    "slug": "unpacking",
+    "title_en": "Unpacking",
+    "title_ko": "Unpacking 언패킹",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1135690/header.jpg?t=1789426289",
+    "genres_en": [
+      "Casual",
+      "Indie",
+      "Simulation"
+    ],
+    "genres_ko": [
+      "캐주얼",
+      "인디",
+      "시뮬레이션"
+    ],
+    "offline_single": true,
+    "safety_grade": "A",
+    "camera_type": "topdown",
+    "free_3d_camera": false,
+    "fov_option": false,
+    "turn_based": true,
+    "motion_triggers_en": [
+      "none"
+    ],
+    "motion_triggers_ko": [
+      "없음"
+    ],
+    "summary_en": "Unpacking is a 2D isometric puzzle game with zero 3D camera movement, posing no motion sickness risk.",
+    "summary_ko": "언패킹은 2D 아이소메트릭 퍼즐 게임으로 3D 카메라 움직임이 전혀 없어 멀미 위험이 없습니다.",
+    "tips_en": "No special settings are needed as the game uses a static 2D perspective.",
+    "tips_ko": "정적인 2D 시점을 사용하므로 특별한 설정이 필요하지 않습니다.",
+    "review_sample_count": 0,
+    "motion_hit_count": 0,
+    "updated_at": "2026-12-26"
+  },
+  {
+    "appid": 972660,
+    "slug": "spiritfarer-farewell-edition",
+    "title_en": "Spiritfarer®: Farewell Edition",
+    "title_ko": "Spiritfarer®: 작별 인사 에디션",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/972660/header.jpg?t=1796057778",
+    "genres_en": [
+      "Adventure",
+      "Indie",
+      "Simulation"
+    ],
+    "genres_ko": [
+      "어드벤처",
+      "인디",
+      "시뮬레이션"
+    ],
+    "offline_single": true,
+    "safety_grade": "A",
+    "camera_type": "2d",
+    "free_3d_camera": false,
+    "fov_option": false,
+    "turn_based": false,
+    "motion_triggers_en": [
+      "Side-scrolling movement",
+      "Screen transitions"
+    ],
+    "motion_triggers_ko": [
+      "횡스크롤 이동",
+      "화면 전환"
+    ],
+    "summary_en": "Spiritfarer is a 2D side-scrolling management game with no 3D camera movement, posing virtually no risk of motion sickness.",
+    "summary_ko": "스피릿페어러는 3D 카메라 이동이 없는 2D 횡스크롤 경영 게임으로, 멀미를 유발할 위험이 거의 없습니다.",
+    "tips_en": "No special settings are needed as the game uses a fixed 2D perspective.",
+    "tips_ko": "고정된 2D 시점을 사용하므로 별도의 멀미 방지 설정이 필요하지 않습니다.",
+    "review_sample_count": 0,
+    "motion_hit_count": 0,
+    "updated_at": "2026-12-26"
+  },
+  {
+    "appid": 1150690,
+    "slug": "omori",
+    "title_en": "OMORI",
+    "title_ko": "OMORI",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1150690/header.jpg?t=1671584768",
+    "genres_en": [
+      "Adventure",
+      "Indie",
+      "RPG"
+    ],
+    "genres_ko": [
+      "어드벤처",
+      "인디",
+      "RPG"
+    ],
+    "offline_single": true,
+    "safety_grade": "A",
+    "camera_type": "topdown",
+    "free_3d_camera": false,
+    "fov_option": false,
+    "turn_based": true,
+    "motion_triggers_en": [
+      "none"
+    ],
+    "motion_triggers_ko": [
+      "없음"
+    ],
+    "summary_en": "OMORI is a 2D role-playing game with a top-down perspective, posing virtually no risk of motion sickness.",
+    "summary_ko": "오모리는 탑다운 시점의 2D 롤플레잉 게임으로, 멀미를 유발할 요소가 거의 없습니다.",
+    "tips_en": "No specific settings are required as the game features static camera angles.",
+    "tips_ko": "카메라 시점이 고정되어 있어 별도의 설정 변경이 필요하지 않습니다.",
+    "review_sample_count": 0,
+    "motion_hit_count": 0,
+    "updated_at": "2026-12-26"
+  },
+  {
+    "appid": 420530,
+    "slug": "oneshot",
+    "title_en": "OneShot",
+    "title_ko": "OneShot",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/420530/header.jpg?t=1797837920",
+    "genres_en": [
+      "Adventure",
+      "Casual",
+      "Indie"
+    ],
+    "genres_ko": [
+      "어드벤처",
+      "캐주얼",
+      "인디"
+    ],
+    "offline_single": true,
+    "safety_grade": "A",
+    "camera_type": "topdown",
+    "free_3d_camera": false,
+    "fov_option": false,
+    "turn_based": false,
+    "motion_triggers_en": [
+      "None"
+    ],
+    "motion_triggers_ko": [
+      "없음"
+    ],
+    "summary_en": "OneShot is a 2D top-down puzzle adventure game with no 3D camera movement, posing virtually no risk of motion sickness.",
+    "summary_ko": "원샷(OneShot)은 3D 카메라 움직임이 없는 2D 탑뷰 방식의 퍼즐 어드벤처 게임으로, 멀미를 유발할 위험이 전혀 없습니다.",
+    "tips_en": "No special settings are needed as the game uses a fixed 2D perspective.",
+    "tips_ko": "고정된 2D 시점을 사용하므로 별도의 멀미 방지 설정이 필요하지 않습니다.",
+    "review_sample_count": 0,
+    "motion_hit_count": 0,
+    "updated_at": "2026-12-26"
+  },
+  {
+    "appid": 1055540,
+    "slug": "a-short-hike",
+    "title_en": "A Short Hike",
+    "title_ko": "A Short Hike",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1055540/header.jpg?t=1797389488",
+    "genres_en": [
+      "Adventure",
+      "Indie"
+    ],
+    "genres_ko": [
+      "어드벤처",
+      "인디"
+    ],
+    "offline_single": true,
+    "safety_grade": "B",
+    "camera_type": "fixed3d",
+    "free_3d_camera": false,
+    "fov_option": false,
+    "turn_based": false,
+    "motion_triggers_en": [
+      "gliding rotation",
+      "pixelated scaling"
+    ],
+    "motion_triggers_ko": [
+      "활강 시 시점 회전",
+      "픽셀 그래픽 왜곡"
+    ],
+    "summary_en": "A Short Hike features a gentle elevated follow camera and relaxed pacing, presenting a very low risk of motion sickness. Only fast soaring and banking turns around the mountain peak might cause slight disorientation for sensitive players.",
+    "summary_ko": "어 쇼트 하이크는 완만한 하이 앵글 추적 시점과 여유로운 템포를 지니고 있어 멀미 위험이 매우 낮습니다. 산 정상을 향해 빠르게 활강하거나 선회할 때 민감한 사용자에 한해 약간의 어지러움이 생길 수 있습니다.",
+    "tips_en": "Adjust the pixel size setting to 'Smaller' or smooth in the graphics options if the pixelated visual filter causes eye strain.",
+    "tips_ko": "픽셀 그래픽 효과로 인해 눈이 피로하다면 그래픽 설정에서 픽셀 크기를 줄여 더 부드러운 화면으로 변경해 보세요.",
+    "review_sample_count": 0,
+    "motion_hit_count": 0,
+    "updated_at": "2026-12-26"
+  },
+  {
+    "appid": 1158850,
+    "slug": "the-great-ace-attorney-chronicles",
+    "title_en": "The Great Ace Attorney Chronicles",
+    "title_ko": "The Great Ace Attorney Chronicles",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1158850/header.jpg?t=1787717414",
+    "genres_en": [
+      "Adventure"
+    ],
+    "genres_ko": [
+      "어드벤처"
+    ],
+    "offline_single": true,
+    "safety_grade": "A",
+    "camera_type": "topdown",
+    "free_3d_camera": false,
+    "fov_option": false,
+    "turn_based": true,
+    "motion_triggers_en": [
+      "Text scrolling",
+      "Static scenes"
+    ],
+    "motion_triggers_ko": [
+      "텍스트 스크롤",
+      "정적인 화면"
+    ],
+    "summary_en": "The Great Ace Attorney Chronicles is a narrative-driven adventure game with mostly static screens and visual novel elements, presenting virtually zero risk of 3D motion sickness.",
+    "summary_ko": "대역전재판 나만의 영웅은 주로 정적인 화면과 비주얼 노벨 요소로 구성된 서사 중심의 어드벤처 게임으로, 3D 멀미 위험이 거의 없습니다.",
+    "tips_en": "No special settings are needed as the game utilizes fixed perspectives and text-based gameplay.",
+    "tips_ko": "고정된 시점과 텍스트 기반 게임플레이를 사용하므로 별도의 멀미 방지 설정이 필요하지 않습니다.",
+    "review_sample_count": 0,
+    "motion_hit_count": 0,
+    "updated_at": "2026-12-26"
+  },
+  {
+    "appid": 921570,
+    "slug": "octopath-traveler",
+    "title_en": "OCTOPATH TRAVELER™",
+    "title_ko": "옥토패스 트래블러",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/921570/header.jpg?t=1796386209",
+    "genres_en": [
+      "RPG"
+    ],
+    "genres_ko": [
+      "RPG"
+    ],
+    "offline_single": true,
+    "safety_grade": "A",
+    "camera_type": "topdown",
+    "free_3d_camera": false,
+    "fov_option": false,
+    "turn_based": true,
+    "motion_triggers_en": [
+      "Pixel art depth effect",
+      "Screen transitions"
+    ],
+    "motion_triggers_ko": [
+      "도트 그래픽 원근감 효과",
+      "화면 전환"
+    ],
+    "summary_en": "Octopath Traveler uses a 2.5D HD-2D pixel art style with a fixed perspective and turn-based combat, posing virtually no risk of 3D motion sickness.",
+    "summary_ko": "옥토패스 트래블러는 고정된 시점과 턴제 전투를 사용하는 2.5D HD-2D 도트 그래픽 스타일로, 3D 멀미 위험이 거의 없습니다.",
+    "tips_en": "No specific settings are needed as the game uses a fixed perspective and turn-based mechanics.",
+    "tips_ko": "고정된 시점과 턴제 방식을 사용하므로 별도의 멀미 방지 설정이 필요하지 않습니다.",
+    "review_sample_count": 0,
+    "motion_hit_count": 0,
+    "updated_at": "2026-12-26"
+  },
+  {
+    "appid": 1289310,
+    "slug": "helltaker",
+    "title_en": "Helltaker",
+    "title_ko": "Helltaker",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1289310/header.jpg?t=1620755466",
+    "genres_en": [
+      "Adventure",
+      "Free To Play",
+      "Indie"
+    ],
+    "genres_ko": [
+      "어드벤처",
+      "무료 플레이",
+      "인디"
+    ],
+    "offline_single": true,
+    "safety_grade": "A",
+    "camera_type": "topdown",
+    "free_3d_camera": false,
+    "fov_option": false,
+    "turn_based": true,
+    "motion_triggers_en": [
+      "Grid movement",
+      "Static perspective"
+    ],
+    "motion_triggers_ko": [
+      "격자 이동",
+      "고정된 시점"
+    ],
+    "summary_en": "Helltaker is a 2D top-down puzzle game with turn-based movement and zero 3D camera rotation, presenting virtually no motion sickness risk.",
+    "summary_ko": "헬테이커는 2D 탑뷰 방식의 퍼즐 게임으로, 턴제 이동과 고정된 시점을 사용하여 멀미 유발 요소가 거의 없습니다.",
+    "tips_en": "No special settings are needed as the fixed 2D perspective is inherently comfortable for all players.",
+    "tips_ko": "고정된 2D 시점으로 제작되어 별도의 멀미 방지 설정 없이도 편안하게 플레이할 수 있습니다.",
+    "review_sample_count": 0,
+    "motion_hit_count": 0,
+    "updated_at": "2026-12-26"
+  },
+  {
+    "appid": 606150,
+    "slug": "moonlighter",
+    "title_en": "Moonlighter",
+    "title_ko": "Moonlighter",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/606150/b6b0789b397ed98c8c5871dd2f99945a8fea0332/header.jpg?t=1796732654",
+    "genres_en": [
+      "Action",
+      "Adventure",
+      "Casual",
+      "Indie",
+      "Massively Multiplayer",
+      "RPG",
+      "Simulation",
+      "Free To Play"
+    ],
+    "genres_ko": [
+      "액션",
+      "어드벤처",
+      "캐주얼",
+      "인디",
+      "대규모 멀티플레이어",
+      "RPG",
+      "시뮬레이션",
+      "무료 플레이"
+    ],
+    "offline_single": true,
+    "safety_grade": "A",
+    "camera_type": "topdown",
+    "free_3d_camera": false,
+    "fov_option": false,
+    "turn_based": false,
+    "motion_triggers_en": [
+      "None"
+    ],
+    "motion_triggers_ko": [
+      "없음"
+    ],
+    "summary_en": "Moonlighter is a top-down action RPG with fixed perspective and no 3D camera rotation, resulting in zero motion sickness risk.",
+    "summary_ko": "문라이터는 고정된 시점의 탑다운 액션 RPG로 3D 카메라 회전이 없어 멀미 위험이 전혀 없습니다.",
+    "tips_en": "No special settings are needed as the game uses a traditional 2D top-down perspective.",
+    "tips_ko": "전통적인 2D 탑다운 시점을 사용하므로 별도의 멀미 방지 설정이 필요하지 않습니다.",
+    "review_sample_count": 0,
+    "motion_hit_count": 0,
+    "updated_at": "2026-12-26"
+  },
+  {
+    "appid": 1147560,
+    "slug": "skul-the-hero-slayer",
+    "title_en": "Skul: The Hero Slayer",
+    "title_ko": "Skul: The Hero Slayer",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1147560/header.jpg?t=1774420210",
+    "genres_en": [
+      "Action",
+      "Indie"
+    ],
+    "genres_ko": [
+      "액션",
+      "인디"
+    ],
+    "offline_single": true,
+    "safety_grade": "A",
+    "camera_type": "2d",
+    "free_3d_camera": false,
+    "fov_option": false,
+    "turn_based": false,
+    "motion_triggers_en": [
+      "Fast action",
+      "Screen shake"
+    ],
+    "motion_triggers_ko": [
+      "빠른 액션",
+      "화면 흔들림"
+    ],
+    "summary_en": "Skul: The Hero Slayer is a 2D side-scrolling platformer with zero 3D camera movement, posing virtually no risk of 3D motion sickness.",
+    "summary_ko": "스컬: 더 히어로 슬레이어는 3D 카메라 움직임이 없는 2D 횡스크롤 플랫폼 게임으로, 3D 멀미 위험이 거의 없습니다.",
+    "tips_en": "If fast-paced action causes eye strain, you can disable screen shake effects in the game settings.",
+    "tips_ko": "빠른 액션으로 눈이 피로하다면 게임 설정에서 화면 흔들림 효과를 비활성화할 수 있습니다.",
+    "review_sample_count": 0,
+    "motion_hit_count": 0,
+    "updated_at": "2026-12-26"
+  },
+  {
+    "appid": 1336490,
+    "slug": "against-the-storm",
+    "title_en": "Against the Storm",
+    "title_ko": "Against the Storm 어게인스트 더 스톰",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1336490/4df5edc84dea5dae1269f3f95c2bd2cf22333af6/header.jpg?t=1797516394",
+    "genres_en": [
+      "Simulation",
+      "Strategy"
+    ],
+    "genres_ko": [
+      "시뮬레이션",
+      "전략"
+    ],
+    "offline_single": true,
+    "safety_grade": "A",
+    "camera_type": "topdown",
+    "free_3d_camera": false,
+    "fov_option": false,
+    "turn_based": false,
+    "motion_triggers_en": [
+      "Fixed perspective",
+      "No 3D rotation"
+    ],
+    "motion_triggers_ko": [
+      "고정된 시점",
+      "3D 회전 없음"
+    ],
+    "summary_en": "Against the Storm is a top-down city builder with a fixed camera perspective, presenting zero risk of 3D motion sickness.",
+    "summary_ko": "어게인스트 더 스톰은 고정된 시점의 탑다운 도시 건설 게임으로, 3D 멀미 위험이 전혀 없습니다.",
+    "tips_en": "No specific settings are needed as the fixed perspective does not cause motion sickness.",
+    "tips_ko": "고정된 시점으로 진행되므로 멀미를 유발하는 요소가 없어 별도의 설정이 필요 없습니다.",
+    "review_sample_count": 0,
+    "motion_hit_count": 0,
+    "updated_at": "2026-12-26"
+  },
+  {
+    "appid": 1509960,
+    "slug": "pico-park",
+    "title_en": "PICO PARK",
+    "title_ko": "PICO PARK",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1509960/header.jpg?t=1740033204",
+    "genres_en": [
+      "Action",
+      "Casual",
+      "Indie"
+    ],
+    "genres_ko": [
+      "액션",
+      "캐주얼",
+      "인디"
+    ],
+    "offline_single": false,
+    "safety_grade": "A",
+    "camera_type": "topdown",
+    "free_3d_camera": false,
+    "fov_option": false,
+    "turn_based": false,
+    "motion_triggers_en": [
+      "Fixed camera",
+      "2D perspective"
+    ],
+    "motion_triggers_ko": [
+      "고정 시점",
+      "2D 시야"
+    ],
+    "summary_en": "PICO PARK features a fixed 2D perspective and static camera angles, resulting in virtually no risk of 3D motion sickness.",
+    "summary_ko": "피코 파크(PICO PARK)는 고정된 2D 시점과 정적 화면을 사용하여 3D 멀미 위험이 거의 없습니다.",
+    "tips_en": "No special settings are needed as the game uses a safe 2D fixed view.",
+    "tips_ko": "안전한 2D 고정 시점을 사용하므로 별도의 멀미 방지 설정이 필요하지 않습니다.",
+    "review_sample_count": 0,
+    "motion_hit_count": 0,
+    "updated_at": "2026-12-26"
+  },
+  {
+    "appid": 286160,
+    "slug": "tabletop-simulator",
+    "title_en": "Tabletop Simulator",
+    "title_ko": "Tabletop Simulator",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/286160/3c372d9d8ae9289bec354579ef1e4d98b39822fe/header.jpg?t=1798089698",
+    "genres_en": [
+      "Casual",
+      "Indie",
+      "RPG",
+      "Simulation",
+      "Strategy"
+    ],
+    "genres_ko": [
+      "캐주얼",
+      "인디",
+      "RPG",
+      "시뮬레이션",
+      "전략"
+    ],
+    "offline_single": true,
+    "safety_grade": "B",
+    "camera_type": "free3d",
+    "free_3d_camera": true,
+    "fov_option": true,
+    "turn_based": true,
+    "motion_triggers_en": [
+      "Table flipping physics",
+      "Free camera panning",
+      "Rapid zooming"
+    ],
+    "motion_triggers_ko": [
+      "탁자 뒤집기 물리 효과",
+      "자유 카메라 이동",
+      "빠른 줌인/줌아웃"
+    ],
+    "summary_en": "Tabletop Simulator features a 3D physics sandbox where you can freely move the camera and manipulate objects. While generally slow-paced, sudden camera movements or physics chaos like table flipping can cause mild dizziness.",
+    "summary_ko": "Tabletop Simulator는 카메라를 자유롭게 움직이고 물체를 조작하는 3D 물리 샌드박스 게임입니다. 전반적으로 진행이 느리지만, 갑작스러운 카메라 조작이나 탁자 뒤집기 같은 물리적 혼란은 가벼운 어지러움을 유발할 수 있습니다.",
+    "tips_en": "Lower the camera movement speed in the settings and avoid sudden mouse panning or zooming while manipulating objects.",
+    "tips_ko": "설정에서 카메라 이동 속도를 낮추고, 물체를 조작할 때 마우스를 급격하게 움직이거나 줌하는 것을 피하세요.",
+    "review_sample_count": 0,
+    "motion_hit_count": 0,
+    "updated_at": "2026-12-26"
+  },
+  {
+    "appid": 1366540,
+    "slug": "dyson-sphere-program",
+    "title_en": "Dyson Sphere Program",
+    "title_ko": "Dyson Sphere Program",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1366540/2521472f3f71b6f179515fdcfa33d27c212ba3ce/header.jpg?t=1796893500",
+    "genres_en": [
+      "Indie",
+      "Simulation",
+      "Strategy",
+      "Early Access"
+    ],
+    "genres_ko": [
+      "인디",
+      "시뮬레이션",
+      "전략",
+      "앞서 해보기"
+    ],
+    "offline_single": true,
+    "safety_grade": "C",
+    "camera_type": "free3d",
+    "free_3d_camera": true,
+    "fov_option": false,
+    "turn_based": false,
+    "motion_triggers_en": [
+      "Fast zooming",
+      "Planet rotation",
+      "Wide camera movement"
+    ],
+    "motion_triggers_ko": [
+      "빠른 줌인/아웃",
+      "행성 회전",
+      "광범위한 카메라 이동"
+    ],
+    "summary_en": "Dyson Sphere Program features a free 3D camera that allows zooming between planet surfaces and space, which can cause mild disorientation.",
+    "summary_ko": "다이슨 스피어 프로그램은 행성 표면과 우주 사이를 자유롭게 확대 및 축소하는 3D 카메라를 사용하여 경미한 어지러움을 유발할 수 있습니다.",
+    "tips_en": "Reduce camera movement speed in the settings if available, and take regular breaks during extensive factory building sessions.",
+    "tips_ko": "가능한 경우 설정에서 카메라 이동 속도를 줄이고, 공장을 건설하는 동안 정기적으로 휴식을 취하세요.",
+    "review_sample_count": 0,
+    "motion_hit_count": 0,
+    "updated_at": "2026-12-26"
+  },
+  {
+    "appid": 1127400,
+    "slug": "mindustry",
+    "title_en": "Mindustry",
+    "title_ko": "Mindustry",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1127400/98714db25e9ef5a6ea3d39cd0709a60aae41e8dd/header.jpg?t=1784823019",
+    "genres_en": [
+      "Strategy"
+    ],
+    "genres_ko": [
+      "전략"
+    ],
+    "offline_single": true,
+    "safety_grade": "A",
+    "camera_type": "topdown",
+    "free_3d_camera": false,
+    "fov_option": false,
+    "turn_based": false,
+    "motion_triggers_en": [
+      "None"
+    ],
+    "motion_triggers_ko": [
+      "없음"
+    ],
+    "summary_en": "Mindustry is a 2D top-down factory management and tower defense game with zero 3D camera movement, making it completely safe from motion sickness.",
+    "summary_ko": "Mindustry는 2D 탑다운 방식의 공장 경영 및 타워 방어 게임으로 3D 카메라 움직임이 전혀 없어 멀미 위험이 전혀 없습니다.",
+    "tips_en": "No special settings are needed as the game uses a fixed 2D top-down perspective.",
+    "tips_ko": "고정된 2D 탑다운 시점을 사용하므로 별도의 멀미 방지 설정이 필요하지 않습니다.",
+    "review_sample_count": 0,
+    "motion_hit_count": 0,
+    "updated_at": "2026-12-26"
+  },
+  {
+    "appid": 1318690,
+    "slug": "shapez",
+    "title_en": "shapez",
+    "title_ko": "shapez",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1318690/header.jpg?t=1788789036",
+    "genres_en": [
+      "Casual",
+      "Indie",
+      "Simulation",
+      "Strategy"
+    ],
+    "genres_ko": [
+      "캐주얼",
+      "인디",
+      "시뮬레이션",
+      "전략"
+    ],
+    "offline_single": true,
+    "safety_grade": "A",
+    "camera_type": "topdown",
+    "free_3d_camera": false,
+    "fov_option": false,
+    "turn_based": false,
+    "motion_triggers_en": [
+      "none"
+    ],
+    "motion_triggers_ko": [
+      "없음"
+    ],
+    "summary_en": "shapez is a 2D top-down factory building game with a fixed perspective, presenting zero risk of 3D motion sickness.",
+    "summary_ko": "shapez는 고정된 시점의 2D 탑다운 공장 건설 게임으로, 3D 멀미 위험이 전혀 없습니다.",
+    "tips_en": "No special settings are needed as the game uses a flat 2D perspective.",
+    "tips_ko": "평면 2D 시점을 사용하므로 별도의 멀미 방지 설정이 필요 없습니다.",
+    "review_sample_count": 0,
+    "motion_hit_count": 0,
+    "updated_at": "2026-12-26"
+  },
+  {
+    "appid": 237930,
+    "slug": "transistor",
+    "title_en": "Transistor",
+    "title_ko": "Transistor",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/237930/header.jpg?t=1729113992",
+    "genres_en": [
+      "Action",
+      "Indie",
+      "RPG"
+    ],
+    "genres_ko": [
+      "액션",
+      "인디",
+      "RPG"
+    ],
+    "offline_single": true,
+    "safety_grade": "A",
+    "camera_type": "topdown",
+    "free_3d_camera": false,
+    "fov_option": false,
+    "turn_based": false,
+    "motion_triggers_en": [
+      "Fast paced action",
+      "Visual effects"
+    ],
+    "motion_triggers_ko": [
+      "빠른 액션",
+      "시각 효과"
+    ],
+    "summary_en": "Transistor features a fixed isometric top-down perspective with no 3D camera rotation, presenting a very low risk of motion sickness.",
+    "summary_ko": "트랜지스터는 고정된 뷰와 3D 카메라 회전이 없는 탑다운 시점을 사용하여 멀미 위험이 매우 낮습니다.",
+    "tips_en": "Keep particle effects at default settings and take short breaks if the fast-paced combat causes eye strain.",
+    "tips_ko": "빠른 전투로 인해 눈이 피로할 경우 중간에 짧은 휴식을 취하세요.",
+    "review_sample_count": 0,
+    "motion_hit_count": 0,
+    "updated_at": "2026-12-26"
+  },
+  {
+    "appid": 107100,
+    "slug": "bastion",
+    "title_en": "Bastion",
+    "title_ko": "Bastion",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/107100/header.jpg?t=1729113932",
+    "genres_en": [
+      "Action",
+      "Indie",
+      "RPG"
+    ],
+    "genres_ko": [
+      "액션",
+      "인디",
+      "RPG"
+    ],
+    "offline_single": true,
+    "safety_grade": "A",
+    "camera_type": "topdown",
+    "free_3d_camera": false,
+    "fov_option": false,
+    "turn_based": false,
+    "motion_triggers_en": [
+      "Isometric perspective",
+      "Screen shaking"
+    ],
+    "motion_triggers_ko": [
+      "아이소메트릭 시점",
+      "화면 흔들림"
+    ],
+    "summary_en": "Bastion features a fixed isometric top-down perspective with no 3D camera rotation, making it extremely safe for players prone to motion sickness.",
+    "summary_ko": "배스티온은 3D 카메라 회전이 없는 고정된 아이소메트릭 탑뷰 시점을 사용하여 멀미에 취약한 플레이어에게 매우 안전합니다.",
+    "tips_en": "If available in the settings, disable screen shake to further reduce any minor visual discomfort.",
+    "tips_ko": "설정에 있는 경우 화면 흔들림(Screen Shake) 옵션을 꺼서 미세한 시각적 불편함을 추가로 줄이세요.",
+    "review_sample_count": 0,
+    "motion_hit_count": 0,
+    "updated_at": "2026-12-26"
+  },
+  {
+    "appid": 462770,
+    "slug": "pyre",
+    "title_en": "Pyre",
+    "title_ko": "Pyre",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/462770/header.jpg?t=1729114062",
+    "genres_en": [
+      "Action",
+      "Indie",
+      "RPG"
+    ],
+    "genres_ko": [
+      "액션",
+      "인디",
+      "RPG"
+    ],
+    "offline_single": true,
+    "safety_grade": "A",
+    "camera_type": "topdown",
+    "free_3d_camera": false,
+    "fov_option": false,
+    "turn_based": false,
+    "motion_triggers_en": [
+      "None"
+    ],
+    "motion_triggers_ko": [
+      "없음"
+    ],
+    "summary_en": "Pyre is a 2D party-based RPG featuring a fixed top-down perspective, posing virtually no risk of 3D motion sickness.",
+    "summary_ko": "파이어는 고정된 탑뷰 시점을 사용하는 2D 파티 기반 RPG로, 3D 멀미 위험이 거의 없습니다.",
+    "tips_en": "고정된 2D 시점을 사용하므로 멀미 방지를 위한 별도의 설정이 필요 없습니다.",
+    "tips_ko": "고정된 2D 시점을 사용하므로 멀미 방지를 위한 별도의 설정이 필요 없습니다.",
+    "review_sample_count": 0,
+    "motion_hit_count": 0,
+    "updated_at": "2026-12-26"
+  },
+  {
+    "appid": 248820,
+    "slug": "risk-of-rain-2013",
+    "title_en": "Risk of Rain (2013)",
+    "title_ko": "Risk of Rain (2013)",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/248820/header.jpg?t=1782157778",
+    "genres_en": [
+      "Action",
+      "Indie",
+      "RPG"
+    ],
+    "genres_ko": [
+      "액션",
+      "인디",
+      "RPG"
+    ],
+    "offline_single": true,
+    "safety_grade": "A",
+    "camera_type": "topdown",
+    "free_3d_camera": false,
+    "fov_option": false,
+    "turn_based": false,
+    "motion_triggers_en": [
+      "Fast platforming",
+      "Screen clutter",
+      "Flashing lights"
+    ],
+    "motion_triggers_ko": [
+      "빠른 플랫포밍",
+      "화면 복잡함",
+      "번쩍이는 효과"
+    ],
+    "summary_en": "Risk of Rain is a 2D side-scrolling action platformer with fixed perspectives, posing minimal risk for 3D motion sickness. However, fast-paced chaotic combat and screen clutter might cause mild visual fatigue.",
+    "summary_ko": "리스크 오브 레인은 고정된 시점의 2D 횡스크롤 액션 플랫포머로, 3D 멀미 위험이 거의 없습니다. 다만, 빠른 속도의 혼란스러운 전투와 화면 복잡함으로 인해 가벼운 시각적 피로감이 발생할 수 있습니다.",
+    "tips_en": "Reduce particle effects and lower the game speed or clutter in settings if available, and take regular breaks during intense runs.",
+    "tips_ko": "설정에서 파티클 효과를 줄이거나 화면이 너무 복잡해지지 않도록 조절하고, 플레이 중 주기적으로 휴식을 취하세요.",
+    "review_sample_count": 0,
+    "motion_hit_count": 0,
+    "updated_at": "2026-12-26"
+  },
+  {
+    "appid": 1337520,
+    "slug": "risk-of-rain-returns",
+    "title_en": "Risk of Rain Returns",
+    "title_ko": "Risk of Rain Returns",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1337520/header.jpg?t=1782157557",
+    "genres_en": [
+      "Action"
+    ],
+    "genres_ko": [
+      "액션"
+    ],
+    "offline_single": true,
+    "safety_grade": "A",
+    "camera_type": "topdown",
+    "free_3d_camera": false,
+    "fov_option": false,
+    "turn_based": false,
+    "motion_triggers_en": [
+      "fast-paced action",
+      "visual clutter"
+    ],
+    "motion_triggers_ko": [
+      "빠른 액션",
+      "시각적 혼란"
+    ],
+    "summary_en": "Risk of Rain Returns is a 2D side-scrolling action platformer with a fixed perspective, posing virtually no motion sickness risk.",
+    "summary_ko": "리스크 오브 레인 리턴즈는 고정된 시점의 2D 횡스크롤 액션 플랫폼 게임으로, 멀미 위험이 거의 없습니다.",
+    "tips_en": "Reduce screen shake in the video settings if particle effects and fast combat movements feel overwhelming.",
+    "tips_ko": "파티클 효과와 빠른 전투 움직임이 부담스럽다면 비디오 설정에서 화면 흔들림(Screen Shake)을 줄이세요.",
+    "review_sample_count": 0,
+    "motion_hit_count": 0,
+    "updated_at": "2026-12-26"
+  },
+  {
+    "appid": 290340,
+    "slug": "armello",
+    "title_en": "Armello",
+    "title_ko": "Armello",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/290340/header.jpg?t=1712025834",
+    "genres_en": [
+      "Adventure",
+      "Indie",
+      "RPG",
+      "Strategy"
+    ],
+    "genres_ko": [
+      "어드벤처",
+      "인디",
+      "RPG",
+      "전략"
+    ],
+    "offline_single": true,
+    "safety_grade": "A",
+    "camera_type": "topdown",
+    "free_3d_camera": false,
+    "fov_option": false,
+    "turn_based": true,
+    "motion_triggers_en": [
+      "board game view",
+      "minimal camera movement"
+    ],
+    "motion_triggers_ko": [
+      "보드게임 시점",
+      "최소한의 카메라 움직임"
+    ],
+    "summary_en": "Armello is a digital board game played from a fixed top-down perspective, presenting virtually no motion sickness risk.",
+    "summary_ko": "아르멜로는 고정된 탑다운 시점에서 진행되는 디지털 보드게임으로, 멀미 유발 위험이 거의 없습니다.",
+    "tips_en": "No special settings are needed as the game utilizes a stable, turn-based board layout.",
+    "tips_ko": "안정적인 턴제 보드 레이아웃을 사용하므로 별도의 멀미 방지 설정이 필요하지 않습니다.",
+    "review_sample_count": 0,
+    "motion_hit_count": 0,
+    "updated_at": "2026-12-26"
+  },
+  {
+    "appid": 333640,
+    "slug": "caves-of-qud",
+    "title_en": "Caves of Qud",
+    "title_ko": "Caves of Qud",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/333640/3372cf04e4817e749bb274f2b2d780981535bdbb/header.jpg?t=1796680664",
+    "genres_en": [
+      "Adventure",
+      "Indie",
+      "RPG",
+      "Strategy"
+    ],
+    "genres_ko": [
+      "어드벤처",
+      "인디",
+      "RPG",
+      "전략"
+    ],
+    "offline_single": true,
+    "safety_grade": "A",
+    "camera_type": "topdown",
+    "free_3d_camera": false,
+    "fov_option": false,
+    "turn_based": true,
+    "motion_triggers_en": [
+      "None"
+    ],
+    "motion_triggers_ko": [
+      "없음"
+    ],
+    "summary_en": "Caves of Qud is a turn-based, top-down roguelike with no 3D camera movement, posing zero risk for motion sickness.",
+    "summary_ko": "케이브 오브 쿼드(Caves of Qud)는 3D 카메라 움직임이 없는 턴제 탑뷰 로그라이크 게임으로 멀미 위험이 전혀 없습니다.",
+    "tips_en": "No special settings are needed as the game uses a static top-down view and turn-based mechanics.",
+    "tips_ko": "고정된 탑뷰 시점과 턴제 방식을 사용하므로 별도의 멀미 방지 설정이 필요하지 않습니다.",
+    "review_sample_count": 0,
+    "motion_hit_count": 0,
+    "updated_at": "2026-12-26"
+  },
+  {
+    "appid": 1244090,
+    "slug": "sea-of-stars-sunset-edition",
+    "title_en": "Sea of Stars: Sunset Edition",
+    "title_ko": "Sea of Stars: Sunset Edition",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1244090/2e96ccd2714fafb5a8df7ddd97ff01fef2096b29/header.jpg?t=1796951944",
+    "genres_en": [
+      "Adventure",
+      "Indie",
+      "RPG"
+    ],
+    "genres_ko": [
+      "어드벤처",
+      "인디",
+      "RPG"
+    ],
+    "offline_single": true,
+    "safety_grade": "A",
+    "camera_type": "topdown",
+    "free_3d_camera": false,
+    "fov_option": false,
+    "turn_based": true,
+    "motion_triggers_en": [
+      "Turn-based combat"
+    ],
+    "motion_triggers_ko": [
+      "턴제 전투"
+    ],
+    "summary_en": "Sea of Stars is a turn-based RPG with a fixed top-down perspective and no free 3D camera movement, presenting virtually zero motion sickness risk.",
+    "summary_ko": "스타 오브 씨즈는 고정된 탑다운 시점의 턴제 RPG로, 자유로운 3D 카메라 이동이 없어 멀미 위험이 거의 없습니다.",
+    "tips_en": "No specific settings are needed as the game utilizes a stable, fixed perspective.",
+    "tips_ko": "안정적인 고정 시점을 사용하므로 별도의 멀미 방지 설정이 필요 없습니다.",
+    "review_sample_count": 0,
+    "motion_hit_count": 0,
+    "updated_at": "2026-12-26"
+  },
+  {
+    "appid": 1229240,
+    "slug": "chained-echoes",
+    "title_en": "Chained Echoes",
+    "title_ko": "Chained Echoes",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1229240/header.jpg?t=1796652333",
+    "genres_en": [
+      "Indie",
+      "RPG"
+    ],
+    "genres_ko": [
+      "인디",
+      "RPG"
+    ],
+    "offline_single": true,
+    "safety_grade": "A",
+    "camera_type": "topdown",
+    "free_3d_camera": false,
+    "fov_option": false,
+    "turn_based": false,
+    "motion_triggers_en": [
+      "Pixel art",
+      "Screen transitions"
+    ],
+    "motion_triggers_ko": [
+      "도트 그래픽",
+      "화면 전환"
+    ],
+    "summary_en": "Chained Echoes is a 16-bit style RPG with a fixed top-down perspective, posing virtually no motion sickness risk.",
+    "summary_ko": "체인드 에코즈는 고정된 탑뷰 시점의 16비트 스타일 RPG로, 멀미 위험이 거의 없습니다.",
+    "tips_en": "No specific settings are needed as the game uses classic 2D visuals.",
+    "tips_ko": "클래식 2D 그래픽을 사용하여 별도의 멀미 방지 설정이 필요하지 않습니다.",
+    "review_sample_count": 0,
+    "motion_hit_count": 0,
+    "updated_at": "2026-12-26"
+  },
+  {
+    "appid": 1016920,
+    "slug": "unrailed",
+    "title_en": "Unrailed!",
+    "title_ko": "Unrailed!",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1016920/header.jpg?t=1789381506",
+    "genres_en": [
+      "Action",
+      "Casual",
+      "Indie"
+    ],
+    "genres_ko": [
+      "액션",
+      "캐주얼",
+      "인디"
+    ],
+    "offline_single": true,
+    "safety_grade": "A",
+    "camera_type": "topdown",
+    "free_3d_camera": false,
+    "fov_option": false,
+    "turn_based": false,
+    "motion_triggers_en": [
+      "rapid screen movement",
+      "scrolling environment"
+    ],
+    "motion_triggers_ko": [
+      "빠른 화면 이동",
+      "스크롤되는 배경"
+    ],
+    "summary_en": "Unrailed! features a fixed top-down perspective with no 3D camera rotation, making the risk of motion sickness extremely low.",
+    "summary_ko": "언레일드!(Unrailed!)는 3D 카메라 회전이 없는 고정된 탑다운 시점을 사용하여 멀미 위험이 매우 낮습니다.",
+    "tips_en": "Since there are no camera settings, simply take regular breaks during long co-op sessions to prevent eye strain.",
+    "tips_ko": "별도의 카메라 설정은 없으므로, 장시간 협동 플레이 시 정기적으로 휴식을 취해 눈의 피로를 예방하세요.",
+    "review_sample_count": 0,
+    "motion_hit_count": 0,
+    "updated_at": "2026-12-26"
+  },
+  {
+    "appid": 418240,
+    "slug": "shadow-tactics-blades-of-the-shogun",
+    "title_en": "Shadow Tactics: Blades of the Shogun",
+    "title_ko": "Shadow Tactics: Blades of the Shogun",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/418240/header.jpg?t=1789475696",
+    "genres_en": [
+      "Indie",
+      "Strategy"
+    ],
+    "genres_ko": [
+      "인디",
+      "전략"
+    ],
+    "offline_single": true,
+    "safety_grade": "A",
+    "camera_type": "topdown",
+    "free_3d_camera": false,
+    "fov_option": false,
+    "turn_based": false,
+    "motion_triggers_en": [
+      "Fixed perspective",
+      "Isometric view"
+    ],
+    "motion_triggers_ko": [
+      "고정 시점",
+      "탑뷰 시선"
+    ],
+    "summary_en": "Shadow Tactics features a fixed top-down/isometric perspective with no free 3D camera rotation, resulting in zero motion sickness risk.",
+    "summary_ko": "섀도우 택틱스는 자유로운 3D 카메라 회전이 없는 고정된 탑뷰 및 등각 투영 시점을 사용하여 멀미 위험이 전혀 없습니다.",
+    "tips_en": "No special settings are needed as the game uses a stable, fixed perspective.",
+    "tips_ko": "안정적인 고정 시점을 사용하므로 별도의 멀미 방지 설정이 필요하지 않습니다.",
+    "review_sample_count": 0,
+    "motion_hit_count": 0,
+    "updated_at": "2026-12-26"
+  },
+  {
+    "appid": 610370,
+    "slug": "desperados-iii",
+    "title_en": "Desperados III",
+    "title_ko": "Desperados III",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/610370/header.jpg?t=1725010859",
+    "genres_en": [
+      "Strategy"
+    ],
+    "genres_ko": [
+      "전략"
+    ],
+    "offline_single": true,
+    "safety_grade": "A",
+    "camera_type": "topdown",
+    "free_3d_camera": false,
+    "fov_option": false,
+    "turn_based": false,
+    "motion_triggers_en": [
+      "Isometric perspective",
+      "Fixed camera angle"
+    ],
+    "motion_triggers_ko": [
+      "탑뷰 시점",
+      "고정된 카메라 각도"
+    ],
+    "summary_en": "Desperados III features a fixed isometric perspective with no free 3D camera rotation, resulting in zero motion sickness risk.",
+    "summary_ko": "데스페라도스 3는 자유로운 3D 카메라 회전이 없는 고정된 탑뷰 시점을 사용하여 멀미 위험이 전혀 없습니다.",
+    "tips_en": "No special settings are needed as the game uses a traditional isometric tactical view.",
+    "tips_ko": "전통적인 탑뷰 전술 시점을 사용하므로 별도의 멀미 방지 설정이 필요하지 않습니다.",
+    "review_sample_count": 0,
+    "motion_hit_count": 0,
+    "updated_at": "2026-12-26"
   }
 ]
