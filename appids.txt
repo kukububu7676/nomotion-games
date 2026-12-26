@@ -1,4 +1,3 @@
-# 기존 10종 (캐시 유지)
 1145360 # Hades
 413150 # Stardew Valley
 367520 # Hollow Knight
@@ -9,8 +8,6 @@
 620 # Portal 2
 239140 # Dying Light
 489830 # Skyrim Special Edition
-
-# 신규 추가: 멀미 검색량 높은 인기 3D 게임 20종
 1245620 # Elden Ring
 1174180 # Red Dead Redemption 2
 292030 # The Witcher 3
@@ -31,8 +28,6 @@
 1716740 # Starfield
 2358720 # Black Myth: Wukong
 582010 # Monster Hunter: World
-
-# 신규 추가: 멀미 안전(2D·쿼터뷰·턴제) 인기 게임 20종
 1086940 # Baldur's Gate 3
 1868140 # Dave the Diver
 2379780 # Balatro
@@ -53,4 +48,3 @@
 590380 # Into the Breach
 1942280 # Brotato
 1092790 # Inscryption
-
