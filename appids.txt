@@ -98,3 +98,28 @@
 1938090 # Call of Duty
 1240440 # Halo Infinite
 2246340 # Monster Hunter Wilds
+314650 # Portal Stories: Mel
+72850 # The Elder Scrolls V: Skyrim
+20510 # Dishonored
+22380 # Fallout: New Vegas
+244850 # Space Engineers
+281990 # Stellaris
+306130 # The Elder Scrolls Online
+271590 # Grand Theft Auto V
+8930 # Civilization V
+214950 # Total War: ROME II
+594570 # Total War: WARHAMMER II
+1142710 # Total War: WARHAMMER III
+26800 # Batman: Arkham Asylum GOTY
+200260 # Batman: Arkham City
+208650 # Batman: Arkham Knight
+629730 # Blade and Sorcery
+312530 # Duck Game
+239030 # Papers, Please
+3590 # Plants vs. Zombies
+257850 # Hyper Light Drifter
+477160 # Human Fall Flat
+361420 # ASTRONEER
+204360 # Castle Crashers
+570 # Dota 2
+
