@@ -48,3 +48,53 @@
 590380 # Into the Breach
 1942280 # Brotato
 1092790 # Inscryption
+311690 # Enter the Gungeon
+387290 # Ori and the Blind Forest
+1057090 # Ori and the Will of the Wisps
+219150 # Hotline Miami
+460950 # Katana ZERO
+632470 # Disco Elysium - The Final Cut
+268500 # XCOM 2
+435150 # Divinity: Original Sin 2
+212680 # FTL: Faster Than Light
+1940340 # Darkest Dungeon II
+1158310 # Crusader Kings III
+236850 # Europa Universalis IV
+394360 # Hearts of Iron IV
+255710 # Cities: Skylines
+391540 # Undertale
+1687950 # Persona 5 Royal
+1113000 # Persona 4 Golden
+736260 # Baba Is You
+692850 # Bloodstained: Ritual of the Night
+774361 # Blasphemous
+2114740 # Blasphemous 2
+1466860 # Age of Empires IV
+813780 # Age of Empires II: Definitive Edition
+644930 # They Are Billions
+1127500 # Mini Motorways
+287980 # Mini Metro
+568220 # Lobotomy Corporation
+1256670 # Library Of Ruina
+1973530 # Limbus Company
+227300 # Euro Truck Simulator 2
+274190 # Broforce
+200110 # Dont Starve
+440 # Team Fortress 2
+220 # Half-Life 2
+400 # Portal
+291550 # Brawlhalla
+1097150 # Fall Guys
+1229490 # ULTRAKILL
+1675200 # Steam Deck
+1056640 # Phasmophobia Test
+412830 # STEINS;GATE
+620980 # Beat Saber
+1817070 # Marvel's Spider-Man Remastered
+1888930 # The Last of Us Part I
+2050650 # Resident Evil 4
+990080 # Hogwarts Legacy
+1593500 # God of War
+1938090 # Call of Duty
+1240440 # Halo Infinite
+2246340 # Monster Hunter Wilds
