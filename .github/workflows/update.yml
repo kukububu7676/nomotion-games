@@ -31,7 +31,6 @@ jobs:
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           SITE_URL: "https://nomotion-games.kukububu7676.workers.dev"
-
         run: python scripts/build.py
 
       - name: Commit generated site
@@ -43,3 +42,10 @@ jobs:
             git commit -m "Auto-update game DB and static site [skip ci]"
             git push
           fi
+
+      - name: Deploy to Cloudflare Pages
+        uses: cloudflare/wrangler-action@v3
+        with:
+          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          command: pages deploy dist --project-name=nomotion-games --branch=main
