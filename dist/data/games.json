@@ -7456,5 +7456,89 @@
     "review_sample_count": 0,
     "motion_hit_count": 0,
     "updated_at": "2026-12-26"
+  },
+  {
+    "appid": 219990,
+    "slug": "grim-dawn",
+    "title_en": "Grim Dawn",
+    "title_ko": "Grim Dawn",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/219990/header.jpg?t=1791567021",
+    "genres_en": [
+      "Action",
+      "Adventure",
+      "Indie",
+      "RPG"
+    ],
+    "genres_ko": [
+      "액션",
+      "어드벤처",
+      "인디",
+      "RPG"
+    ],
+    "offline_single": true,
+    "safety_grade": "A",
+    "camera_type": "topdown",
+    "free_3d_camera": false,
+    "fov_option": false,
+    "turn_based": false,
+    "motion_triggers_en": [
+      "Fixed isometric perspective",
+      "Screen flash"
+    ],
+    "motion_triggers_ko": [
+      "고정된 뷰",
+      "화면 번쩍임"
+    ],
+    "summary_en": "Grim Dawn is an action RPG with a fixed top-down isometric perspective and zero 3D camera rotation, resulting in virtually no motion sickness risk.",
+    "summary_ko": "그림 던은 고정된 탑뷰 시점과 3D 카메라 회전이 없는 액션 RPG로, 멀미 위험이 거의 없습니다.",
+    "tips_en": "Since the camera is fixed, no special motion sickness settings are needed. You can reduce screen flash effects in the video options if needed.",
+    "tips_ko": "탑뷰 시점이라 멀미 위험이 매우 낮으며, 그래픽 설정에서 화면 흔들림(Camera Shake) 옵션을 끄면 더욱 편안하게 플레이할 수 있습니다.",
+    "review_sample_count": 0,
+    "motion_hit_count": 0,
+    "updated_at": "2026-12-26"
+  },
+  {
+    "appid": 238960,
+    "slug": "path-of-exile",
+    "title_en": "Path of Exile",
+    "title_ko": "Path of Exile",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/238960/19a8acaddb5659ef3c1c91e5d6beb89abf10718d/header.jpg?t=1794430224",
+    "genres_en": [
+      "Action",
+      "Adventure",
+      "Indie",
+      "Massively Multiplayer",
+      "RPG",
+      "Free To Play"
+    ],
+    "genres_ko": [
+      "액션",
+      "어드벤처",
+      "인디",
+      "대규모 멀티플레이어",
+      "RPG",
+      "무료 플레이"
+    ],
+    "offline_single": true,
+    "safety_grade": "A",
+    "camera_type": "topdown",
+    "free_3d_camera": false,
+    "fov_option": false,
+    "turn_based": false,
+    "motion_triggers_en": [
+      "Fast-paced combat",
+      "Screen shake"
+    ],
+    "motion_triggers_ko": [
+      "빠른 전투",
+      "화면 흔들림"
+    ],
+    "summary_en": "Path of Exile is a top-down isometric action RPG with fixed camera angles, presenting a very low risk of 3D motion sickness.",
+    "summary_ko": "패스 오브 엑자일은 고정된 시점의 탑다운 뷰 액션 RPG로, 3D 멀미 위험이 매우 낮습니다.",
+    "tips_en": "Disable screen shake in the game settings if fast-paced combat effects cause discomfort.",
+    "tips_ko": "빠른 전투 효과로 인해 불편함이 느껴질 경우 게임 설정에서 화면 흔들림(Screen Shake)을 비활성화하세요.",
+    "review_sample_count": 0,
+    "motion_hit_count": 0,
+    "updated_at": "2026-12-26"
   }
 ]
