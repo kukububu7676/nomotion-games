@@ -14,7 +14,7 @@ ROOT = Path(__file__).resolve().parent.parent
 APPIDS_FILE = ROOT / "appids.txt"
 DIST_DIR = ROOT / "dist"
 DATA_FILE = DIST_DIR / "data" / "games.json"
-SITE_URL = os.environ.get("SITE_URL", "https://nomotion-games.kukububu7676.workers.dev").rstrip("/")
+SITE_URL = os.environ.get("SITE_URL", "https://nomotiongames.com").rstrip("/")
 MODELS = ["gemini-3.5-flash-lite", "gemini-3.8-flash", "gemini-3.1-flash-lite"]
 
 COUPANG_ITEMS = [
