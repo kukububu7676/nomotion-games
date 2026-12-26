@@ -1914,5 +1914,1805 @@
     "review_sample_count": 0,
     "motion_hit_count": 0,
     "updated_at": "2026-12-25"
+  },
+  {
+    "appid": 311690,
+    "slug": "enter-the-gungeon",
+    "title_en": "Enter the Gungeon",
+    "title_ko": "Enter the Gungeon",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/311690/471d245bd8a37011c16852694342e5ad2d8a4667/header.jpg?t=1779733990",
+    "genres_en": [
+      "Action",
+      "Adventure",
+      "Indie"
+    ],
+    "genres_ko": [
+      "액션",
+      "어드벤처",
+      "인디"
+    ],
+    "offline_single": true,
+    "safety_grade": "A",
+    "camera_type": "topdown",
+    "free_3d_camera": false,
+    "fov_option": false,
+    "turn_based": false,
+    "motion_triggers_en": [
+      "Fast bullets",
+      "Screen shake"
+    ],
+    "motion_triggers_ko": [
+      "빠른 탄막",
+      "화면 흔들림"
+    ],
+    "summary_en": "Enter the Gungeon is a top-down bullet hell game with a fixed camera, posing virtually no motion sickness risk.",
+    "summary_ko": "엔터 더 건전은 고정된 시점의 탑다운 탄막 슈팅 게임으로, 멀미 위험이 거의 없습니다.",
+    "tips_en": "If screen shake feels intense during chaotic moments, you can disable it in the gameplay settings.",
+    "tips_ko": "전투 중 화면 흔들림이 심하게 느껴진다면 게임플레이 설정에서 화면 흔들림을 끄실 수 있습니다.",
+    "review_sample_count": 0,
+    "motion_hit_count": 0,
+    "updated_at": "2026-12-26"
+  },
+  {
+    "appid": 387290,
+    "slug": "ori-and-the-blind-forest-definitive-edition",
+    "title_en": "Ori and the Blind Forest: Definitive Edition",
+    "title_ko": "Ori and the Blind Forest: Definitive Edition",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/387290/header.jpg?t=1701967651",
+    "genres_en": [
+      "Action"
+    ],
+    "genres_ko": [
+      "액션"
+    ],
+    "offline_single": true,
+    "safety_grade": "A",
+    "camera_type": "2d",
+    "free_3d_camera": false,
+    "fov_option": false,
+    "turn_based": false,
+    "motion_triggers_en": [
+      "2D perspective",
+      "Fast platforming"
+    ],
+    "motion_triggers_ko": [
+      "2D 시점",
+      "빠른 플랫폼 액션"
+    ],
+    "summary_en": "Ori and the Blind Forest is a side-scrolling 2D platformer that does not feature 3D camera movement, making it extremely unlikely to cause motion sickness.",
+    "summary_ko": "오리와 눈먼 숲은 3D 카메라 회전이 없는 2D 횡스크롤 플랫폼 게임으로, 멀미를 유발할 가능성이 매우 낮습니다.",
+    "tips_en": "The game is inherently safe for those prone to motion sickness, so no specific visual setting adjustments are required.",
+    "tips_ko": "본 게임은 구조적으로 멀미를 유발하지 않으므로 별도의 화면 설정 변경이 필요하지 않습니다.",
+    "review_sample_count": 0,
+    "motion_hit_count": 0,
+    "updated_at": "2026-12-26"
+  },
+  {
+    "appid": 1057090,
+    "slug": "ori-and-the-will-of-the-wisps",
+    "title_en": "Ori and the Will of the Wisps",
+    "title_ko": "Ori and the Will of the Wisps",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1057090/header.jpg?t=1759530749",
+    "genres_en": [
+      "Action"
+    ],
+    "genres_ko": [
+      "액션"
+    ],
+    "offline_single": true,
+    "safety_grade": "A",
+    "camera_type": "topdown",
+    "free_3d_camera": false,
+    "fov_option": false,
+    "turn_based": false,
+    "motion_triggers_en": [
+      "Fast platforming",
+      "Screen shaking"
+    ],
+    "motion_triggers_ko": [
+      "빠른 플랫폼 액션",
+      "화면 흔들림"
+    ],
+    "summary_en": "Ori and the Will of the Wisps is a 2D side-scrolling platformer with no 3D camera rotation, posing a very low risk for motion sickness.",
+    "summary_ko": "오리와 도깨비불은 3D 카메라 회전이 없는 2D 횡스크롤 플랫폼 게임으로, 멀미 위험이 매우 낮습니다.",
+    "tips_en": "Disable screen shake in the video settings if fast movements cause discomfort.",
+    "tips_ko": "빠른 움직임으로 불편함이 느껴진다면 비디오 설정에서 화면 흔들림(Screen Shake)을 끄세요.",
+    "review_sample_count": 0,
+    "motion_hit_count": 0,
+    "updated_at": "2026-12-26"
+  },
+  {
+    "appid": 219150,
+    "slug": "hotline-miami",
+    "title_en": "Hotline Miami",
+    "title_ko": "Hotline Miami",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/219150/header.jpg?t=1785434922",
+    "genres_en": [
+      "Action",
+      "Indie"
+    ],
+    "genres_ko": [
+      "액션",
+      "인디"
+    ],
+    "offline_single": true,
+    "safety_grade": "A",
+    "camera_type": "topdown",
+    "free_3d_camera": false,
+    "fov_option": false,
+    "turn_based": false,
+    "motion_triggers_en": [
+      "fast-paced action",
+      "flashing lights"
+    ],
+    "motion_triggers_ko": [
+      "빠른 액션",
+      "번쩍이는 조명"
+    ],
+    "summary_en": "Hotline Miami is a top-down 2D action game with no 3D camera movement, making it very safe from motion sickness.",
+    "summary_ko": "핫라인 마이애미는 3D 카메라 움직임이 없는 탑뷰 2D 액션 게임으로, 멀미 유발 위험이 매우 낮습니다.",
+    "tips_en": "Take regular breaks if the intense flashing lights or fast pacing cause eye strain.",
+    "tips_ko": "강렬한 섬광 효과나 빠른 진행으로 인해 눈의 피로가 느껴지면 정기적으로 휴식을 취하세요.",
+    "review_sample_count": 0,
+    "motion_hit_count": 0,
+    "updated_at": "2026-12-26"
+  },
+  {
+    "appid": 460950,
+    "slug": "katana-zero",
+    "title_en": "Katana ZERO",
+    "title_ko": "Katana ZERO",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/460950/header.jpg?t=1761066027",
+    "genres_en": [
+      "Action",
+      "Indie"
+    ],
+    "genres_ko": [
+      "액션",
+      "인디"
+    ],
+    "offline_single": true,
+    "safety_grade": "A",
+    "camera_type": "2d",
+    "free_3d_camera": false,
+    "fov_option": false,
+    "turn_based": false,
+    "motion_triggers_en": [
+      "fast-paced",
+      "screen-shake"
+    ],
+    "motion_triggers_ko": [
+      "빠른 템포",
+      "화면 흔들림"
+    ],
+    "summary_en": "Katana ZERO is a 2D side-scrolling action game with no 3D movement, making it very safe for those prone to motion sickness.",
+    "summary_ko": "카타나 제로는 3D 이동이 없는 2D 횡스크롤 액션 게임으로, 멀미에 매우 안전합니다.",
+    "tips_en": "If screen shaking causes discomfort, check the game settings to disable or reduce the screen shake effect.",
+    "tips_ko": "화면 흔들림으로 인해 불편함이 느껴진다면 설정 메뉴에서 화면 흔들림 효과를 끄거나 줄여보세요.",
+    "review_sample_count": 0,
+    "motion_hit_count": 0,
+    "updated_at": "2026-12-26"
+  },
+  {
+    "appid": 632470,
+    "slug": "disco-elysium-the-final-cut",
+    "title_en": "Disco Elysium - The Final Cut",
+    "title_ko": "Disco Elysium - The Final Cut",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/632470/816ea59d6d8ac525f79a07c3a7afa94eddb3437c/header.jpg?t=1780913406",
+    "genres_en": [
+      "RPG"
+    ],
+    "genres_ko": [
+      "RPG"
+    ],
+    "offline_single": true,
+    "safety_grade": "A",
+    "camera_type": "topdown",
+    "free_3d_camera": false,
+    "fov_option": false,
+    "turn_based": true,
+    "motion_triggers_en": [
+      "Fixed isometric perspective",
+      "No camera rotation"
+    ],
+    "motion_triggers_ko": [
+      "고정된 아이소메트릭 시점",
+      "카메라 회전 없음"
+    ],
+    "summary_en": "Disco Elysium uses a fixed isometric top-down perspective with no 3D camera rotation, making it extremely safe for players prone to motion sickness.",
+    "summary_ko": "디스코 엘리시움은 3D 카메라 회전이 없는 고정된 아이소메트릭 탑뷰 시점을 사용하여 멀미를 느끼는 플레이어에게 매우 안전합니다.",
+    "tips_en": "No special motion sickness settings are needed as the game has zero camera movement.",
+    "tips_ko": "카메라 움직임이 전혀 없으므로 별도의 멀미 방지 설정이 필요하지 않습니다.",
+    "review_sample_count": 0,
+    "motion_hit_count": 0,
+    "updated_at": "2026-12-26"
+  },
+  {
+    "appid": 268500,
+    "slug": "xcom-2",
+    "title_en": "XCOM® 2",
+    "title_ko": "XCOM® 2",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/268500/header.jpg?t=1797629754",
+    "genres_en": [
+      "Strategy"
+    ],
+    "genres_ko": [
+      "전략"
+    ],
+    "offline_single": true,
+    "safety_grade": "A",
+    "camera_type": "topdown",
+    "free_3d_camera": false,
+    "fov_option": false,
+    "turn_based": true,
+    "motion_triggers_en": [
+      "tactical camera movement",
+      "mission intro cinematic pans"
+    ],
+    "motion_triggers_ko": [
+      "전술 카메라 이동",
+      "임무 시작 시네마틱 팬"
+    ],
+    "summary_en": "XCOM 2 is a turn-based strategy game with a top-down isometric perspective, posing a very low risk for 3D motion sickness. Occasional dynamic camera movements during action sequences can be easily tolerated due to the player-controlled pacing.",
+    "summary_ko": "XCOM 2는 탑다운 뷰 기반의 턴제 전략 게임으로 3D 멀미 위험이 매우 낮습니다. 행동 연출 시 발생하는 역동적인 카메라 움직임은 플레이어가 직접 진행 속도를 조절하므로 멀미 유발 가능성이 적습니다.",
+    "tips_en": "No specific settings are typically required, but you can disable camera shake in the video or gameplay options if available.",
+    "tips_ko": "별도의 멀미 방지 설정은 거의 필요하지 않으나, 비디오 또는 게임플레이 옵션에서 카메라 흔들림(Camera Shake) 옵션을 끄면 더욱 편안하게 플레이할 수 있습니다.",
+    "review_sample_count": 0,
+    "motion_hit_count": 0,
+    "updated_at": "2026-12-26"
+  },
+  {
+    "appid": 435150,
+    "slug": "divinity-original-sin-2-definitive-edition",
+    "title_en": "Divinity: Original Sin 2 - Definitive Edition",
+    "title_ko": "Divinity: Original Sin 2 - Definitive Edition",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/435150/3f6ee788cb01bd65097c52399d536eb424b4876f/header.jpg?t=1765811123",
+    "genres_en": [
+      "Adventure",
+      "RPG",
+      "Strategy"
+    ],
+    "genres_ko": [
+      "어드벤처",
+      "RPG",
+      "전략"
+    ],
+    "offline_single": true,
+    "safety_grade": "A",
+    "camera_type": "topdown",
+    "free_3d_camera": false,
+    "fov_option": false,
+    "turn_based": true,
+    "motion_triggers_en": [
+      "Isometric perspective",
+      "Turn-based combat"
+    ],
+    "motion_triggers_ko": [
+      "쿼터뷰 시점",
+      "턴제 전투"
+    ],
+    "summary_en": "Divinity: Original Sin 2 uses an isometric, top-down perspective with turn-based combat, posing virtually no risk of 3D motion sickness.",
+    "summary_ko": "디비니티: 오리지널 신 2는 쿼터뷰 탑다운 시점과 턴제 전투를 사용하여 3D 멀미 위험이 거의 없습니다.",
+    "tips_en": "No special adjustments are needed, but you can adjust camera rotation and zoom speed in the settings if needed.",
+    "tips_ko": "특별한 설정 조절은 필요 없지만, 필요시 설정에서 카메라 회전 및 확대 속도를 조절할 수 있습니다.",
+    "review_sample_count": 0,
+    "motion_hit_count": 0,
+    "updated_at": "2026-12-26"
+  },
+  {
+    "appid": 212680,
+    "slug": "ftl-faster-than-light",
+    "title_en": "FTL: Faster Than Light",
+    "title_ko": "FTL: Faster Than Light",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/212680/f21426ac9ad51338fa33becce88984758e07c38b/header.jpg?t=1748969356",
+    "genres_en": [
+      "Indie",
+      "Simulation",
+      "Strategy"
+    ],
+    "genres_ko": [
+      "인디",
+      "시뮬레이션",
+      "전략"
+    ],
+    "offline_single": true,
+    "safety_grade": "A",
+    "camera_type": "topdown",
+    "free_3d_camera": false,
+    "fov_option": false,
+    "turn_based": false,
+    "motion_triggers_en": [
+      "none"
+    ],
+    "motion_triggers_ko": [
+      "없음"
+    ],
+    "summary_en": "FTL: Faster Than Light is a 2D top-down strategy game with static screens, posing no risk for 3D motion sickness.",
+    "summary_ko": "FTL: Faster Than Light는 고정된 화면의 2D 탑다운 전략 게임으로 3D 멀미 위험이 전혀 없습니다.",
+    "tips_en": "No special settings are needed as the game uses a fixed 2D perspective.",
+    "tips_ko": "고정된 2D 시점을 사용하므로 별도의 멀미 방지 설정이 필요 없습니다.",
+    "review_sample_count": 0,
+    "motion_hit_count": 0,
+    "updated_at": "2026-12-26"
+  },
+  {
+    "appid": 1940340,
+    "slug": "darkest-dungeon-ii",
+    "title_en": "Darkest Dungeon® II",
+    "title_ko": "Darkest Dungeon® II",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1940340/header.jpg?t=1759351183",
+    "genres_en": [
+      "Indie",
+      "RPG",
+      "Strategy"
+    ],
+    "genres_ko": [
+      "인디",
+      "RPG",
+      "전략"
+    ],
+    "offline_single": true,
+    "safety_grade": "A",
+    "camera_type": "topdown",
+    "free_3d_camera": false,
+    "fov_option": false,
+    "turn_based": true,
+    "motion_triggers_en": [
+      "turn-based combat",
+      "fixed camera",
+      "2d stylized art"
+    ],
+    "motion_triggers_ko": [
+      "턴제 전투",
+      "고정 시점",
+      "2D 스타일 아트"
+    ],
+    "summary_en": "Darkest Dungeon II features turn-based combat and a fixed perspective, resulting in virtually zero risk of motion sickness.",
+    "summary_ko": "다키스트 던전 2는 턴제 전투와 고정된 시점을 사용하여 멀미 위험이 거의 없습니다.",
+    "tips_en": "No special settings are needed as the game uses a stable, non-3D camera setup.",
+    "tips_ko": "안정적인 비 3D 카메라 구조를 사용하므로 별도의 설정이 필요하지 않습니다.",
+    "review_sample_count": 0,
+    "motion_hit_count": 0,
+    "updated_at": "2026-12-26"
+  },
+  {
+    "appid": 1158310,
+    "slug": "crusader-kings-iii",
+    "title_en": "Crusader Kings III",
+    "title_ko": "Crusader Kings III",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1158310/8a7e814d13f8e73c0d40471f585ece908f9be282/header.jpg?t=1797612368",
+    "genres_en": [
+      "RPG",
+      "Simulation",
+      "Strategy"
+    ],
+    "genres_ko": [
+      "RPG",
+      "시뮬레이션",
+      "전략"
+    ],
+    "offline_single": true,
+    "safety_grade": "A",
+    "camera_type": "topdown",
+    "free_3d_camera": false,
+    "fov_option": false,
+    "turn_based": false,
+    "motion_triggers_en": [
+      "Map panning",
+      "UI zooming"
+    ],
+    "motion_triggers_ko": [
+      "지도 이동",
+      "UI 확대/축소"
+    ],
+    "summary_en": "Crusader Kings III is a grand strategy game played from a top-down perspective with no 3D motion sickness triggers. The risk of dizziness is extremely low.",
+    "summary_ko": "크루세이더 킹즈 III는 탑다운 시점으로 진행되는 대전략 게임으로, 3D 멀미를 유발하는 요소가 거의 없어 멀미 위험도가 매우 낮습니다.",
+    "tips_en": "No special settings are needed, but you can adjust map scrolling speed if fast movement bothers you.",
+    "tips_ko": "특별한 설정은 필요하지 않지만, 빠른 화면 이동이 불편하다면 지도 스크롤 속도를 조절해 보세요.",
+    "review_sample_count": 0,
+    "motion_hit_count": 0,
+    "updated_at": "2026-12-26"
+  },
+  {
+    "appid": 236850,
+    "slug": "europa-universalis-iv",
+    "title_en": "Europa Universalis IV",
+    "title_ko": "Europa Universalis IV",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/236850/header.jpg?t=1797529943",
+    "genres_en": [
+      "Simulation",
+      "Strategy"
+    ],
+    "genres_ko": [
+      "시뮬레이션",
+      "전략"
+    ],
+    "offline_single": true,
+    "safety_grade": "A",
+    "camera_type": "topdown",
+    "free_3d_camera": false,
+    "fov_option": false,
+    "turn_based": false,
+    "motion_triggers_en": [
+      "None"
+    ],
+    "motion_triggers_ko": [
+      "없음"
+    ],
+    "summary_en": "Europa Universalis IV is a grand strategy game played from a fixed top-down map perspective with no fast 3D camera movement, posing virtually zero risk of motion sickness.",
+    "summary_ko": "유로파 유니버셜리스 4는 고정된 위에서 아래로 내려다보는 지도 시점에서 진행되는 대전략 게임으로, 빠른 3D 카메라 움직임이 없어 멀미 위험이 거의 없습니다.",
+    "tips_en": "No specific settings are needed as the game uses a static 2D/top-down map interface.",
+    "tips_ko": "정적이고 평면적인 지도 인터페이스를 사용하므로 별도의 멀미 방지 설정이 필요하지 않습니다.",
+    "review_sample_count": 0,
+    "motion_hit_count": 0,
+    "updated_at": "2026-12-26"
+  },
+  {
+    "appid": 394360,
+    "slug": "hearts-of-iron-iv",
+    "title_en": "Hearts of Iron IV",
+    "title_ko": "Hearts of Iron IV",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/394360/67bbd0057627fc2244793bcdd09260c2539499cf/header.jpg?t=1797594898",
+    "genres_en": [
+      "Simulation",
+      "Strategy"
+    ],
+    "genres_ko": [
+      "시뮬레이션",
+      "전략"
+    ],
+    "offline_single": true,
+    "safety_grade": "A",
+    "camera_type": "topdown",
+    "free_3d_camera": false,
+    "fov_option": false,
+    "turn_based": false,
+    "motion_triggers_en": [
+      "map zooming",
+      "panning"
+    ],
+    "motion_triggers_ko": [
+      "지도 확대/축소",
+      "화면 이동"
+    ],
+    "summary_en": "Hearts of Iron IV is a grand strategy game played from a fixed top-down map perspective with zero 3D camera rotation, presenting virtually no motion sickness risk.",
+    "summary_ko": "하츠 오브 아이언 IV는 고정된 위에서 아래로 내려다보는 지도 시점에서 진행되는 대전략 게임으로, 3D 카메라 회전이 없어 멀미 위험이 거의 없습니다.",
+    "tips_en": "No special settings are needed, but you can reduce map scrolling speed if fast panning feels uncomfortable.",
+    "tips_ko": "특별한 설정은 필요 없으나, 빠른 화면 이동이 불편하다면 지도 스크롤 속도를 낮추세요.",
+    "review_sample_count": 0,
+    "motion_hit_count": 0,
+    "updated_at": "2026-12-26"
+  },
+  {
+    "appid": 255710,
+    "slug": "cities-skylines",
+    "title_en": "Cities: Skylines",
+    "title_ko": "Cities: Skylines",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/255710/header.jpg?t=1797529722",
+    "genres_en": [
+      "Simulation",
+      "Strategy"
+    ],
+    "genres_ko": [
+      "시뮬레이션",
+      "전략"
+    ],
+    "offline_single": true,
+    "safety_grade": "C",
+    "camera_type": "free3d",
+    "free_3d_camera": true,
+    "fov_option": false,
+    "turn_based": false,
+    "motion_triggers_en": [
+      "free camera rotation",
+      "zooming in and out",
+      "panning across the city"
+    ],
+    "motion_triggers_ko": [
+      "자유 카메라 회전",
+      "확대 및 축소",
+      "도시 전체 패닝"
+    ],
+    "summary_en": "Cities: Skylines features a free 3D camera that allows you to rotate, tilt, and zoom over your city. Rapid camera movements and close-up views of traffic can cause mild motion sickness for sensitive players.",
+    "summary_ko": "시티즈: 스카이라인은 도시 위를 자유롭게 회전, 기울이기 및 확대할 수 있는 3D 카메라를 제공합니다. 빠른 카메라 이동과 교통 체증의 근접 뷰는 민감한 플레이어에게 가벼운 멀미를 유발할 수 있습니다.",
+    "tips_en": "Limit rapid camera panning and rotation speed. Use higher vantage points and avoid zooming in too closely to street level for extended periods.",
+    "tips_ko": "빠른 카메라 패닝과 회전 속도를 제한하세요. 높은 시점을 유지하고 거리 수준으로 지나치게 확대하는 것을 피하세요.",
+    "review_sample_count": 0,
+    "motion_hit_count": 0,
+    "updated_at": "2026-12-26"
+  },
+  {
+    "appid": 391540,
+    "slug": "undertale",
+    "title_en": "Undertale",
+    "title_ko": "Undertale",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/391540/header.jpg?t=1757349115",
+    "genres_en": [
+      "Indie",
+      "RPG"
+    ],
+    "genres_ko": [
+      "인디",
+      "RPG"
+    ],
+    "offline_single": true,
+    "safety_grade": "A",
+    "camera_type": "topdown",
+    "free_3d_camera": false,
+    "fov_option": false,
+    "turn_based": true,
+    "motion_triggers_en": [
+      "Flashing lights",
+      "Screen shaking"
+    ],
+    "motion_triggers_ko": [
+      "번쩍이는 조명",
+      "화면 흔들림"
+    ],
+    "summary_en": "Undertale is a 2D top-down role-playing game with turn-based combat, posing virtually no risk of 3D motion sickness.",
+    "summary_ko": "언더테일은 2D 탑다운 시점의 턴제 RPG 게임으로, 3D 멀미를 유발할 위험이 거의 없습니다.",
+    "tips_en": "Some specific boss fights feature flashing lights or mild screen shake, which photosensitive players should be cautious about.",
+    "tips_ko": "일부 보스전에서 번쩍이는 효과나 약한 화면 흔들림이 있으니 빛에 민감한 플레이어는 주의하세요.",
+    "review_sample_count": 0,
+    "motion_hit_count": 0,
+    "updated_at": "2026-12-26"
+  },
+  {
+    "appid": 1687950,
+    "slug": "persona-5-royal",
+    "title_en": "Persona 5 Royal",
+    "title_ko": "페르소나 5 더 로열",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1687950/header.jpg?t=1798062976",
+    "genres_en": [
+      "RPG"
+    ],
+    "genres_ko": [
+      "RPG"
+    ],
+    "offline_single": true,
+    "safety_grade": "B",
+    "camera_type": "free3d",
+    "free_3d_camera": true,
+    "fov_option": false,
+    "turn_based": true,
+    "motion_triggers_en": [
+      "Dungeon exploration",
+      "Third-person camera"
+    ],
+    "motion_triggers_ko": [
+      "던전 탐색",
+      "3인칭 카메라"
+    ],
+    "summary_en": "Persona 5 Royal is a turn-based RPG with moderate motion risk during real-time dungeon exploration. The combat is stationary, which significantly reduces the potential for motion sickness.",
+    "summary_ko": "페르소나 5 더 로열은 던전 탐색 시 3D 카메라 이동이 발생하지만, 전투는 턴제 방식이라 멀미 유발 가능성이 낮습니다.",
+    "tips_en": "Take regular breaks during long dungeon sessions and adjust the camera rotation speed in the settings menu if necessary.",
+    "tips_ko": "장시간 던전 탐색 시 주기적으로 휴식을 취하고, 설정 메뉴에서 카메라 회전 속도를 조절해 보세요.",
+    "review_sample_count": 0,
+    "motion_hit_count": 0,
+    "updated_at": "2026-12-26"
+  },
+  {
+    "appid": 1113000,
+    "slug": "persona-4-golden",
+    "title_en": "Persona 4 Golden",
+    "title_ko": "페르소나4 더 골든",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1113000/header.jpg?t=1798069870",
+    "genres_en": [
+      "RPG"
+    ],
+    "genres_ko": [
+      "RPG"
+    ],
+    "offline_single": true,
+    "safety_grade": "B",
+    "camera_type": "free3d",
+    "free_3d_camera": true,
+    "fov_option": false,
+    "turn_based": true,
+    "motion_triggers_en": [
+      "Dungeon exploration",
+      "Camera rotation"
+    ],
+    "motion_triggers_ko": [
+      "던전 탐험",
+      "카메라 회전"
+    ],
+    "summary_en": "Persona 4 Golden features 3D dungeon exploration with manual camera controls, but the combat system is entirely turn-based, keeping the motion sickness risk relatively low.",
+    "summary_ko": "페르소나 4 더 골든은 수동 카메라 조작이 필요한 3D 던전 탐험 요소가 있지만, 전투 시스템이 완전히 턴제이므로 멀미 위험이 비교적 낮습니다.",
+    "tips_en": "Take regular breaks during long dungeon crawling sessions and adjust the camera rotation speed if it feels too fast.",
+    "tips_ko": "긴 던전 탐험 중에는 주기적으로 휴식을 취하고, 카메라 회전 속도가 너무 빠르다면 설정에서 조절하세요.",
+    "review_sample_count": 0,
+    "motion_hit_count": 0,
+    "updated_at": "2026-12-26"
+  },
+  {
+    "appid": 736260,
+    "slug": "baba-is-you",
+    "title_en": "Baba Is You",
+    "title_ko": "Baba Is You",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/736260/header.jpg?t=1760102539",
+    "genres_en": [
+      "Indie"
+    ],
+    "genres_ko": [
+      "인디"
+    ],
+    "offline_single": true,
+    "safety_grade": "A",
+    "camera_type": "topdown",
+    "free_3d_camera": false,
+    "fov_option": false,
+    "turn_based": true,
+    "motion_triggers_en": [
+      "None"
+    ],
+    "motion_triggers_ko": [
+      "없음"
+    ],
+    "summary_en": "Baba Is You is a 2D top-down puzzle game with no 3D motion or camera movement, making it completely safe from motion sickness.",
+    "summary_ko": "바바 이즈 유(Baba Is You)는 3D 움직임이나 카메라 회전이 없는 2D 탑뷰 퍼즐 게임으로, 멀미 위험이 전혀 없습니다.",
+    "tips_en": "No special settings are needed as the game is fully turn-based and static.",
+    "tips_ko": "완전한 턴제 방식의 정적인 게임이므로 별도의 멀미 방지 설정이 필요하지 않습니다.",
+    "review_sample_count": 0,
+    "motion_hit_count": 0,
+    "updated_at": "2026-12-26"
+  },
+  {
+    "appid": 692850,
+    "slug": "bloodstained-ritual-of-the-night",
+    "title_en": "Bloodstained: Ritual of the Night",
+    "title_ko": "Bloodstained: Ritual of the Night",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/692850/header.jpg?t=1793353694",
+    "genres_en": [
+      "Action",
+      "Adventure",
+      "RPG"
+    ],
+    "genres_ko": [
+      "액션",
+      "어드벤처",
+      "RPG"
+    ],
+    "offline_single": true,
+    "safety_grade": "A",
+    "camera_type": "2d",
+    "free_3d_camera": false,
+    "fov_option": false,
+    "turn_based": false,
+    "motion_triggers_en": [
+      "side-scrolling action",
+      "fast character movement"
+    ],
+    "motion_triggers_ko": [
+      "횡스크롤 액션",
+      "빠른 캐릭터 이동"
+    ],
+    "summary_en": "Bloodstained: Ritual of the Night is a 2.5D side-scrolling action RPG with a fixed perspective, offering virtually zero risk of 3D motion sickness.",
+    "summary_ko": "블러드스테인드: 리추얼 오브 더 나이트는 고정된 시점의 2.5D 횡스크롤 액션 RPG로, 3D 멀미 위험이 거의 없습니다.",
+    "tips_en": "No special motion sickness settings are needed, but you can reduce screen blur if available in the graphics menu.",
+    "tips_ko": "특별한 멀미 방지 설정은 필요하지 않으나, 그래픽 메뉴에 모션 블러 관련 옵션이 있다면 끄는 것이 좋습니다.",
+    "review_sample_count": 0,
+    "motion_hit_count": 0,
+    "updated_at": "2026-12-26"
+  },
+  {
+    "appid": 774361,
+    "slug": "blasphemous",
+    "title_en": "Blasphemous",
+    "title_ko": "Blasphemous",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/774361/header.jpg?t=1780479368",
+    "genres_en": [
+      "Action",
+      "Adventure",
+      "Indie"
+    ],
+    "genres_ko": [
+      "액션",
+      "어드벤처",
+      "인디"
+    ],
+    "offline_single": true,
+    "safety_grade": "A",
+    "camera_type": "2d",
+    "free_3d_camera": false,
+    "fov_option": false,
+    "turn_based": false,
+    "motion_triggers_en": [
+      "Side-scrolling movement",
+      "Screen flashing"
+    ],
+    "motion_triggers_ko": [
+      "횡스크롤 움직임",
+      "화면 깜빡임"
+    ],
+    "summary_en": "Blasphemous is a 2D side-scrolling action-platformer with fixed perspectives, posing virtually no risk of 3D motion sickness.",
+    "summary_ko": "블라스퍼머스는 고정된 시점의 2D 횡스크롤 액션 플랫포머로, 3D 멀미 위험이 거의 없습니다.",
+    "tips_en": "Reduce screen brightness or turn off screen shake in the settings if flashing effects cause eye strain.",
+    "tips_ko": "깜빡임 효과로 눈이 피로하다면 설정에서 화면 흔들림(Screen Shake)을 끄거나 밝기를 조절하세요.",
+    "review_sample_count": 0,
+    "motion_hit_count": 0,
+    "updated_at": "2026-12-26"
+  },
+  {
+    "appid": 2114740,
+    "slug": "blasphemous-2",
+    "title_en": "Blasphemous 2",
+    "title_ko": "Blasphemous 2",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2114740/f159b10bb670fabbe0a4a1837b16547f9f9f6a78/header.jpg?t=1790929406",
+    "genres_en": [
+      "Action",
+      "Adventure",
+      "Indie"
+    ],
+    "genres_ko": [
+      "액션",
+      "어드벤처",
+      "인디"
+    ],
+    "offline_single": true,
+    "safety_grade": "A",
+    "camera_type": "2d",
+    "free_3d_camera": false,
+    "fov_option": false,
+    "turn_based": false,
+    "motion_triggers_en": [
+      "Side-scrolling movement",
+      "Screen flashes"
+    ],
+    "motion_triggers_ko": [
+      "횡스크롤 이동",
+      "화면 번쩍임"
+    ],
+    "summary_en": "Blasphemous 2 is a 2D side-scrolling action platformer with a fixed perspective, posing virtually no risk of 3D motion sickness.",
+    "summary_ko": "블라스퍼머스 2는 고정된 시점의 2D 횡스크롤 액션 플랫포머로, 3D 멀미 위험이 거의 없습니다.",
+    "tips_en": "If flashing effects cause eye strain, reduce screen brightness or turn on room lights to ease visual fatigue.",
+    "tips_ko": "번쩍이는 효과로 인해 눈이 피로하다면 화면 밝기를 낮추거나 실내 조명을 켜서 시각적 피로를 줄이세요.",
+    "review_sample_count": 0,
+    "motion_hit_count": 0,
+    "updated_at": "2026-12-26"
+  },
+  {
+    "appid": 1466860,
+    "slug": "age-of-empires-iv-anniversary-edition",
+    "title_en": "Age of Empires IV: Anniversary Edition",
+    "title_ko": "Age of Empires IV: Anniversary Edition",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1466860/header.jpg?t=1794937680",
+    "genres_en": [
+      "Strategy"
+    ],
+    "genres_ko": [
+      "전략"
+    ],
+    "offline_single": true,
+    "safety_grade": "A",
+    "camera_type": "topdown",
+    "free_3d_camera": false,
+    "fov_option": false,
+    "turn_based": false,
+    "motion_triggers_en": [
+      "Fixed isometric perspective",
+      "No 3D camera rotation"
+    ],
+    "motion_triggers_ko": [
+      "고정된 뷰",
+      "3D 카메라 회전 없음"
+    ],
+    "summary_en": "Age of Empires IV: Anniversary Edition is a real-time strategy game with a fixed top-down isometric perspective and zero 3D camera rotation, presenting virtually no motion sickness risk.",
+    "summary_ko": "에이지 오브 엠파이어 4: 애니버서리 에디션은 고정된 탑다운 뷰와 3D 카메라 회전이 없는 실시간 전략 게임으로, 멀미 위험이 거의 없습니다.",
+    "tips_en": "No special motion sickness settings are required due to the stable top-down camera view.",
+    "tips_ko": "안정적인 탑다운 시야 덕분에 별도의 멀미 방지 설정이 필요하지 않습니다.",
+    "review_sample_count": 0,
+    "motion_hit_count": 0,
+    "updated_at": "2026-12-26"
+  },
+  {
+    "appid": 813780,
+    "slug": "age-of-empires-ii-definitive-edition",
+    "title_en": "Age of Empires II: Definitive Edition",
+    "title_ko": "Age of Empires II: Definitive Edition",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/813780/header.jpg?t=1790623375",
+    "genres_en": [
+      "Strategy"
+    ],
+    "genres_ko": [
+      "전략"
+    ],
+    "offline_single": true,
+    "safety_grade": "A",
+    "camera_type": "topdown",
+    "free_3d_camera": false,
+    "fov_option": false,
+    "turn_based": false,
+    "motion_triggers_en": [
+      "rapid scrolling",
+      "zooming"
+    ],
+    "motion_triggers_ko": [
+      "빠른 화면 스크롤",
+      "확대 및 축소"
+    ],
+    "summary_en": "Age of Empires II: Definitive Edition uses a fixed top-down perspective, posing a very low risk of motion sickness. Mild discomfort may only occur from rapid map scrolling.",
+    "summary_ko": "에이지 오브 엠파이어 2: 결정판은 고정된 탑뷰 시점을 사용하여 멀미 위험이 매우 낮습니다. 빠른 맵 스크롤 시에만 약간의 불편함이 발생할 수 있습니다.",
+    "tips_en": "Lower the scroll speed in the game options if fast movement causes eye strain.",
+    "tips_ko": "빠른 화면 이동으로 눈의 피로가 느껴진다면 게임 옵션에서 스크롤 속도를 낮추세요.",
+    "review_sample_count": 0,
+    "motion_hit_count": 0,
+    "updated_at": "2026-12-26"
+  },
+  {
+    "appid": 644930,
+    "slug": "they-are-billions",
+    "title_en": "They Are Billions",
+    "title_ko": "They Are Billions",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/644930/header.jpg?t=1595631876",
+    "genres_en": [
+      "Strategy"
+    ],
+    "genres_ko": [
+      "전략"
+    ],
+    "offline_single": true,
+    "safety_grade": "A",
+    "camera_type": "topdown",
+    "free_3d_camera": false,
+    "fov_option": false,
+    "turn_based": false,
+    "motion_triggers_en": [
+      "No 3D camera rotation",
+      "Top-down perspective"
+    ],
+    "motion_triggers_ko": [
+      "3D 카메라 회전 없음",
+      "탑다운 시점"
+    ],
+    "summary_en": "They Are Billions is a top-down steampunk strategy game with a fixed perspective, making it extremely safe from motion sickness.",
+    "summary_ko": "'데 이어 빌리언즈'는 고정된 시점의 탑다운 스팀펑크 전략 게임으로, 멀미 위험이 거의 없습니다.",
+    "tips_en": "No special motion sickness settings are needed due to the fixed top-down perspective.",
+    "tips_ko": "고정된 탑다운 시점이므로 별도의 멀미 방지 설정이 필요하지 않습니다.",
+    "review_sample_count": 0,
+    "motion_hit_count": 0,
+    "updated_at": "2026-12-26"
+  },
+  {
+    "appid": 1127500,
+    "slug": "mini-motorways",
+    "title_en": "Mini Motorways",
+    "title_ko": "Mini Motorways",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1127500/cb2bf5e828d15bf9c2fc46effd248badfccb3df2/header.jpg?t=1796092230",
+    "genres_en": [
+      "Casual",
+      "Simulation",
+      "Strategy"
+    ],
+    "genres_ko": [
+      "캐주얼",
+      "시뮬레이션",
+      "전략"
+    ],
+    "offline_single": true,
+    "safety_grade": "A",
+    "camera_type": "topdown",
+    "free_3d_camera": false,
+    "fov_option": false,
+    "turn_based": false,
+    "motion_triggers_en": [
+      "None"
+    ],
+    "motion_triggers_ko": [
+      "없음"
+    ],
+    "summary_en": "Mini Motorways features a static, top-down perspective with no 3D camera movement, making it extremely safe for players prone to motion sickness.",
+    "summary_ko": "미니 모터웨이는 3D 카메라 이동이 없는 정적인 탑다운 시점의 게임으로, 멀미를 유발할 가능성이 매우 낮아 안전합니다.",
+    "tips_en": "No specific adjustments are needed as the game contains no camera-based motion triggers.",
+    "tips_ko": "카메라 움직임으로 인한 멀미 요소가 없으므로 별도의 설정 조정이 필요하지 않습니다.",
+    "review_sample_count": 0,
+    "motion_hit_count": 0,
+    "updated_at": "2026-12-26"
+  },
+  {
+    "appid": 287980,
+    "slug": "mini-metro",
+    "title_en": "Mini Metro",
+    "title_ko": "Mini Metro",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/287980/header.jpg?t=1724386220",
+    "genres_en": [
+      "Indie",
+      "Simulation",
+      "Strategy"
+    ],
+    "genres_ko": [
+      "인디",
+      "시뮬레이션",
+      "전략"
+    ],
+    "offline_single": true,
+    "safety_grade": "A",
+    "camera_type": "topdown",
+    "free_3d_camera": false,
+    "fov_option": false,
+    "turn_based": false,
+    "motion_triggers_en": [
+      "None"
+    ],
+    "motion_triggers_ko": [
+      "없음"
+    ],
+    "summary_en": "Mini Metro features a 2D top-down perspective with no 3D camera rotation or fast motion, resulting in virtually zero risk of motion sickness.",
+    "summary_ko": "미니 메트로(Mini Metro)는 3D 카메라 회전이나 빠른 움직임이 전혀 없는 2D 탑다운 시점으로 구성되어 있어 멀미 위험이 거의 없습니다.",
+    "tips_en": "No special settings are needed as the game is fully 2D and static.",
+    "tips_ko": "완전한 2D 정적 게임이므로 별도의 멀미 방지 설정이 필요 없습니다.",
+    "review_sample_count": 0,
+    "motion_hit_count": 0,
+    "updated_at": "2026-12-26"
+  },
+  {
+    "appid": 568220,
+    "slug": "lobotomy-corporation-monster-management-simulation",
+    "title_en": "Lobotomy Corporation | Monster Management Simulation",
+    "title_ko": "Lobotomy Corporation | Monster Management Simulation",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/568220/header.jpg?t=1636694188",
+    "genres_en": [
+      "Indie",
+      "Simulation"
+    ],
+    "genres_ko": [
+      "인디",
+      "시뮬레이션"
+    ],
+    "offline_single": true,
+    "safety_grade": "A",
+    "camera_type": "topdown",
+    "free_3d_camera": false,
+    "fov_option": false,
+    "turn_based": false,
+    "motion_triggers_en": [
+      "Fixed Top-Down View",
+      "No 3D Camera Rotation"
+    ],
+    "motion_triggers_ko": [
+      "고정된 탑뷰 시점",
+      "3D 카메라 회전 없음"
+    ],
+    "summary_en": "Lobotomy Corporation features a fixed top-down and 2D management interface with no 3D camera movement, making it extremely safe from motion sickness.",
+    "summary_ko": "로보토미 코퍼레이션은 고정된 탑뷰 및 2D 관리 인터페이스를 사용하여 3D 카메라 움직임이 없으므로 멀미 위험이 거의 없습니다.",
+    "tips_en": "No special settings are needed as the game uses a completely stationary overhead perspective.",
+    "tips_ko": "",
+    "review_sample_count": 0,
+    "motion_hit_count": 0,
+    "updated_at": "2026-12-26"
+  },
+  {
+    "appid": 1256670,
+    "slug": "library-of-ruina",
+    "title_en": "Library Of Ruina",
+    "title_ko": "Library Of Ruina",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1256670/header.jpg?t=1670980516",
+    "genres_en": [
+      "Indie",
+      "RPG",
+      "Strategy"
+    ],
+    "genres_ko": [
+      "인디",
+      "RPG",
+      "전략"
+    ],
+    "offline_single": true,
+    "safety_grade": "A",
+    "camera_type": "topdown",
+    "free_3d_camera": false,
+    "fov_option": false,
+    "turn_based": true,
+    "motion_triggers_en": [
+      "card animations",
+      "screen flashes"
+    ],
+    "motion_triggers_ko": [
+      "카드 애니메이션",
+      "화면 번쩍임"
+    ],
+    "summary_en": "Library Of Ruina is a turn-based strategy game with fixed 2D and top-down perspectives, presenting virtually zero risk of 3D motion sickness.",
+    "summary_ko": "라이브러리 오브 루이나는 고정된 2D 및 탑다운 시점의 턴제 전략 게임으로, 3D 멀미 위험이 거의 없습니다.",
+    "tips_en": "별도의 멀미 방지 설정은 필요하지 않으나, 눈이 부실 경우 화면 밝기를 낮추면 도움이 됩니다.",
+    "tips_ko": "",
+    "review_sample_count": 0,
+    "motion_hit_count": 0,
+    "updated_at": "2026-12-26"
+  },
+  {
+    "appid": 1973530,
+    "slug": "limbus-company",
+    "title_en": "Limbus Company",
+    "title_ko": "Limbus Company",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1973530/header.jpg?t=1797596506",
+    "genres_en": [
+      "Free To Play"
+    ],
+    "genres_ko": [
+      "무료 플레이"
+    ],
+    "offline_single": true,
+    "safety_grade": "A",
+    "camera_type": "topdown",
+    "free_3d_camera": false,
+    "fov_option": false,
+    "turn_based": true,
+    "motion_triggers_en": [
+      "turn-based combat",
+      "2d UI transitions"
+    ],
+    "motion_triggers_ko": [
+      "턴제 전투",
+      "2D UI 전환"
+    ],
+    "summary_en": "Limbus Company is a turn-based RPG with 2D character art and UI elements, posing virtually no risk of 3D motion sickness.",
+    "summary_ko": "림버스 컴퍼니는 2D 캐릭터 아트와 UI 요소로 구성된 턴제 RPG로, 3D 멀미 위험이 거의 없습니다.",
+    "tips_en": "No special settings are needed as the game uses a fixed perspective and turn-based mechanics.",
+    "tips_ko": "고정된 시점과 턴제 방식을 사용하므로 별도의 멀미 방지 설정이 필요하지 않습니다.",
+    "review_sample_count": 0,
+    "motion_hit_count": 0,
+    "updated_at": "2026-12-26"
+  },
+  {
+    "appid": 227300,
+    "slug": "euro-truck-simulator-2",
+    "title_en": "Euro Truck Simulator 2",
+    "title_ko": "Euro Truck Simulator 2",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/227300/9a81dc3126c56637297b654f9dcac057cfd79b77/header.jpg?t=1797325380",
+    "genres_en": [
+      "Indie",
+      "Simulation"
+    ],
+    "genres_ko": [
+      "인디",
+      "시뮬레이션"
+    ],
+    "offline_single": true,
+    "safety_grade": "C",
+    "camera_type": "free3d",
+    "free_3d_camera": true,
+    "fov_option": true,
+    "turn_based": false,
+    "motion_triggers_en": [
+      "First-person perspective",
+      "Camera swaying",
+      "Wide turns"
+    ],
+    "motion_triggers_ko": [
+      "1인칭 시점",
+      "카메라 흔들림",
+      "넓은 회전 운동"
+    ],
+    "summary_en": "Euro Truck Simulator 2 is played from a 1st-person or cab view with continuous motion and steering, which can induce motion sickness for sensitive players.",
+    "summary_ko": "유로 트럭 시뮬레이터 2는 지속적인 주행과 조향이 이루어지는 1인칭 및 캡뷰 시점으로 진행되어 민감한 플레이어에게 멀미를 유발할 수 있습니다.",
+    "tips_en": "Increase the field of view (FOV) if possible, disable cabin suspension wobble in settings, and take frequent breaks.",
+    "tips_ko": "설정에서 시야각(FOV)을 넓히고, 캡인 서스펜션 흔들림(캐빈 진동) 옵션을 끄며, 자주 휴식을 취하세요.",
+    "review_sample_count": 0,
+    "motion_hit_count": 0,
+    "updated_at": "2026-12-26"
+  },
+  {
+    "appid": 274190,
+    "slug": "broforce",
+    "title_en": "Broforce",
+    "title_ko": "Broforce",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/274190/header.jpg?t=1764247760",
+    "genres_en": [
+      "Action",
+      "Adventure",
+      "Casual",
+      "Indie"
+    ],
+    "genres_ko": [
+      "액션",
+      "어드벤처",
+      "캐주얼",
+      "인디"
+    ],
+    "offline_single": true,
+    "safety_grade": "A",
+    "camera_type": "2d",
+    "free_3d_camera": false,
+    "fov_option": false,
+    "turn_based": false,
+    "motion_triggers_en": [
+      "Side-scrolling action",
+      "Screen shake",
+      "Fast-paced chaos"
+    ],
+    "motion_triggers_ko": [
+      "측면 스크롤 액션",
+      "화면 흔들림",
+      "빠른 템포의 혼란"
+    ],
+    "summary_en": "Broforce is a side-scrolling 2D action game with zero 3D camera rotation, presenting a very low risk of motion sickness. However, intense explosions and screen shake can occasionally cause mild visual fatigue.",
+    "summary_ko": "브로포스는 3D 카메라 회전이 없는 2D 횡스크롤 액션 게임으로 멀미 위험이 매우 낮습니다. 다만 격렬한 폭발과 화면 흔들림으로 인해 가벼운 시각적 피로감이 발생할 수 있습니다.",
+    "tips_en": "If screen shake causes discomfort, look for options in the settings menu to reduce or disable screen shake effects.",
+    "tips_ko": "화면 흔들림으로 인해 불편함이 느껴진다면 설정 메뉴에서 화면 흔들림 효과를 줄이거나 비활성화하세요.",
+    "review_sample_count": 0,
+    "motion_hit_count": 0,
+    "updated_at": "2026-12-26"
+  },
+  {
+    "appid": 440,
+    "slug": "team-fortress-2",
+    "title_en": "Team Fortress 2",
+    "title_ko": "Team Fortress 2",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/440/header.jpg?t=1757348372",
+    "genres_en": [
+      "Action",
+      "Free To Play"
+    ],
+    "genres_ko": [
+      "액션",
+      "무료 플레이"
+    ],
+    "offline_single": false,
+    "safety_grade": "D",
+    "camera_type": "free3d",
+    "free_3d_camera": true,
+    "fov_option": true,
+    "turn_based": false,
+    "motion_triggers_en": [
+      "Fast-paced first-person movement",
+      "Rapid camera rotation",
+      "Narrow field of view by default"
+    ],
+    "motion_triggers_ko": [
+      "빠른 1인칭 이동",
+      "격렬한 시점 회전",
+      "기본적으로 좁은 시야각"
+    ],
+    "summary_en": "Team Fortress 2 is a fast-paced first-person shooter with high-speed movement and chaotic action, carrying a high risk of motion sickness.",
+    "summary_ko": "팀 포트리스 2는 빠른 이동과 혼란스러운 액션이 포함된 고속 1인칭 슈팅 게임으로, 멀미 유발 위험이 높습니다.",
+    "tips_en": "Increase the field of view (FOV) in the advanced video options and limit rapid mouse sensitivity.",
+    "tips_ko": "고급 비디오 설정에서 시야각(FOV)을 넓히고 마우스 감도를 낮추어 급격한 화면 전환을 줄이세요.",
+    "review_sample_count": 0,
+    "motion_hit_count": 0,
+    "updated_at": "2026-12-26"
+  },
+  {
+    "appid": 220,
+    "slug": "half-life-2",
+    "title_en": "Half-Life 2",
+    "title_ko": "Half-Life 2",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/220/header.jpg?t=1745368545",
+    "genres_en": [
+      "Action"
+    ],
+    "genres_ko": [
+      "액션"
+    ],
+    "offline_single": true,
+    "safety_grade": "D",
+    "camera_type": "free3d",
+    "free_3d_camera": true,
+    "fov_option": true,
+    "turn_based": false,
+    "motion_triggers_en": [
+      "First-person perspective",
+      "Fast camera movement",
+      "Narrow field of view"
+    ],
+    "motion_triggers_ko": [
+      "1인칭 시점",
+      "빠른 카메라 움직임",
+      "좁은 시야각"
+    ],
+    "summary_en": "Half-Life 2 is a first-person shooter with fast-paced movement and a narrow default field of view, presenting a high risk of motion sickness.",
+    "summary_ko": "하프 라이프 2는 빠른 이동 속도와 기본적으로 좁은 시야각을 가진 1인칭 슈팅 게임으로, 멀미 유발 위험이 높습니다.",
+    "tips_en": "Increase the field of view (FOV) in the settings, enable V-Sync, and take regular breaks if you feel dizzy.",
+    "tips_ko": "설정에서 시야각(FOV)을 넓히고 수직 동기화를 켜며, 어지러움이 느껴질 때 자주 휴식을 취하세요.",
+    "review_sample_count": 0,
+    "motion_hit_count": 0,
+    "updated_at": "2026-12-26"
+  },
+  {
+    "appid": 400,
+    "slug": "portal",
+    "title_en": "Portal",
+    "title_ko": "Portal",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/400/header.jpg?t=1745368554",
+    "genres_en": [
+      "Action"
+    ],
+    "genres_ko": [
+      "액션"
+    ],
+    "offline_single": true,
+    "safety_grade": "D",
+    "camera_type": "free3d",
+    "free_3d_camera": true,
+    "fov_option": false,
+    "turn_based": false,
+    "motion_triggers_en": [
+      "First-person perspective",
+      "Fast momentum changes",
+      "Portal teleportation"
+    ],
+    "motion_triggers_ko": [
+      "1인칭 시점",
+      "빠른 속도 변화",
+      "포탈 순간 이동"
+    ],
+    "summary_en": "Portal is a first-person puzzle game that frequently disorients players with sudden momentum shifts, rapid spatial rotation, and seamless portal teleportation, making it a high risk for motion sickness.",
+    "summary_ko": "포탈은 1인칭 퍼즐 게임으로, 갑작스러운 가속도 변화, 빠른 공간 회전, 순간 이동 등으로 인해 멀미 유발 위험이 매우 높습니다.",
+    "tips_en": "Take frequent breaks, sit further away from the screen, and try to focus on the crosshair or a fixed point when going through portals.",
+    "tips_ko": "게임을 할 때 자주 휴식을 취하고, 화면에서 멀리 떨어져 앉으며, 포탈을 통과할 때 화면 중앙의 조준점이나 고정된 지점을 응시하세요.",
+    "review_sample_count": 0,
+    "motion_hit_count": 0,
+    "updated_at": "2026-12-26"
+  },
+  {
+    "appid": 291550,
+    "slug": "brawlhalla",
+    "title_en": "Brawlhalla",
+    "title_ko": "Brawlhalla",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/291550/7245c29fd18d60653b045b58de68aa8c4e097b1c/header_alt_assets_15.jpg?t=1796849878",
+    "genres_en": [
+      "Action",
+      "Indie",
+      "Free To Play"
+    ],
+    "genres_ko": [
+      "액션",
+      "인디",
+      "무료 플레이"
+    ],
+    "offline_single": true,
+    "safety_grade": "A",
+    "camera_type": "topdown",
+    "free_3d_camera": false,
+    "fov_option": false,
+    "turn_based": false,
+    "motion_triggers_en": [
+      "Fast-paced action",
+      "Screen flashing"
+    ],
+    "motion_triggers_ko": [
+      "빠른 액션",
+      "화면 번쩍임"
+    ],
+    "summary_en": "Brawlhalla is a 2D platform fighter with a fixed perspective, presenting virtually no motion sickness risk.",
+    "summary_ko": "브롤할라는 고정된 시점의 2D 플랫폼 격투 게임으로 멀미 위험이 거의 없습니다.",
+    "tips_en": "빠른 움직임으로 불편함이 느껴진다면 설정에서 화면 흔들림(Screen Shake) 효과를 낮추세요.",
+    "tips_ko": "",
+    "review_sample_count": 0,
+    "motion_hit_count": 0,
+    "updated_at": "2026-12-26"
+  },
+  {
+    "appid": 1097150,
+    "slug": "fall-guys",
+    "title_en": "Fall Guys",
+    "title_ko": "Fall Guys",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1097150/header.jpg?t=1698763175",
+    "genres_en": [
+      "Action",
+      "Casual",
+      "Indie",
+      "Massively Multiplayer",
+      "Sports"
+    ],
+    "genres_ko": [
+      "액션",
+      "캐주얼",
+      "인디",
+      "대규모 멀티플레이어",
+      "스포츠"
+    ],
+    "offline_single": false,
+    "safety_grade": "C",
+    "camera_type": "free3d",
+    "free_3d_camera": true,
+    "fov_option": false,
+    "turn_based": false,
+    "motion_triggers_en": [
+      "Chaotic camera movement",
+      "Fast-paced obstacles",
+      "Screen tumbling"
+    ],
+    "motion_triggers_ko": [
+      "산만한 카메라 움직임",
+      "빠른 속도의 장애물",
+      "화면 회전 및 구름"
+    ],
+    "summary_en": "Fall Guys features a third-person camera that frequently shifts and spins rapidly amidst crowds of players and chaotic obstacle courses, which can cause mild to moderate motion sickness.",
+    "summary_ko": "폴 가이즈는 많은 플레이어들과 혼란스러운 장애물 코스 속에서 카메라가 자주 빠르게 회전하고 움직이기 때문에 가벼운 멀미를 유발할 수 있습니다.",
+    "tips_en": "Try to keep the camera movements as steady as possible, take regular breaks between matches, and play in a well-lit room to reduce dizziness.",
+    "tips_ko": "카메라 움직임을 최대한 차분하게 유지하고, 매치 사이에 휴식을 취하며, 밝은 방에서 플레이하여 어지러움을 줄이세요.",
+    "review_sample_count": 0,
+    "motion_hit_count": 0,
+    "updated_at": "2026-12-26"
+  },
+  {
+    "appid": 1229490,
+    "slug": "ultrakill",
+    "title_en": "ULTRAKILL",
+    "title_ko": "ULTRAKILL",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1229490/header.jpg?t=1797378517",
+    "genres_en": [
+      "Action",
+      "Indie",
+      "Early Access"
+    ],
+    "genres_ko": [
+      "액션",
+      "인디",
+      "앞서 해보기"
+    ],
+    "offline_single": true,
+    "safety_grade": "D",
+    "camera_type": "free3d",
+    "free_3d_camera": true,
+    "fov_option": true,
+    "turn_based": false,
+    "motion_triggers_en": [
+      "Fast-paced movement",
+      "First-person perspective",
+      "Intense action"
+    ],
+    "motion_triggers_ko": [
+      "빠른 이동 속도",
+      "1인칭 시점",
+      "격렬한 액션"
+    ],
+    "summary_en": "ULTRAKILL is a high-speed first-person shooter with extremely fast movement and frantic combat, creating a very high risk of motion sickness.",
+    "summary_ko": "울트라킬은 매우 빠른 이동과 현기증 나는 전투가 특징인 초고속 1인칭 슈팅 게임으로, 멀미 유발 위험이 매우 높습니다.",
+    "tips_en": "Increase the field of view (FOV) in the settings and disable screen shake to help reduce dizziness.",
+    "tips_ko": "설정에서 시야각(FOV)을 넓히고 화면 흔들림(Screen Shake)을 끄면 어지러움 줄이는 데 도움이 됩니다.",
+    "review_sample_count": 0,
+    "motion_hit_count": 0,
+    "updated_at": "2026-12-26"
+  },
+  {
+    "appid": 1675200,
+    "slug": "steam-deck",
+    "title_en": "Steam Deck",
+    "title_ko": "Steam Deck",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1675200/4c51ecfd17183d45c466ad78f5fdb92920e6224d/header.jpg?t=1781214136",
+    "genres_en": [],
+    "genres_ko": [],
+    "offline_single": false,
+    "safety_grade": "A",
+    "camera_type": "2d",
+    "free_3d_camera": false,
+    "fov_option": false,
+    "turn_based": false,
+    "motion_triggers_en": [
+      "None"
+    ],
+    "motion_triggers_ko": [
+      "없음"
+    ],
+    "summary_en": "As hardware rather than a game, the Steam Deck itself does not cause motion sickness.",
+    "summary_ko": "게임이 아닌 하드웨어 기기이므로 자체적인 멀미 유발 요소가 없습니다.",
+    "tips_en": "Adjust screen brightness and text size for comfortable viewing.",
+    "tips_ko": "편안한 시청을 위해 화면 밝기와 텍스트 크기를 조절하세요.",
+    "review_sample_count": 0,
+    "motion_hit_count": 0,
+    "updated_at": "2026-12-26"
+  },
+  {
+    "appid": 1056640,
+    "slug": "phantasy-star-online-2-new-genesis",
+    "title_en": "Phantasy Star Online 2 New Genesis",
+    "title_ko": "Phantasy Star Online 2 New Genesis",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1056640/5e88c2de1891e5e97b6e178da835b536849f6b1d/header_alt_assets_22.jpg?t=1796283673",
+    "genres_en": [
+      "Action",
+      "Massively Multiplayer",
+      "RPG",
+      "Free To Play"
+    ],
+    "genres_ko": [
+      "액션",
+      "대규모 멀티플레이어",
+      "RPG",
+      "무료 플레이"
+    ],
+    "offline_single": false,
+    "safety_grade": "D",
+    "camera_type": "free3d",
+    "free_3d_camera": true,
+    "fov_option": false,
+    "turn_based": false,
+    "motion_triggers_en": [
+      "Fast-paced action",
+      "Free camera rotation",
+      "Visual clutter"
+    ],
+    "motion_triggers_ko": [
+      "빠른 액션",
+      "자유로운 카메라 회전",
+      "화려한 시각 효과"
+    ],
+    "summary_en": "Phantasy Star Online 2 New Genesis is a fast-paced action MMORPG with a free 3D camera, leading to a high risk of motion sickness during intense combat and movement.",
+    "summary_ko": "판타시 스타 온라인 2 뉴 제네시스는 자유로운 3D 카메라를 사용하는 빠른 페이스의 액션 MMORPG로, 격렬한 전투와 이동 중 멀미 위험이 높습니다.",
+    "tips_en": "Lower the camera rotation sensitivity in the game options and limit your playtime during intensive combat scenarios.",
+    "tips_ko": "게임 옵션에서 카메라 회전 민감도를 낮추고, 격렬한 전투 상황에서는 플레이 시간을 조절하세요.",
+    "review_sample_count": 0,
+    "motion_hit_count": 0,
+    "updated_at": "2026-12-26"
+  },
+  {
+    "appid": 412830,
+    "slug": "steins-gate",
+    "title_en": "STEINS;GATE",
+    "title_ko": "STEINS;GATE",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/412830/header.jpg?t=1715703398",
+    "genres_en": [
+      "Adventure"
+    ],
+    "genres_ko": [
+      "어드벤처"
+    ],
+    "offline_single": true,
+    "safety_grade": "A",
+    "camera_type": "2d",
+    "free_3d_camera": false,
+    "fov_option": false,
+    "turn_based": false,
+    "motion_triggers_en": [
+      "Static screen",
+      "Text-based gameplay"
+    ],
+    "motion_triggers_ko": [
+      "정지 화면",
+      "텍스트 기반 게임플레이"
+    ],
+    "summary_en": "Steins;Gate is a 2D visual novel with static backgrounds and character sprites, presenting virtually zero risk of 3D motion sickness.",
+    "summary_ko": "슈타인즈 게이트는 정지된 배경과 캐릭터 스프라이트를 사용하는 2D 비주얼 노벨로, 3D 멀미 위험이 거의 없습니다.",
+    "tips_en": "No special settings are needed as the game uses a fixed 2D visual novel format.",
+    "tips_ko": "고정된 2D 비주얼 노벨 형식이므로 별도의 멀미 방지 설정이 필요하지 않습니다.",
+    "review_sample_count": 0,
+    "motion_hit_count": 0,
+    "updated_at": "2026-12-26"
+  },
+  {
+    "appid": 620980,
+    "slug": "beat-saber",
+    "title_en": "Beat Saber",
+    "title_ko": "Beat Saber",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/620980/3067664ee110fed550f5c3a1b74340cabd7d53f0/header.jpg?t=1796824005",
+    "genres_en": [
+      "Indie"
+    ],
+    "genres_ko": [
+      "인디"
+    ],
+    "offline_single": true,
+    "safety_grade": "D",
+    "camera_type": "free3d",
+    "free_3d_camera": true,
+    "fov_option": true,
+    "turn_based": false,
+    "motion_triggers_en": [
+      "VR immersion",
+      "Fast movement",
+      "Rapid head turning"
+    ],
+    "motion_triggers_ko": [
+      "VR 몰입감",
+      "빠른 움직임",
+      "격렬한 시야 회전"
+    ],
+    "summary_en": "As a VR rhythm game involving fast-paced moving objects and rapid head movements, Beat Saber carries a high risk of motion sickness for sensitive players.",
+    "summary_ko": "빠르게 다가오는 오브젝트와 격렬한 머리 움직움이 수반되는 VR 리듬게임으로, 민감한 플레이어에게 멀미 위험이 높습니다.",
+    "tips_en": "Take frequent breaks, adjust the static dot/vignette settings if available, and avoid playing through initial discomfort.",
+    "tips_ko": "자주 휴식을 취하고, 시야각 제한(비엣넷) 옵션이 있다면 활성화하며, 어지러움이 느껴질 때 무리해서 플레이하지 마세요.",
+    "review_sample_count": 0,
+    "motion_hit_count": 0,
+    "updated_at": "2026-12-26"
+  },
+  {
+    "appid": 1817070,
+    "slug": "marvel-s-spider-man-remastered",
+    "title_en": "Marvel’s Spider-Man Remastered",
+    "title_ko": "Marvel’s Spider-Man Remastered",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1817070/header.jpg?t=1787838689",
+    "genres_en": [
+      "Action",
+      "Adventure",
+      "Casual"
+    ],
+    "genres_ko": [
+      "액션",
+      "어드벤처",
+      "캐주얼"
+    ],
+    "offline_single": true,
+    "safety_grade": "D",
+    "camera_type": "free3d",
+    "free_3d_camera": true,
+    "fov_option": true,
+    "turn_based": false,
+    "motion_triggers_en": [
+      "Fast web-swinging",
+      "Rapid camera rotation",
+      "Acrobatic combat"
+    ],
+    "motion_triggers_ko": [
+      "빠른 웹 스윙",
+      "빠른 카메라 회전",
+      "곡예 전투"
+    ],
+    "summary_en": "Marvel's Spider-Man Remastered features high-speed web-swinging and intense acrobatic movement through a dynamic 3D city, creating a very high risk of motion sickness.",
+    "summary_ko": "마블 스파이더맨 리마스터는 역동적인 3D 도시를 배경으로 고속 웹 스윙과 강렬한 곡예 이동을 선보이므로 멀미 유발 위험이 매우 높습니다.",
+    "tips_en": "Increase the camera field of view (FOV), reduce camera shake in settings, and take frequent breaks.",
+    "tips_ko": "설정에서 카메라 시야각(FOV)을 넓히고, 카메라 흔들림을 줄이며, 자주 휴식을 취하세요.",
+    "review_sample_count": 0,
+    "motion_hit_count": 0,
+    "updated_at": "2026-12-26"
+  },
+  {
+    "appid": 1888930,
+    "slug": "the-last-of-us-part-i",
+    "title_en": "The Last of Us™ Part I",
+    "title_ko": "The Last of Us™ Part I",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1888930/header.jpg?t=1750959031",
+    "genres_en": [
+      "Action",
+      "Adventure"
+    ],
+    "genres_ko": [
+      "액션",
+      "어드벤처"
+    ],
+    "offline_single": true,
+    "safety_grade": "D",
+    "camera_type": "free3d",
+    "free_3d_camera": true,
+    "fov_option": true,
+    "turn_based": false,
+    "motion_triggers_en": [
+      "Third-person perspective",
+      "Fast camera movement",
+      "Narrow field of view"
+    ],
+    "motion_triggers_ko": [
+      "3인칭 시점",
+      "빠른 카메라 움직임",
+      "좁은 시야각"
+    ],
+    "summary_en": "The Last of Us Part I is a third-person action game with a close-up camera and intense movements, posing a high risk of motion sickness for sensitive players.",
+    "summary_ko": "더 라스트 오브 어스 파트 1은 근접 카메라와 격렬한 움직임을 가진 3인칭 액션 게임으로, 민감한 플레이어에게 멀미 위험이 높습니다.",
+    "tips_en": "Increase the camera field of view (FOV) if available, reduce camera shake in accessibility settings, and take frequent breaks.",
+    "tips_ko": "설정에서 카메라 시야각(FOV)을 넓히고 화면 흔들림을 줄이며, 휴식을 자주 취하세요.",
+    "review_sample_count": 0,
+    "motion_hit_count": 0,
+    "updated_at": "2026-12-26"
+  },
+  {
+    "appid": 2050650,
+    "slug": "resident-evil-4",
+    "title_en": "Resident Evil 4",
+    "title_ko": "BIOHAZARD RE:4",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2050650/header.jpg?t=1772502922",
+    "genres_en": [
+      "Action",
+      "Adventure"
+    ],
+    "genres_ko": [
+      "액션",
+      "어드벤처"
+    ],
+    "offline_single": true,
+    "safety_grade": "D",
+    "camera_type": "free3d",
+    "free_3d_camera": true,
+    "fov_option": false,
+    "turn_based": false,
+    "motion_triggers_en": [
+      "First-person perspective",
+      "Fast camera movement",
+      "Narrow field of view"
+    ],
+    "motion_triggers_ko": [
+      "시점 문제",
+      "빠른 카메라 움직임",
+      "좁은 시야각"
+    ],
+    "summary_en": "Resident Evil 4 is an over-the-shoulder 3D action game with rapid camera movements and a narrow field of view, presenting a high risk of motion sickness.",
+    "summary_ko": "바이오하자드 RE:4는 빠른 카메라 움직임과 좁은 시야각을 가진 3차원 오버숄더 액션 게임으로, 멀미를 유발할 위험이 높습니다.",
+    "tips_en": "Try to lower the camera sensitivity, increase the field of view if options permit, and take frequent breaks.",
+    "tips_ko": "카메라 감도를 낮추고, 설정이 허용한다면 시야각(FOV)을 넓히며, 자주 휴식을 취하는 것이 좋습니다.",
+    "review_sample_count": 0,
+    "motion_hit_count": 0,
+    "updated_at": "2026-12-26"
+  },
+  {
+    "appid": 990080,
+    "slug": "hogwarts-legacy",
+    "title_en": "Hogwarts Legacy",
+    "title_ko": "호그와트 레거시",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/990080/be2971b1023bccb04f993887d70ef4d2060262cf/header.jpg?t=1790708992",
+    "genres_en": [
+      "Action",
+      "Adventure",
+      "RPG"
+    ],
+    "genres_ko": [
+      "액션",
+      "어드벤처",
+      "RPG"
+    ],
+    "offline_single": true,
+    "safety_grade": "C",
+    "camera_type": "free3d",
+    "free_3d_camera": true,
+    "fov_option": true,
+    "turn_based": false,
+    "motion_triggers_en": [
+      "Fast 3D camera movement",
+      "Broom flight motion",
+      "Third-person perspective"
+    ],
+    "motion_triggers_ko": [
+      "빠른 3D 카메라 움직임",
+      "빗자루 비행 모션",
+      "3인칭 시점"
+    ],
+    "summary_en": "Hogwarts Legacy is an open-world 3D action RPG featuring fast-paced combat and broomstick flying, which can trigger mild to moderate motion sickness for sensitive players.",
+    "summary_ko": "호그와트 레거시는 빠른 전투와 빗자루 비행을 포함하는 오픈월드 3D 액션 RPG로, 민감한 플레이어에게 멀미를 유발할 수 있습니다.",
+    "tips_en": "Adjust the camera sensitivity and field of view (FOV) in the settings, and reduce motion blur if available to minimize dizziness.",
+    "tips_ko": "설정에서 카메라 감도와 시야각(FOV)을 조절하고, 모션 블러를 낮추면 어지러움을 줄이는 데 도움이 됩니다.",
+    "review_sample_count": 0,
+    "motion_hit_count": 0,
+    "updated_at": "2026-12-26"
+  },
+  {
+    "appid": 1593500,
+    "slug": "god-of-war",
+    "title_en": "God of War",
+    "title_ko": "God of War",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1593500/header.jpg?t=1763059412",
+    "genres_en": [
+      "Action",
+      "Adventure",
+      "RPG"
+    ],
+    "genres_ko": [
+      "액션",
+      "어드벤처",
+      "RPG"
+    ],
+    "offline_single": true,
+    "safety_grade": "C",
+    "camera_type": "free3d",
+    "free_3d_camera": true,
+    "fov_option": false,
+    "turn_based": false,
+    "motion_triggers_en": [
+      "Over-the-shoulder camera",
+      "Fast combat movement",
+      "Camera shake"
+    ],
+    "motion_triggers_ko": [
+      "어깨 너머 시점",
+      "빠른 전투 움직임",
+      "카메라 흔들림"
+    ],
+    "summary_en": "God of War features a close over-the-shoulder 3D camera with fast-paced combat and frequent camera movement, which can cause motion sickness for sensitive players.",
+    "summary_ko": "갓 오브 워는 가까운 어깨 너머 3D 시점과 빠른 속도의 전투, 잦은 카메라 움직임을 특징으로 하며, 민감한 플레이어에게 멀미를 유발할 수 있습니다.",
+    "tips_en": "Disable camera shake in the settings and take frequent breaks during intense combat sequences.",
+    "tips_ko": "설정에서 카메라 흔들림을 끄고, 격렬한 전투 구간에서는 자주 휴식을 취하세요.",
+    "review_sample_count": 0,
+    "motion_hit_count": 0,
+    "updated_at": "2026-12-26"
+  },
+  {
+    "appid": 1938090,
+    "slug": "call-of-duty",
+    "title_en": "Call of Duty®",
+    "title_ko": "콜 오브 듀티®",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1938090/23af6cf41e2d09620caa07700a4cb3288dbcbaa8/header.jpg?t=1797617946",
+    "genres_en": [
+      "Action"
+    ],
+    "genres_ko": [
+      "액션"
+    ],
+    "offline_single": true,
+    "safety_grade": "D",
+    "camera_type": "free3d",
+    "free_3d_camera": true,
+    "fov_option": true,
+    "turn_based": false,
+    "motion_triggers_en": [
+      "fast-paced",
+      "camera-shake",
+      "first-person"
+    ],
+    "motion_triggers_ko": [
+      "빠른전개",
+      "화면흔들림",
+      "1인칭"
+    ],
+    "summary_en": "As a fast-paced first-person shooter, Call of Duty poses a high risk for motion sickness due to constant camera movement and intense action. The rapid turning and sprint animations can easily induce discomfort in sensitive players.",
+    "summary_ko": "콜 오브 듀티는 빠른 템포의 1인칭 슈팅 게임으로, 지속적인 화면 이동과 격렬한 액션 때문에 멀미를 유발할 가능성이 매우 높습니다. 빠른 시점 전환과 달리기 동작이 민감한 플레이어에게 어지럼증을 줄 수 있습니다.",
+    "tips_en": "Increase the FOV (Field of View) setting, disable camera shake, and turn off motion blur to stabilize the visual experience.",
+    "tips_ko": "시야각(FOV) 설정을 높이고, 화면 흔들림 효과와 모션 블러를 끄면 시각적 피로를 줄이는 데 도움이 됩니다.",
+    "review_sample_count": 0,
+    "motion_hit_count": 0,
+    "updated_at": "2026-12-26"
+  },
+  {
+    "appid": 1240440,
+    "slug": "halo-infinite",
+    "title_en": "Halo Infinite",
+    "title_ko": "Halo Infinite",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1240440/2262ffb4f1659df1c1cbf2c70af40560b4fa12e4/header.jpg?t=1774464322",
+    "genres_en": [
+      "Action",
+      "Free To Play"
+    ],
+    "genres_ko": [
+      "액션",
+      "무료 플레이"
+    ],
+    "offline_single": false,
+    "safety_grade": "D",
+    "camera_type": "free3d",
+    "free_3d_camera": true,
+    "fov_option": true,
+    "turn_based": false,
+    "motion_triggers_en": [
+      "First-person perspective",
+      "Fast-paced movement",
+      "Camera bobbing"
+    ],
+    "motion_triggers_ko": [
+      "1인칭 시점",
+      "빠른 이동",
+      "카메라 흔들림"
+    ],
+    "summary_en": "Halo Infinite is a fast-paced first-person shooter with free 3D camera movement, which carries a high risk of motion sickness for sensitive players.",
+    "summary_ko": "헤일로 인피니트는 자유로운 3D 카메라 이동이 포함된 빠른 속도의 1인칭 슈팅 게임으로, 멀미에 민감한 플레이어에게 높은 멀미 위험이 있습니다.",
+    "tips_en": "Increase the field of view (FOV) if available, and reduce or disable camera shake and view bobbing in the settings.",
+    "tips_ko": "가능한 경우 시야각(FOV)을 넓히고, 설정에서 카메라 흔들림과 시야 울렁임 효과를 줄이거나 끄십시오.",
+    "review_sample_count": 0,
+    "motion_hit_count": 0,
+    "updated_at": "2026-12-26"
+  },
+  {
+    "appid": 2246340,
+    "slug": "monster-hunter-wilds",
+    "title_en": "Monster Hunter Wilds",
+    "title_ko": "Monster Hunter Wilds",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2246340/header.jpg?t=1797310963",
+    "genres_en": [
+      "Action",
+      "Adventure",
+      "RPG"
+    ],
+    "genres_ko": [
+      "액션",
+      "어드벤처",
+      "RPG"
+    ],
+    "offline_single": true,
+    "safety_grade": "D",
+    "camera_type": "free3d",
+    "free_3d_camera": true,
+    "fov_option": true,
+    "turn_based": false,
+    "motion_triggers_en": [
+      "fast-paced action",
+      "free camera rotation",
+      "screen shake"
+    ],
+    "motion_triggers_ko": [
+      "빠른 액션",
+      "자유 시점 회전",
+      "화면 흔들림"
+    ],
+    "summary_en": "Monster Hunter Wilds is a fast-paced action game with a free 3D camera and intense visual effects, posing a high risk of motion sickness for sensitive players.",
+    "summary_ko": "몬스터 헌터 와일즈는 자유 3D 카메라와 강렬한 시각 효과를 가진 빠른 페이스의 액션 게임으로, 민감한 플레이어에게 멀미 위험이 높습니다.",
+    "tips_en": "Disable screen shake, reduce camera motion blur, and increase the field of view (FOV) in the settings if available.",
+    "tips_ko": "설정에서 화면 흔들림을 끄고, 카메라 모션 블러를 줄이며, 시야각(FOV)을 넓히는 것이 멀미 예방에 도움이 됩니다.",
+    "review_sample_count": 0,
+    "motion_hit_count": 0,
+    "updated_at": "2026-12-26"
   }
 ]
