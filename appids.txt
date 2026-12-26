@@ -242,3 +242,33 @@
 1102190 # Monster Train
 787480 # Phoenix Wright: Ace Attorney Trilogy
 1971650 # OCTOPATH TRAVELER II
+1127500 # Mini Motorways
+1455840 # Dorfromantik
+1135690 # Unpacking
+972660 # Spiritfarer: Farewell Edition
+1150690 # OMORI
+420530 # OneShot
+1055540 # A Short Hike
+1158850 # The Great Ace Attorney Chronicles
+921570 # OCTOPATH TRAVELER
+1289310 # Helltaker
+606150 # Moonlighter
+1147560 # Skul: The Hero Slayer
+1336490 # Against the Storm
+1509960 # PICO PARK
+286160 # Tabletop Simulator
+1366540 # Dyson Sphere Program
+1127400 # Mindustry
+1318690 # shapez
+237930 # Transistor
+107100 # Bastion
+462770 # Pyre
+248820 # Risk of Rain
+1337520 # Risk of Rain Returns
+290340 # Armello
+333640 # Caves of Qud
+1244090 # Sea of Stars
+1229240 # Chained Echoes
+1016920 # Unrailed!
+418240 # Shadow Tactics: Blades of the Shogun
+610370 # Desperados III
