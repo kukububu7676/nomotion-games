@@ -8,6 +8,7 @@ on:
       - "appids.txt"
       - "scripts/build.py"
       - ".github/workflows/update.yml"
+      - "wrangler.toml"
 
 permissions:
   contents: write
