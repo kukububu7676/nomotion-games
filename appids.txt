@@ -198,4 +198,23 @@
 412830 # STEINS;GATE
 620980 # Beat Saber
 1817070 # Marvel's Spider-Man Remastered
+975370 # Dwarf Fortress
+648800 # Raft
+1369630 # ENDER LILIES: Quietus of the Knights
+2276830 # ENDER MAGNOLIA: Bloom in the mist
+1332010 # Stray
+546560 # Half-Life: Alyx
+1097840 # Cultist Simulator
+718850 # Descenders
+1621690 # Core Keeper
+1422450 # Deadlock
+244160 # Homeworld Remastered Collection
+1182480 # Superliminal
+508440 # Totally Accurate Battle Simulator
+282070 # This War of Mine
+48000 # LIMBO
+274520 # INSIDE
+218620 # PAYDAY 2
+552500 # Warhammer: Vermintide 2
+236390 # War Thunder
 
