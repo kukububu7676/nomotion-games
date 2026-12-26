@@ -272,3 +272,6 @@
 1016920 # Unrailed!
 418240 # Shadow Tactics: Blades of the Shogun
 610370 # Desperados III
+435150 # Divinity: Original Sin 2 - Definitive Edition
+219990 # Grim Dawn
+238960 # Path of Exile
