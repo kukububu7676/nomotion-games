@@ -267,6 +267,8 @@ header{display:flex;justify-content:space-between;align-items:center;gap:12px;pa
 .desc{font-size:.86rem;color:#cbd5e1;margin:0}
 .box{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:16px;margin-bottom:14px}
 .box a.inline-link{color:var(--accent);text-decoration:underline}
+.specs{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px;margin:12px 0;padding:12px;background:#0f172a;border:1px solid var(--border);border-radius:10px;font-size:.84rem}
+.spec-item span{display:block;color:var(--muted);font-size:.75rem}
 .cta{display:inline-block;background:var(--accent);color:#0f172a;font-weight:800;padding:11px 16px;border-radius:10px;margin-top:8px}
 .aff-grid{display:flex;flex-wrap:wrap;gap:10px;margin:10px 0 8px}
 .aff-btn{display:inline-block;background:#0f172a;border:1px solid var(--accent);color:var(--accent);font-weight:700;padding:10px 14px;border-radius:10px;font-size:.9rem}
@@ -275,6 +277,11 @@ footer{margin-top:28px;padding-top:16px;border-top:1px solid var(--border);color
 .footer-nav{display:flex;flex-wrap:wrap;gap:14px;margin-bottom:10px;font-size:.84rem}
 .footer-nav a{color:#cbd5e1}.footer-nav a:hover{color:var(--accent)}
 """
+
+CAM_LABELS = {
+    "ko": {"2d": "2D", "topdown": "탑다운/쿼터뷰", "fixed3d": "고정 3D", "free3d": "자유 3D"},
+    "en": {"2d": "2D", "topdown": "Top-Down/Iso", "fixed3d": "Fixed 3D", "free3d": "Free 3D"},
+}
 
 
 def render_footer(lang: str, disclaimer: str) -> str:
@@ -298,6 +305,8 @@ def render_footer(lang: str, disclaimer: str) -> str:
 def render_static_page(page_key: str, lang: str) -> str:
     is_ko = lang == "ko"
     other = "en" if is_ko else "ko"
+    # Only include AdSense on content-rich 'about' page, exclude utility pages ('privacy', 'contact')
+    adsense_tag = ADSENSE_HEAD if page_key == "about" else ""
 
     if page_key == "about":
         title = "사이트 소개 | NoMotionGames" if is_ko else "About | NoMotionGames"
@@ -391,10 +400,11 @@ def render_static_page(page_key: str, lang: str) -> str:
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{esc(title)}</title>
 <meta name="description" content="{esc(desc)}">
+<link rel="canonical" href="{SITE_URL}/{lang}/{page_key}/">
 <link rel="alternate" hreflang="en" href="{SITE_URL}/en/{page_key}/">
 <link rel="alternate" hreflang="ko" href="{SITE_URL}/ko/{page_key}/">
 <link rel="alternate" hreflang="x-default" href="{SITE_URL}/en/{page_key}/">
-{ADSENSE_HEAD}
+{adsense_tag}
 <style>{COMMON_CSS}</style>
 </head>
 <body>
@@ -406,6 +416,26 @@ def render_static_page(page_key: str, lang: str) -> str:
 <main class="box">{body}</main>
 {footer_html}
 </div></body></html>"""
+
+
+def render_card_html(g: dict, lang: str) -> str:
+    is_ko = lang == "ko"
+    title = to_str(g.get("title_ko") if is_ko else g.get("title_en"))
+    summary = to_str(g.get("summary_ko") if is_ko else g.get("summary_en"))
+    cam_key = to_str(g.get("camera_type"))
+    cam = CAM_LABELS[lang].get(cam_key, cam_key)
+    grade = to_str(g.get("safety_grade", "C"))
+    no3d_tag = "" if g.get("free_3d_camera") else f'<span class="tag">{"카메라 회전 없음" if is_ko else "No 3D Rotation"}</span>'
+    turn_tag = f'<span class="tag">{"턴제" if is_ko else "Turn-Based"}</span>' if g.get("turn_based") else ""
+    return (
+        f'<a class="card" href="/{lang}/game/{esc(g.get("slug"))}/">'
+        f'<img src="{esc(g.get("header_image"))}" alt="{esc(title)}" loading="lazy">'
+        f'<div class="card-body">'
+        f'<div class="row"><div class="title">{esc(title)}</div><span class="badge g{esc(grade)}">Grade {esc(grade)}</span></div>'
+        f'<div class="tags"><span class="tag">{esc(cam)}</span>{no3d_tag}{turn_tag}</div>'
+        f'<p class="desc">{esc(summary)}</p>'
+        f'</div></a>'
+    )
 
 
 def render_list_page(games: list[dict], lang: str) -> str:
@@ -422,6 +452,8 @@ def render_list_page(games: list[dict], lang: str) -> str:
     )
     safe_json = json.dumps(games, ensure_ascii=False).replace("</", "<\\/")
     footer_html = render_footer(lang, disclaimer)
+    initial_cards = "".join(render_card_html(g, lang) for g in games)
+    initial_count = f"표시된 게임: {len(games)}개" if is_ko else f"Showing {len(games)} games"
 
     tpl = """<!doctype html>
 <html lang="__LANG__">
@@ -429,6 +461,7 @@ def render_list_page(games: list[dict], lang: str) -> str:
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>__TITLE__</title>
 <meta name="description" content="__SUB__">
+<link rel="canonical" href="__SITE__/__LANG__/">
 <link rel="alternate" hreflang="en" href="__SITE__/en/">
 <link rel="alternate" hreflang="ko" href="__SITE__/ko/">
 <link rel="alternate" hreflang="x-default" href="__SITE__/en/">
@@ -454,8 +487,8 @@ __ADSENSE__
     <button class="chip" data-k="turn" data-v="1">__F_TURN__</button>
   </div>
 </section>
-<div id="count" style="color:#94a3b8;font-size:.85rem;margin-bottom:10px"></div>
-<main id="grid" class="grid"></main>
+<div id="count" style="color:#94a3b8;font-size:.85rem;margin-bottom:10px">__INITIAL_COUNT__</div>
+<main id="grid" class="grid">__INITIAL_CARDS__</main>
 __FOOTER__
 </div>
 <script>
@@ -505,7 +538,6 @@ document.querySelectorAll("#filters .chip").forEach(btn=>{
     render();
   });
 });
-render();
 </script>
 </body></html>"""
     return (
@@ -520,6 +552,8 @@ render();
         .replace("__ADSENSE__", ADSENSE_HEAD)
         .replace("__CSS__", COMMON_CSS)
         .replace("__JSON__", safe_json)
+        .replace("__INITIAL_COUNT__", esc(initial_count))
+        .replace("__INITIAL_CARDS__", initial_cards)
         .replace("__FOOTER__", footer_html)
         .replace("__F_ALL__", "전체" if is_ko else "All")
         .replace("__F_A__", "A등급 (완전 안전)" if is_ko else "Grade A (Safe)")
@@ -538,8 +572,21 @@ def render_detail_page(g: dict, safe_alts: list[dict], lang: str) -> str:
     tips = to_str(g.get("tips_ko") if is_ko else g.get("tips_en"))
     triggers = to_list(g.get("motion_triggers_ko") if is_ko else g.get("motion_triggers_en"))
     grade = to_str(g.get("safety_grade", "C"))
+    cam_key = to_str(g.get("camera_type"))
+    cam_label = CAM_LABELS[lang].get(cam_key, cam_key)
     seo_title = f"{title} 3D 멀미 등급({grade}) 및 완화 설정 | NoMotionGames" if is_ko else f"Does {title} Cause Motion Sickness? Grade {grade} | NoMotionGames"
     trig_html = "".join(f'<span class="tag">{esc(t)}</span>' for t in triggers)
+
+    yes_txt = "있음" if is_ko else "Yes"
+    no_txt = "없음" if is_ko else "No"
+    specs_html = (
+        '<div class="specs">'
+        f'<div class="spec-item"><span>{"카메라 시점" if is_ko else "Camera Type"}</span><strong>{esc(cam_label)}</strong></div>'
+        f'<div class="spec-item"><span>{"자유 3D 회전" if is_ko else "Free 3D Rotation"}</span><strong>{yes_txt if g.get("free_3d_camera") else no_txt}</strong></div>'
+        f'<div class="spec-item"><span>{"시야각(FOV)·편의 옵션" if is_ko else "FOV / Comfort Options"}</span><strong>{yes_txt if g.get("fov_option") else no_txt}</strong></div>'
+        f'<div class="spec-item"><span>{"턴제 전투" if is_ko else "Turn-Based"}</span><strong>{yes_txt if g.get("turn_based") else no_txt}</strong></div>'
+        '</div>'
+    )
 
     coupang_html = ""
     if is_ko and grade in ("C", "D"):
@@ -581,6 +628,7 @@ def render_detail_page(g: dict, safe_alts: list[dict], lang: str) -> str:
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{esc(seo_title)}</title>
 <meta name="description" content="{esc(summary)}">
+<link rel="canonical" href="{SITE_URL}/{lang}/game/{esc(g.get('slug'))}/">
 <link rel="alternate" hreflang="en" href="{SITE_URL}/en/game/{esc(g.get('slug'))}/">
 <link rel="alternate" hreflang="ko" href="{SITE_URL}/ko/game/{esc(g.get('slug'))}/">
 <link rel="alternate" hreflang="x-default" href="{SITE_URL}/en/game/{esc(g.get('slug'))}/">
@@ -597,6 +645,7 @@ def render_detail_page(g: dict, safe_alts: list[dict], lang: str) -> str:
   <img src="{esc(g.get('header_image'))}" alt="{esc(title)}" style="width:100%;border-radius:10px;margin-bottom:12px">
   <div class="row"><h1 style="margin:0;font-size:1.4rem">{esc(title)}</h1><span class="badge g{esc(grade)}">Grade {esc(grade)}</span></div>
   <p style="margin:12px 0">{esc(summary)}</p>
+  {specs_html}
   <div class="tags" style="margin-bottom:12px">{trig_html}</div>
   <h2 style="font-size:1.05rem;margin:14px 0 6px">{'멀미 완화 세팅 팁' if is_ko else 'Comfort Settings Tips'}</h2>
   <p style="margin:0 0 12px;color:#cbd5e1">{esc(tips)}</p>
@@ -614,9 +663,9 @@ def write_site(games: list[dict]) -> None:
     safe_alts = [g for g in games if g.get("safety_grade") == "A"]
     urls = [f"{SITE_URL}/en/", f"{SITE_URL}/ko/"]
 
-    root_redirect = f"""<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+    # No AdSense script on pure redirect page to avoid policy violations
+    root_redirect = """<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>NoMotionGames</title>
-{ADSENSE_HEAD}
 <script>const l=(navigator.language||"").toLowerCase();location.replace(l.startsWith("ko")?"/ko/":"/en/");</script>
 <noscript><meta http-equiv="refresh" content="0;url=/en/"></noscript></head>
 <body style="background:#0f172a;color:#fff;font-family:sans-serif;padding:24px"><a href="/en/" style="color:#38bdf8">English</a> | <a href="/ko/" style="color:#38bdf8">한국어</a></body></html>"""
